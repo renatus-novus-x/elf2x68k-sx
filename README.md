@@ -36,11 +36,11 @@ X68000 ネイティブのビルドツールは不要です。
 標準ウィンドウのスケルトン:
 
 ```sh
-make            # skeleton-b.x (15,668 バイト) が生成される
+make            # skeleton.x (15,668 バイト) が生成される
 ```
 
 このビルドは再現性があり、クリーンなチェックアウトから生成した
-`skeleton-b.x` の md5 は `2e0b321fa484ccf37ff4302cfeae8eb3` です。
+`skeleton.x` の md5 は `2e0b321fa484ccf37ff4302cfeae8eb3` です。
 
 キットのサンプル:
 

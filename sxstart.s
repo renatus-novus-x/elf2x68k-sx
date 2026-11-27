@@ -1,6 +1,6 @@
 | sxstart.s -- SX-Window startup for elf2x68k (B3, v3).
 | Replaces libx68k crt0 AND __crt1_startup for SX task programs.
-| B2 lineage verified 2026-11-27: skeleton-b.x shows the standard
+| B2 lineage verified 2026-11-27: skeleton.x shows the standard
 | window on SX (VM pix68k + startup registration), byte-identical
 | screenshot to the native-GCC (plan A) build.
 |

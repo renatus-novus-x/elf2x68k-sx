@@ -2,7 +2,7 @@ CROSS = m68k-xelf-
 CC = $(CROSS)gcc
 CFLAGS = -Wall -O2 -g -finput-charset=cp932 -fexec-charset=cp932 -D_VARLEN=0 -Iinclude -Wno-unused
 LDFLAGS = -nostartfiles -Wl,-T,x68k-sx.ld
-TARGET = skeleton-b.x
+TARGET = skeleton.x
 OBJS = sxstart.o sxinit.o skeleton.o sxglue.o sxabort.o
 all: $(TARGET)
 # B3: the SX kernel dies during task adoption when the total image

@@ -113,7 +113,7 @@ A案 .X の entry 0x488 の __main を読んだ結果:
 
 ## 9. B案実装の到達点 (2026-11-27 追記)
 - b/sxglue.s で上表の全 API (+TSCommunicate, TSSendMes) を実装し、SKELETON 全体が
-  elf2x68k でリンク完了 (b/skeleton-b.x, 14,484B)。ラッパのバイト列は原本と一致
+  elf2x68k でリンク完了 (b/skeleton.x, 14,484B)。ラッパのバイト列は原本と一致
   (TSEventAvail の TSAbort 後の addq #4 のみ追加)。
 - 未実装の SX API: SKELETON が使う範囲では **なし**。それ以外の SXLIB API
   (MM 系ハンドル操作、TM/CM/DM の他関数など) は未実装で、必要になったら

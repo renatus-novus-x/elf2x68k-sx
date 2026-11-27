@@ -36,10 +36,10 @@ code and SX call wrappers — no native X68000 build tools required.
 The standard-window skeleton:
 
 ```sh
-make            # produces skeleton-b.x (15,668 bytes)
+make            # produces skeleton.x (15,668 bytes)
 ```
 
-This build is reproducible: a clean checkout produces a `skeleton-b.x`
+This build is reproducible: a clean checkout produces a `skeleton.x`
 with md5 `2e0b321fa484ccf37ff4302cfeae8eb3`.
 
 Kit samples:
