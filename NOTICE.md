@@ -1,0 +1,62 @@
+# NOTICE — file provenance
+
+This repository contains a mixture of files derived from the
+**Workroom SX-68K / SX-WINDOW development kit** (Sharp X68000) and files
+written for this project. The kit is distributed under the licence in
+`docs/SX-LICENSE.txt`, which permits analysis and modification provided
+that derived works are distributed free of charge, with source code
+together with object code, with the licence document attached, and with
+the original copyright notices retained. The kit's binaries themselves
+(such as `SXLIB.L` and `__MAINR.O`) are **not** included in this
+repository.
+
+## Files derived from the development kit
+
+- `include/*.h` — lowercase-named copies of the kit's C headers
+  (WINDOW.H, EVENT.H, TASK.H, TEXT.H, CONTROL.H, DIALOG.H, MENU.H,
+  SXCALL.H, SXDEF2.H and siblings), with the trailing ^Z (0x1A) byte
+  removed so that GCC accepts them.
+- `skeleton.c`, `skeleton.h` — the kit's standard-window skeleton
+  (SKELETON.C / SKELETON.H). Changes versus the original: the trailing
+  0x1A byte was removed, and one line gained a section attribute
+  (`_sxkernelcomm` is placed in `.data.sxkernel`).
+- `samples/*/src/` — the kit's sample program sources. A few carry
+  small, commented porting patches that were needed under elf2x68k/GCC
+  (they fix latent bugs that the original XC compiler happened not to
+  trigger):
+  - `samples/cash/src/csfile.c`, `samples/chart/src/chfile.c` —
+    `aligned(4)` on the TSFiles output buffer.
+  - `samples/tedit/src/tefile.c` — the B_MEMSTR copy of the default
+    control-key table is disabled (see docs/SXCALL-NOTES.md §11).
+  - `samples/bomb/src/bmmain.c` — initialisation of a field that the
+    original code read uninitialised.
+- `samples/*/res.lb`, `samples/alarm/res.pcm` — resource/data files
+  from the kit, loaded by the corresponding samples at run time.
+
+## Files generated from the kit by analysis
+
+- `libsxglue.a` and `samples/glue_parts/*.s` — SX call wrappers produced
+  by mechanically extracting the wrapper code of the kit's `SXLIB.L`
+  (container format and extraction method: docs/SXCALL-NOTES.md §10;
+  generators: `samples/sxlib.py`, `samples/gen_glue.py`,
+  `samples/gen_archive.py`). Every generated wrapper was assembled and
+  byte-compared against the original. Regenerating them requires the
+  original `SXLIB.L`, which is not included; the generated sources and
+  the prebuilt archive are both shipped so that this is not necessary.
+
+## Files original to this project
+
+- `sxstart.s`, `sxinit.c`, `sxglue.s` (23 hand-written wrappers),
+  `sxabort.c`, `Makefile`, `fixsize.py`, `x68k-sx.ld`
+- `tools/` (resource tools and C-library/debug test programs),
+  `tests/` (startup verification programs)
+- `samples/compat/` (XC compatibility shims), `samples/build_sample.sh`,
+  `samples/*.py` (inventory/survey/verification/disk-image tools)
+- `docs/*.md` (research notes), this file and the READMEs
+
+## Copyright
+
+Copyright in the original SX-WINDOW software and the development kit
+belongs to their respective holders — Sharp Corporation, Hudson Soft,
+Keisoku Giken, Access and INC — as stated in `docs/SX-LICENSE.txt`.
+No copyright notice has been removed from any derived file.
