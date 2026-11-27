@@ -150,7 +150,7 @@ resolution, see the [gallery](docs/GALLERY.md).
 - The alarm-clock sample's music3 linkage is fully implemented (all
   13 functions drive the resident OPMDRV3.X through IOCS $F0). Sound
   output is recording-verified at DOS level, and the actual alarm
-  sounding inside the SX context is verified on video with audio
+  sounding inside the SX context is also verified
   (see `docs/MUSIC-NOTES.md`).
 
 ## Documentation

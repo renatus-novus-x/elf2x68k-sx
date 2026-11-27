@@ -1,9 +1,9 @@
 # RESOURCE-NOTES — SX-WINDOW .LB リソースファイルの形式と作成手順
 
 2026-11-27 確定。実測の根拠: キット付属 .LB 全 11 ファイルのバイト解析
-+ リソースマネージャ自身をオラクルにした列挙アプリ `b/resdump.c`
++ リソースマネージャ自身をオラクルにした列挙アプリ `tools/resdump.c`
 (TSResOpen + TSRscGet で全リソースの type/id/size/内容チェックサムを
-取得し、パーサ出力と全件一致)。パーサは `b/samples/lbparse.py`。
+取得し、パーサ出力と全件一致)。パーサは `samples/lbparse.py`。
 
 ## 1. .LB コンテナ形式 (全てビッグエンディアン)
 
@@ -57,8 +57,8 @@ opaque フィールド群は、作成時のメモリイメージ (リンクリ�
 ## 3. 新規リソース作成手順 (RLK.X 相当) — 実証済み
 
 純正 RLK.X を使わず、SX アプリ自身にリソースマネージャ経由で
-.LB を書かせる方法が b/ 環境で成立した (カーネルが書くので形式は
-保証される)。実物: `b/resmake.c` → `b/NEWRES.LB` (PAT3 x2件)。
+.LB を書かせる方法が本環境で成立した (カーネルが書くので形式は
+保証される)。実装: `tools/resmake.c` → `tools/NEWRES.LB` (PAT3 x2件)。
 
 ```c
 Handle rh = TSResNew();                       /* 新規リソースファイルをカレントに */
@@ -70,37 +70,36 @@ int e = TSResSave("A:\\NEWRES.LB");           /* 0 = 成功 */
 ```
 
 利用側 (通常の手順): `TSResOpen(path)` → `TSResLoad()` →
-`TSRscGet(type, id)`。実証: `b/respic.c` が NEWRES.LB の PAT3 を
-ペンパターンとしてウィンドウへ描画 (shots-vm/samples/respic-newres-f7200.png)。
-列挙検証は `b/resdump.c` (TARGET.LB を開き RESOUT.TXT に全件出力)。
+`TSRscGet(type, id)`。実証: `tools/respic.c` が NEWRES.LB の PAT3 を
+ペンパターンとしてウィンドウへ描画。
+列挙検証は `tools/resdump.c` (TARGET.LB を開き RESOUT.TXT に全件出力)。
 
-再現コマンド:
-- `b/samples/run_resmake.sh` — resmake.x を起動し NEWRES.LB を抽出
-- `b/samples/run_resdump.sh <file.lb>` — 任意の .LB をカーネルで列挙
-- `b/samples/run_respic.sh` — respic.x で NEWRES.LB を描画確認
-- `python3 b/samples/lbparse.py <file.lb>` — ホスト側パース
+再現手順:
+- `tools/resmake.c` / `tools/respic.c` / `tools/resdump.c` を本環境で
+  ビルドし、SX 上で起動して作成・描画・列挙を確認する
+- `python3 samples/lbparse.py <file.lb>` — ホスト側パース
 
 制約・注意:
 - TSResSave のパスは 8.3 形式推奨 (ロングネームでも動くかは未検証)。
 - TSRscAdd の第4引数の意味は「データサイズ」で実証 (104 を渡し
   104 バイトで保存された)。属性指定の有無は未解明。
 - 純正 RLK.X (リソース定義テキストから .LB をリンクするツール) の
-  A案環境での動作確認は未実施。本手順で代替できるため優先度低。
+  純正環境での動作確認は未実施。本手順で代替できるため優先度低。
 
 ## 4. サンプル付属 .LB の配置方法 (テスト時)
 
 アプリ側のリソース探索は2方式ある (サンプルソースで確認):
 1. 自分のタスク名から "<タスク名>.LB" を組み立て TSSearchFile で
    自分のディレクトリを探す (ダイアログ、ファイル操作、目覚まし時計)。
-   → テストでは SKELETON.LB として配置 (b/samples/run_test_lb.sh)。
+   → テストでは SKELETON.LB として配置。
 2. 固定の日本語名で探す (イメージ編集.lb、ペイント.lb、爆弾ゲーム.LB)。
    → Human68k ロングネーム FAT 形式で配置する必要がある
-   (b/samples/run_test_lb2.sh + fataddl.py)。
+   (samples/fataddl.py を使う)。
 
-Human68k ロングネーム FAT ディレクトリエントリ (実物 SXWORK3I.xdf で実測):
+Human68k ロングネーム FAT ディレクトリエントリ (実物のディスクイメージで実測):
 通常の 8.3 エントリのうち、属性バイトの直後 (オフセット 12〜21) に
 名前の 9〜18 バイト目がゼロ詰めで続く (最大 18 バイト)。
-b/samples/fataddl.py がこの形式で書き込む。
+samples/fataddl.py がこの形式で書き込む。
 
 ## 5. 関連する実測メモ
 

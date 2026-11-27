@@ -6,18 +6,13 @@ SX タスク文脈 (sxstart.s v3 + sxinit.c、ヒープは SX MM 経由) で
 
 ## 検証方法
 
-- テストプログラム: b/clib/clibt1.c 〜 clibt6.c。ビルドは
-  b/build_clib.sh (スタンドアロン main、B3 の build_app.sh + -lm) と
-  b/build_v3.sh (clibt6 のみ testskel ハーネス)。
-- 実行: VM pix68k ヘッドレス + スタートアップ登録方式
-  (b/run_clib.sh、sx-test2.xdf の SKELETON.X を差し替え)。
-  終了型テストは終了後の SX コンソール画面に printf 出力を撮影
-  (B3 の方式)、clibt6 は動作中のウィンドウタイトルに結果を表示。
-- 撮影: shots-vm/clib/ (clibt1-f7200、clibt2-f7200 (読取専用時の
-  ダイアログ)、clibt2w-f7200、clibt3-f7200、clibt4-f7200、
-  clibt5-f7200、clibt6-f7200)。
-- 注意: ファイル書込みの検証には書込み可能なイメージが要る
-  (run_clib.sh は --read-only を付けない。イメージは /tmp の複製)。
+- テストプログラム: tools/clibt1.c 〜 clibt6.c。ビルドは
+  スタンドアロン main 形式 (clibt6 のみウィンドウ表示ハーネス)。
+- 実行: pix68k ヘッドレス + スタートアップ登録方式
+  (テストバイナリを SKELETON.X として登録)。
+  終了型テストは終了後の SX コンソール画面に printf 出力を表示し、
+  clibt6 は動作中のウィンドウタイトルに結果を表示。
+- 注意: ファイル書込みの検証には書込み可能なディスクイメージが要る。
 
 ## 機能群別の結果
 
@@ -35,14 +30,14 @@ SX タスク文脈 (sxstart.s v3 + sxinit.c、ヒープは SX MM 経由) で
 | malloc/free | ○ (△注記) | 下記詳細。破壊なし、ただし断片化で稀に NULL |
 | 時刻 | △ | time/localtime/gmtime/ctime は動作 (JST=+9)。clock() は -1 を返す (下記) |
 | 環境変数 | △ | getenv は動作するが、SX のタスク環境エリアには変数が path の1件のみ (下記) |
-| exit/atexit | ○ | B3 実証済み。本検証の全テストも exit() 経由の終了時フラッシュで出力が残った |
+| exit/atexit | ○ | 実証済み。本検証の全テストも exit() 経由の終了時フラッシュで出力が残った |
 | printf (GUI 併用時) | ○ | 下記詳細 |
 | system() | × | 呼び出すとシステムエラー1で SX ごと落下 (下記) |
 | stdin からの読取り | 未検証 | 対話入力が必要なため未実測 (「未検証範囲」参照) |
 
 ## 詳細
 
-### ファイル入出力 (clibt2、shots-vm/clib/clibt2w-f7200.png)
+### ファイル入出力 (clibt2)
 
 - 相対パス "CLIBT.TXT" への fopen("wb") → fwrite 1000 バイト →
   fclose = 0 → fopen("rb") → ftell (SEEK_END) = 1000 → fread 1000
@@ -57,10 +52,10 @@ SX タスク文脈 (sxstart.s v3 + sxinit.c、ヒープは SX MM 経由) で
 - **読取専用メディアへの書込み**は、fopen の時点で Human68k の
   クリティカルエラーダイアログ (「プロテクトされています…
   中止<A> 再実行<R> 無視<I>」) が出て処理が止まる
-  (clibt2-f7200.png)。これは DOS 経路が生きている証拠でもあるが、
+  これは DOS 経路が生きている証拠でもあるが、
   ヘッドレス/無人ではキー応答できないため、SX アプリ側は書込み
   失敗をダイアログ任せにせず事前確認するのが安全。
-- B2 期の観測 (「SX 文脈では DOS _CREATE でファイルが作れない」)
+- 初期の観測 (「SX 文脈では DOS _CREATE でファイルが作れない」)
   はタスク採用「前」の文脈の話で、採用後のタスク文脈では作成・
   書込みとも正常であることを本検証で更新する。
 - 日本語ファイル名はサンプル検証 (cash/chart の 小遣い帳.DAT) で
@@ -100,18 +95,17 @@ SX タスク文脈 (sxstart.s v3 + sxinit.c、ヒープは SX MM 経由) で
   せず NULL。DOS の COMMAND.X 文脈と違い、SX タスクの環境は
   シェルが用意した最小構成である点に注意。
 
-### printf の GUI 併用 (clibt6、shots-vm/clib/clibt6-f7200.png)
+### printf の GUI 併用 (clibt6)
 
 - ウィンドウを開いてイベントループを回す GUI タスクの中で
   printf → 戻り値 33 (文字数どおり)、fflush → 0、fopen/fwrite
   → 5 バイト書込み成功、malloc 32KB の照合も正常。
 - printf の出力先は SX のフルスクリーンコンソール面で、出力は
-  デスクトップ表示中でも画面上端にそのまま現れる (撮影では
-  1行目が画面最上部に見える)。ウィンドウやデスクトップの
+  デスクトップ表示中でも画面上端にそのまま現れる。ウィンドウやデスクトップの
   動作を妨げはしないが、見た目を気にするアプリでは標準出力
   への書き出しはデバッグ用途に限るのが無難。
 
-### system() (clibt5、shots-vm/clib/clibt5-f7200.png)
+### system() (clibt5)
 
 - **不可**。system(NULL) の呼び出しで **システムエラー1
   (SR=$0000: PC=$000EA10C、カーネル領域) が発生し、リセットが

@@ -33,9 +33,10 @@ repository.
     happened not to trigger:
     - `cash.patch` (`src/csfile.c`), `chart.patch` (`src/chfile.c`) —
       `aligned(4)` on the TSFiles output buffer.
-    - `tedit.patch` (`src/tefile.c`) — the B_MEMSTR copy of the
-      default control-key table is disabled (see
-      docs/SXCALL-NOTES.md §11).
+    - `tedit.patch` (`src/tefile.c`) — an explanatory comment only;
+      the B_MEMSTR copy of the default control-key table runs
+      through the genuine IOCS call provided by the compat header
+      (see docs/SXCALL-NOTES.md §11).
     - `bomb.patch` (`src/bmmain.c`) — initialisation of fields that
       the original code read uninitialised.
 

@@ -1,6 +1,6 @@
-# SX コール呼び出し規約ノート (B案・段階1)
+# SX コール呼び出し規約ノート
 
-確定方法: A案でビルドした SKELETON.X (SXLIB.L を静的リンク済み) のシンボル表から
+確定方法: 純正環境でビルドした SKELETON.X (SXLIB.L を静的リンク済み) のシンボル表から
 ラッパ関数のアドレスを引き、テキスト部を m68k-xelf-objdump で逆アセンブルして
 呼び出し側 (SKELETON 本体) とラッパ側を対応付けた。
 「実測」と書いたものは逆アセンブルで直接確認した事実、「推定」は解釈である。
@@ -9,7 +9,7 @@
 - C API (SXVer, TSEventAvail 等) の実体は SXLIB.L 内の小さなラッパ関数。
 - ラッパは引数をスタックに詰め直してから、Aライン命令 (68000 の Line-A,
   ワード値 $A0xx〜$A4xx) を **1ワードだけ** 実行する。番号表は
-  extracted/work1/INCLUDE/SXCALL.MAC (例: __SXVer=$A3E9, __TSEventAvail=$A357,
+  開発キットの INCLUDE/SXCALL.MAC (例: __SXVer=$A3E9, __TSEventAvail=$A357,
   __WMOpen=$A1F9, __GMSetGraph=$A131, __EMLStill=$A0AA)。
 - SX システムはスタック上の (詰め直された) 引数を読み、レジスタで結果を返す。
   Aライン実行後、引数の詰め直し分はラッパ側が掃除する。
@@ -77,13 +77,13 @@ unlk が実質掃除する)。
   +16 に第2引数 (ユーザデータ long) を書き込み、旧ハンドラを D0 で返す。
 - TSAbort(code) は登録ハンドラを (ユーザデータ, code) で呼び、その後
   コマンドライン再解析などの再起動処理を含む大きな処理 (364バイト)。
-  → B案グルーでは「ハンドラ+ユーザデータを自前静的変数に保持し、
+  → elf2x68k 側グルーでは「ハンドラ+ユーザデータを自前静的変数に保持し、
     TSAbort はハンドラがあれば呼ぶ、なければ exit 相当」という
     **意味的近似**に留める。SX システム側がタスクDB +12/+16 を直接参照する
     場面があるかは未確認で、実動時の差分リスクとして残る。
 
 ## 7. 起動コード (__main / __MAINR) が担っていたこと (実測・0x488〜)
-A案 .X の entry 0x488 の __main を読んだ結果:
+純正ビルドの .X の entry 0x488 の __main を読んだ結果:
 1. スタック設定、コマンドライン文字列の複写と解析 (argv 化)。
 2. DOS _EXEC ($FF4A) で `_sxkernelcomm` 文字列 ("sxkernel.x", データ先頭
    0x12e8 に配置) を起動試行 → **SX が常駐していない場合の SX カーネル自動起動**。
@@ -94,8 +94,8 @@ A案 .X の entry 0x488 の __main を読んだ結果:
 5. TSGetTdb(静的バッファ, -1) で自タスクDBを取得し、abort 処理の下準備
    (コマンドライン再解析ヘルパ呼び出し等)。
 
-### B案 (elf2x68k 標準 crt0) で欠けるもの
-- (2) sxkernel 自動起動: elf2x68k crt0 には無い。対策として B案では
+### elf2x68k 標準 crt0 で欠けるもの
+- (2) sxkernel 自動起動: elf2x68k crt0 には無い。対策として本実装では
   `_sxkernelcomm` シンボル ("sxkernel.x") だけは同じ名前でデータに含めるが、
   自動起動の挙動は再現しない。SX-Window 起動済みの環境からアプリを起動する
   運用では不要なはず、というのが現時点の見立て (未実動)。
@@ -111,9 +111,9 @@ A案 .X の entry 0x488 の __main を読んだ結果:
   (Window* 等は全てポインタ)。メモリ系 MM API は SXLIB.H のプロトタイプ上も
   同じスタック規約と推定されるが、本調査では **未実測**。
 
-## 9. B案実装の到達点 (2026-11-27 追記)
-- b/sxglue.s で上表の全 API (+TSCommunicate, TSSendMes) を実装し、SKELETON 全体が
-  elf2x68k でリンク完了 (b/skeleton.x, 14,484B)。ラッパのバイト列は原本と一致
+## 9. elf2x68k 側実装の到達点 (2026-11-27 追記)
+- sxglue.s で上表の全 API (+TSCommunicate, TSSendMes) を実装し、SKELETON 全体が
+  elf2x68k でリンク完了 (skeleton.x、14,484B)。ラッパのバイト列は原本と一致
   (TSEventAvail の TSAbort 後の addq #4 のみ追加)。
 - 未実装の SX API: SKELETON が使う範囲では **なし**。それ以外の SXLIB API
   (MM 系ハンドル操作、TM/CM/DM の他関数など) は未実装で、必要になったら
@@ -132,7 +132,7 @@ A案 .X の entry 0x488 の __main を読んだ結果:
   再構成できる (samples/sxlib.py で実装し、既知ラッパで照合済み)。
 - この方式で SXCALL.MAC の全 718 コールを調査: SXLIB にラッパがある 655 件のうち
   **628 件を機械生成し、全件アセンブル後に原本とバイト完全一致**を確認
-  (b/libsxglue.a、生成器 samples/gen_archive.py)。内訳: クリーン抽出 625 件、
+  (libsxglue.a、生成器 samples/gen_archive.py)。内訳: クリーン抽出 625 件、
   TSCommunicateS ($A3FF、アボート尾部付き)、errno 尾部付き 2 件 (下記)。
   既存 sxglue.s の 23 件と合わせ **651 API** が elf2x68k から呼べる。
 - errno 尾部: MMChHdlNew ($A021) と MMHdlSizeSet ($A03A) のラッパは、エラー時に
@@ -180,7 +180,7 @@ A案 .X の entry 0x488 の __main を読んだ結果:
   システムエラー1 を出す。実測根拠: pix68k を計装して
   group 0 例外を記録 — 落下は読み取り命令そのもの (movew/memcpy の
   Duff ループ内 movel) で addr=$062D48、SR=$0000。境界の両側
-  ($0BD000=落下 / $0C0000=正常) でも確認。Mac ix68k で再現しない
+  ($0BD000=落下 / $0C0000=正常) でも確認。ix68k で再現しない
   のは、ix68k のメモリ保護 (super_protect_enabled) が既定 OFF の
   ためで、pix68k の実装 (エリアセットでユーザアクセスを遮断)
   が実機準拠。公式 __MAINR.O も SR 操作をしておらず、タスクが
@@ -194,5 +194,5 @@ A案 .X の entry 0x488 の __main を読んだ結果:
 - **CP932 ファイル名のディスクイメージへの配置**: mtools (mcopy) は
   日本語ファイル名を化けさせる。8.3 形式に収まる名前なら FAT12 の
   ルートディレクトリへ生バイトで直接書くのが確実
-  (b/samples/fatadd.py)。小遣い帳.DAT の名前バイトは
+  (samples/fatadd.py)。小遣い帳.DAT の名前バイトは
   8F AC 8C AD 82 A2 92 A0 + "DAT"。
