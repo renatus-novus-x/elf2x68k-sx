@@ -52,6 +52,87 @@ The image size matters: the SX kernel rejects a task image whose
 (text+data+bss) % 8 == 4 during task adoption. The Makefile and the sample
 build script pad the image automatically (`fixsize.py`).
 
+## Samples
+
+All 34 samples from the official Workroom SX-68K development kit,
+built with this environment and run on SX-WINDOW ver3.1
+(window area only, cropped). For the full screens at native
+resolution, see the [gallery](docs/GALLERY.md).
+
+### Basic samples
+
+<table>
+<tr>
+<td align="center" valign="top"><img src="docs/screenshots/skeleton.png" width="240"><br>Standard window (skeleton)</td>
+<td align="center" valign="top"><img src="docs/screenshots/eventwr.png" width="240"><br>Event drawing (eventwr)</td>
+<td align="center" valign="top"><img src="docs/screenshots/textwr.png" width="240"><br>Text drawing (textwr)</td>
+<td align="center" valign="top"><img src="docs/screenshots/attrib.png" width="240"><br>Text attributes (attrib)</td>
+</tr>
+<tr>
+<td align="center" valign="top"><img src="docs/screenshots/figure.png" width="240"><br>Figures (figure)</td>
+<td align="center" valign="top"><img src="docs/screenshots/buttun.png" width="240"><br>Text button (buttun)</td>
+<td align="center" valign="top"><img src="docs/screenshots/radio.png" width="240"><br>Radio buttons (radio)</td>
+<td align="center" valign="top"><img src="docs/screenshots/check.png" width="240"><br>Check box (check)</td>
+</tr>
+<tr>
+<td align="center" valign="top"><img src="docs/screenshots/slide.png" width="240"><br>Slide volume (slide)</td>
+<td align="center" valign="top"><img src="docs/screenshots/adjust.png" width="240"><br>Numeric adjuster (adjust)</td>
+<td align="center" valign="top"><img src="docs/screenshots/scroll.png" width="240"><br>Scrolling (scroll)</td>
+<td align="center" valign="top"><img src="docs/screenshots/pcontrol.png" width="240"><br>Multiple controls (pcontrol)</td>
+</tr>
+<tr>
+<td align="center" valign="top"><img src="docs/screenshots/edialog.png" width="240"><br>Error dialog (edialog)</td>
+<td align="center" valign="top"><img src="docs/screenshots/wdialog.png" width="240"><br>Railroad-crossing dialog (wdialog)</td>
+<td align="center" valign="top"><img src="docs/screenshots/dialog.png" width="240"><br>Dialog (dialog)</td>
+<td align="center" valign="top"><img src="docs/screenshots/mitem.png" width="240"><br>Menu selection (mitem)</td>
+</tr>
+<tr>
+<td align="center" valign="top"><img src="docs/screenshots/tmenu.png" width="240"><br>Titled menu (tmenu)</td>
+<td align="center" valign="top"><img src="docs/screenshots/subwin.png" width="240"><br>Sub-window (subwin)</td>
+<td align="center" valign="top"><img src="docs/screenshots/inpout.png" width="240"><br>String input/output (inpout)</td>
+<td align="center" valign="top"><img src="docs/screenshots/cprint.png" width="240"><br>Text printing (cprint)</td>
+</tr>
+<tr>
+<td align="center" valign="top"><img src="docs/screenshots/comm.png" width="240"><br>Inter-task communication (comm)</td>
+<td align="center" valign="top"><img src="docs/screenshots/drag.png" width="240"><br>Dragging (drag)</td>
+<td align="center" valign="top"><img src="docs/screenshots/fileop.png" width="240"><br>File operations (fileop)</td>
+</tr>
+</table>
+
+### Applied samples
+
+<table>
+<tr>
+<td align="center" valign="top"><img src="docs/screenshots/sedit.png" width="240"><br>Simple editor (sedit)</td>
+<td align="center" valign="top"><img src="docs/screenshots/spaint.png" width="240"><br>Simple paint (spaint)</td>
+<td align="center" valign="top"><img src="docs/screenshots/sdraw.png" width="240"><br>Simple draw (sdraw)</td>
+<td align="center" valign="top"><img src="docs/screenshots/gimage.png" width="240"><br>Image editor (gimage)</td>
+</tr>
+</table>
+
+### Practical samples
+
+<table>
+<tr>
+<td align="center" valign="top"><img src="docs/screenshots/tedit.png" width="240"><br>Text editor (tedit)</td>
+<td align="center" valign="top"><img src="docs/screenshots/alarm.png" width="240"><br>Alarm clock (alarm)</td>
+<td align="center" valign="top"><img src="docs/screenshots/cash.png" width="240"><br>Petty cash book (cash)</td>
+<td align="center" valign="top"><img src="docs/screenshots/chart.png" width="240"><br>Chart (chart)</td>
+</tr>
+<tr>
+<td align="center" valign="top"><img src="docs/screenshots/paint.png" width="240"><br>Paint (paint)</td>
+<td align="center" valign="top"><img src="docs/screenshots/bomb.png" width="240"><br>Bomb game (bomb)</td>
+</tr>
+</table>
+
+### Fukubukuro (lucky bag)
+
+<table>
+<tr>
+<td align="center" valign="top"><img src="docs/screenshots/seditf.png" width="240"><br>Simple editor (fukubukuro) (seditf)</td>
+</tr>
+</table>
+
 ## Known limitations (measured, see docs/)
 
 - `system()` / spawn-family calls crash the whole SX session — do not use.

@@ -52,6 +52,87 @@ samples/build_sample.sh eventwr   # samples/eventwr/eventwr.x が生成される
 余りが 4 のイメージは、タスク化の際に SX カーネルが拒否します。
 Makefile とサンプルビルドスクリプトは `fixsize.py` で自動調整します。
 
+## サンプル
+
+純正開発キット Workroom SX-68K のサンプル全 34 件を本環境でビルドし、
+SX-WINDOW ver3.1 上で起動した画面です (ウィンドウ部分のみ切り抜き)。
+フル画面を元の解像度で見たい場合は [ギャラリー](docs/GALLERY.md) を
+参照してください。
+
+### 基礎編
+
+<table>
+<tr>
+<td align="center" valign="top"><img src="docs/screenshots/skeleton.png" width="240"><br>標準ウィンドウ (skeleton)</td>
+<td align="center" valign="top"><img src="docs/screenshots/eventwr.png" width="240"><br>イベント描画 (eventwr)</td>
+<td align="center" valign="top"><img src="docs/screenshots/textwr.png" width="240"><br>文字列描画 (textwr)</td>
+<td align="center" valign="top"><img src="docs/screenshots/attrib.png" width="240"><br>文字属性設定 (attrib)</td>
+</tr>
+<tr>
+<td align="center" valign="top"><img src="docs/screenshots/figure.png" width="240"><br>図形表示 (figure)</td>
+<td align="center" valign="top"><img src="docs/screenshots/buttun.png" width="240"><br>文字ボタン (buttun)</td>
+<td align="center" valign="top"><img src="docs/screenshots/radio.png" width="240"><br>ラジオボタン (radio)</td>
+<td align="center" valign="top"><img src="docs/screenshots/check.png" width="240"><br>チェックボックス (check)</td>
+</tr>
+<tr>
+<td align="center" valign="top"><img src="docs/screenshots/slide.png" width="240"><br>スライドボリューム (slide)</td>
+<td align="center" valign="top"><img src="docs/screenshots/adjust.png" width="240"><br>数値調整ボタン (adjust)</td>
+<td align="center" valign="top"><img src="docs/screenshots/scroll.png" width="240"><br>スクロール (scroll)</td>
+<td align="center" valign="top"><img src="docs/screenshots/pcontrol.png" width="240"><br>複数コントロール (pcontrol)</td>
+</tr>
+<tr>
+<td align="center" valign="top"><img src="docs/screenshots/edialog.png" width="240"><br>エラーダイアログ (edialog)</td>
+<td align="center" valign="top"><img src="docs/screenshots/wdialog.png" width="240"><br>踏切ダイアログ (wdialog)</td>
+<td align="center" valign="top"><img src="docs/screenshots/dialog.png" width="240"><br>ダイアログ (dialog)</td>
+<td align="center" valign="top"><img src="docs/screenshots/mitem.png" width="240"><br>メニュー (mitem)</td>
+</tr>
+<tr>
+<td align="center" valign="top"><img src="docs/screenshots/tmenu.png" width="240"><br>タイトル付メニュー (tmenu)</td>
+<td align="center" valign="top"><img src="docs/screenshots/subwin.png" width="240"><br>サブウィンドウ (subwin)</td>
+<td align="center" valign="top"><img src="docs/screenshots/inpout.png" width="240"><br>文字列入出力 (inpout)</td>
+<td align="center" valign="top"><img src="docs/screenshots/cprint.png" width="240"><br>文字印字 (cprint)</td>
+</tr>
+<tr>
+<td align="center" valign="top"><img src="docs/screenshots/comm.png" width="240"><br>タスク間通信 (comm)</td>
+<td align="center" valign="top"><img src="docs/screenshots/drag.png" width="240"><br>ドラッグ (drag)</td>
+<td align="center" valign="top"><img src="docs/screenshots/fileop.png" width="240"><br>ファイル操作 (fileop)</td>
+</tr>
+</table>
+
+### 応用編
+
+<table>
+<tr>
+<td align="center" valign="top"><img src="docs/screenshots/sedit.png" width="240"><br>簡易エディタ (sedit)</td>
+<td align="center" valign="top"><img src="docs/screenshots/spaint.png" width="240"><br>簡易ペイント (spaint)</td>
+<td align="center" valign="top"><img src="docs/screenshots/sdraw.png" width="240"><br>簡易ドロー (sdraw)</td>
+<td align="center" valign="top"><img src="docs/screenshots/gimage.png" width="240"><br>イメージ編集 (gimage)</td>
+</tr>
+</table>
+
+### 実用編
+
+<table>
+<tr>
+<td align="center" valign="top"><img src="docs/screenshots/tedit.png" width="240"><br>テキストエディタ (tedit)</td>
+<td align="center" valign="top"><img src="docs/screenshots/alarm.png" width="240"><br>目覚まし時計 (alarm)</td>
+<td align="center" valign="top"><img src="docs/screenshots/cash.png" width="240"><br>小遣い帳 (cash)</td>
+<td align="center" valign="top"><img src="docs/screenshots/chart.png" width="240"><br>チャート (chart)</td>
+</tr>
+<tr>
+<td align="center" valign="top"><img src="docs/screenshots/paint.png" width="240"><br>ペイント (paint)</td>
+<td align="center" valign="top"><img src="docs/screenshots/bomb.png" width="240"><br>爆弾ゲーム (bomb)</td>
+</tr>
+</table>
+
+### 福袋
+
+<table>
+<tr>
+<td align="center" valign="top"><img src="docs/screenshots/seditf.png" width="240"><br>簡易エディタ(福袋) (seditf)</td>
+</tr>
+</table>
+
 ## 既知の制限 (実測、詳細は docs/)
 
 - `system()` や spawn 系を呼ぶと SX ごと落下します。使用禁止です。
