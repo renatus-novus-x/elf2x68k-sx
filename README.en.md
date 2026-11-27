@@ -20,9 +20,11 @@ code and SX call wrappers — no native X68000 build tools required.
 - **Resource creation** without the official resource linker: an SX
   application writes its own `.LB` file through the Resource Manager
   (`tools/resmake.c`, consumer example `tools/respic.c`).
-- **All 34 samples from the official Workroom SX-68K development kit**,
-  ported and building with this environment (`samples/`); every one was
-  run-verified on an emulator (pix68k, SX-WINDOW ver3.1).
+- **All 34 samples from the official Workroom SX-68K development kit**
+  build with this environment; every one was run-verified on an
+  emulator (pix68k, SX-WINDOW ver3.1). The sample sources themselves
+  are not shipped — you import them from your own copy of the kit
+  (see *Build* below).
 
 ## Requirements
 
@@ -42,9 +44,13 @@ make            # produces skeleton.x (15,668 bytes)
 This build is reproducible: a clean checkout produces a `skeleton.x`
 with md5 `2e0b321fa484ccf37ff4302cfeae8eb3`.
 
-Kit samples:
+Kit samples (the sources are not included in this repository; first
+import them from your own extracted copy of Workroom SX-68K. This
+project's porting patches ship as diffs in `samples/patches/` and are
+applied by the import):
 
 ```sh
+samples/import_samples.sh /path/to/workroom-sx68k   # extracted kit tree
 samples/build_sample.sh eventwr   # produces samples/eventwr/eventwr.x
 ```
 

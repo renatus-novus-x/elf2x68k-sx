@@ -20,18 +20,24 @@ repository.
   (SKELETON.C / SKELETON.H). Changes versus the original: the trailing
   0x1A byte was removed, and one line gained a section attribute
   (`_sxkernelcomm` is placed in `.data.sxkernel`).
-- `samples/*/src/` — the kit's sample program sources. A few carry
-  small, commented porting patches that were needed under elf2x68k/GCC
-  (they fix latent bugs that the original XC compiler happened not to
-  trigger):
-  - `samples/cash/src/csfile.c`, `samples/chart/src/chfile.c` —
-    `aligned(4)` on the TSFiles output buffer.
-  - `samples/tedit/src/tefile.c` — the B_MEMSTR copy of the default
-    control-key table is disabled (see docs/SXCALL-NOTES.md §11).
-  - `samples/bomb/src/bmmain.c` — initialisation of a field that the
-    original code read uninitialised.
-- `samples/*/res.lb`, `samples/alarm/res.pcm` — resource/data files
-  from the kit, loaded by the corresponding samples at run time.
+- The kit's sample programs are **not** shipped in this repository.
+  `samples/import_samples.sh` copies them, together with their
+  run-time data files (each sample's `.LB` resource file, the alarm
+  clock's `.PCM`, the cash book / chart `.DAT`, the text editor's
+  `.CNF`), out of a kit tree that you obtained yourself, into
+  `samples/<key>/` (covered by `.gitignore`). What this repository
+  ships for the samples is only:
+  - `samples/patches/` — this project's porting changes as unified
+    diffs against the kit's original sources, applied by the import
+    script. They fix latent bugs that the original XC compiler
+    happened not to trigger:
+    - `cash.patch` (`src/csfile.c`), `chart.patch` (`src/chfile.c`) —
+      `aligned(4)` on the TSFiles output buffer.
+    - `tedit.patch` (`src/tefile.c`) — the B_MEMSTR copy of the
+      default control-key table is disabled (see
+      docs/SXCALL-NOTES.md §11).
+    - `bomb.patch` (`src/bmmain.c`) — initialisation of fields that
+      the original code read uninitialised.
 
 ## Files generated from the kit by analysis
 
@@ -54,7 +60,7 @@ repository.
   `sxcompat.c` are real implementations that drive the resident
   OPMDRV3.X through IOCS $F0, replicating the XC library wrappers as
   measured from the original binaries — see `docs/MUSIC-NOTES.md`),
-  `samples/build_sample.sh`,
+  `samples/build_sample.sh`, `samples/import_samples.sh`,
   `samples/*.py` (inventory/survey/verification/disk-image tools)
 - `docs/*.md` (research notes), this file and the READMEs
 

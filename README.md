@@ -20,9 +20,10 @@ X68000 ネイティブのビルドツールは不要です。
 - **リソース作成手順**: 純正のリソースリンカを使わず、SX アプリ自身が
   リソースマネージャ経由で `.LB` ファイルを書く方式 (`tools/resmake.c`、
   利用側の例 `tools/respic.c`)。
-- **純正開発キット Workroom SX-68K のサンプル全 34 件** を本環境で
-  ビルドできる形で収録 (`samples/`)。全件エミュレータ (pix68k、
-  SX-WINDOW ver3.1) で起動確認済みです。
+- **純正開発キット Workroom SX-68K のサンプル全 34 件** が本環境で
+  ビルドできます (全件エミュレータ (pix68k、SX-WINDOW ver3.1) で
+  起動確認済み)。サンプルソース自体は収録せず、各自で入手した
+  キットから取り込む方式です (下記「ビルド」参照)。
 
 ## 必要なもの
 
@@ -42,9 +43,13 @@ make            # skeleton.x (15,668 バイト) が生成される
 このビルドは再現性があり、クリーンなチェックアウトから生成した
 `skeleton.x` の md5 は `2e0b321fa484ccf37ff4302cfeae8eb3` です。
 
-キットのサンプル:
+キットのサンプル (ソースは本リポジトリに含まれません。先に、各自で
+入手した Workroom SX-68K の展開済みツリーから取り込んでください。
+本プロジェクトの移植パッチは `samples/patches/` の差分として同梱され、
+取り込み時に自動で適用されます):
 
 ```sh
+samples/import_samples.sh /path/to/workroom-sx68k   # キットの展開先
 samples/build_sample.sh eventwr   # samples/eventwr/eventwr.x が生成される
 ```
 
