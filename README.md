@@ -155,13 +155,13 @@ SX-WINDOW ver3.1 上で起動した画面です (ウィンドウ部分のみ切�
 
 詳細な調査ノートは `docs/` にあります。
 
-- `SXSTART-NOTES.md` — 起動コードの設計とタスク化モデルの実測
-- `SXCALL-NOTES.md` — SX 呼び出し規約と SXLIB.L の抽出
-- `RESOURCE-NOTES.md` — `.LB` リソースファイルの形式と作成手順
-- `CLIB-NOTES.md` — SX タスク文脈での C ライブラリの挙動
-- `DEBUG-NOTES.md` — デバッガの検討 (純正 SDB.X と ix68k MCP)
-- `BOOK-NOTES.md` — 参照した SX-WINDOW 書籍 2 冊の調査
-- `MUSIC-NOTES.md` — music3 ライブラリと OPMDRV3.X のインターフェース仕様
+- [SXSTART-NOTES.md](docs/SXSTART-NOTES.md) — 起動コードの設計とタスク化モデルの実測
+- [SXCALL-NOTES.md](docs/SXCALL-NOTES.md) — SX 呼び出し規約と SXLIB.L の抽出
+- [RESOURCE-NOTES.md](docs/RESOURCE-NOTES.md) — `.LB` リソースファイルの形式と作成手順
+- [CLIB-NOTES.md](docs/CLIB-NOTES.md) — SX タスク文脈での C ライブラリの挙動
+- [DEBUG-NOTES.md](docs/DEBUG-NOTES.md) — デバッガの検討 (純正 SDB.X と ix68k MCP)
+- [BOOK-NOTES.md](docs/BOOK-NOTES.md) — 参照した SX-WINDOW 書籍 2 冊の調査
+- [MUSIC-NOTES.md](docs/MUSIC-NOTES.md) — music3 ライブラリと OPMDRV3.X のインターフェース仕様
 
 ## ライセンスと由来
 
