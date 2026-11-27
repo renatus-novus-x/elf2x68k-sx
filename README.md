@@ -1,86 +1,86 @@
 # elf2x68k-sx
 
-[日本語版 README](README.ja.md)
+[English README](README.en.md)
 
-An SX-WINDOW development kit for the [elf2x68k](https://github.com/yunkya2/elf2x68k)
-cross toolchain. Build GUI applications for SX-WINDOW (Sharp's window system
-for the X68000, running on Human68k) from a modern host, with a custom startup
-code and SX call wrappers — no native X68000 build tools required.
+[elf2x68k](https://github.com/yunkya2/elf2x68k) クロスツールチェーン用の
+SX-WINDOW 開発環境です。X68000 のウィンドウシステム SX-WINDOW
+(Human68k 上で動作) 向けの GUI アプリケーションを、自作の起動コードと
+SX コールラッパを使って、現代のホスト環境からビルドできます。
+X68000 ネイティブのビルドツールは不要です。
 
-## What you get
+## 内容
 
-- **SX startup code** (`sxstart.s` + `sxinit.c`) that replaces the official
-  `__MAINR.O`: Xcmdhead module header, task adoption via the (undocumented)
-  $A41E call, heap/stack allocated through the SX Memory Manager, and
-  argc/argv/environ construction, atexit and exit-time stdio flush.
-- **651 SX call wrappers**: 23 hand-written (`sxglue.s`) plus 628 generated
-  from a measured extraction of the original SXLIB.L wrapper code and
-  **byte-verified** against it (`libsxglue.a`, sources in
-  `samples/glue_parts/`).
-- **Resource creation** without the official resource linker: an SX
-  application writes its own `.LB` file through the Resource Manager
-  (`tools/resmake.c`, consumer example `tools/respic.c`).
-- **All 34 samples from the official Workroom SX-68K development kit**,
-  ported and building with this environment (`samples/`); every one was
-  run-verified on an emulator (pix68k, SX-WINDOW ver3.1).
+- **SX 専用起動コード** (`sxstart.s` + `sxinit.c`): 純正の `__MAINR.O` を
+  置き換えるもの。Xcmdhead モジュールヘッダ、未掲載コール $A41E による
+  タスク化、SX メモリマネージャ経由のヒープ/スタック確保、argc/argv/
+  environ の構築、atexit と終了時の標準出力フラッシュまで備えます。
+- **SX コールラッパ 651 関数**: 手書きの 23 関数 (`sxglue.s`) と、純正
+  SXLIB.L のラッパコードを実測抽出して機械生成し、**原本とバイト単位で
+  一致を検証した** 628 関数 (`libsxglue.a`、ソースは `samples/glue_parts/`)。
+- **リソース作成手順**: 純正のリソースリンカを使わず、SX アプリ自身が
+  リソースマネージャ経由で `.LB` ファイルを書く方式 (`tools/resmake.c`、
+  利用側の例 `tools/respic.c`)。
+- **純正開発キット Workroom SX-68K のサンプル全 34 件** を本環境で
+  ビルドできる形で収録 (`samples/`)。全件エミュレータ (pix68k、
+  SX-WINDOW ver3.1) で起動確認済みです。
 
-## Requirements
+## 必要なもの
 
-- The elf2x68k cross toolchain (`m68k-xelf-gcc` etc.) on your `PATH`.
-- To run the built applications: SX-WINDOW ver3.1 on an X68000 or an
-  emulator. This repository does not contain SX-WINDOW itself or any part
-  of the original development kit binaries (see *License and provenance*).
+- elf2x68k クロスツールチェーン (`m68k-xelf-gcc` 等) が `PATH` にあること。
+- 実行側には X68000 実機またはエミュレータ上の SX-WINDOW ver3.1 が
+  必要です。本リポジトリには SX-WINDOW 本体や純正開発キットの
+  バイナリは含みません (「ライセンスと由来」参照)。
 
-## Build
+## ビルド
 
-The standard-window skeleton:
-
-```sh
-make            # produces skeleton-b.x (15,668 bytes)
-```
-
-This build is reproducible: a clean checkout produces a `skeleton-b.x`
-with md5 `2e0b321fa484ccf37ff4302cfeae8eb3`.
-
-Kit samples:
+標準ウィンドウのスケルトン:
 
 ```sh
-samples/build_sample.sh eventwr   # produces samples/eventwr/eventwr.x
+make            # skeleton-b.x (15,668 バイト) が生成される
 ```
 
-The image size matters: the SX kernel rejects a task image whose
-(text+data+bss) % 8 == 4 during task adoption. The Makefile and the sample
-build script pad the image automatically (`fixsize.py`).
+このビルドは再現性があり、クリーンなチェックアウトから生成した
+`skeleton-b.x` の md5 は `2e0b321fa484ccf37ff4302cfeae8eb3` です。
 
-## Known limitations (measured, see docs/)
+キットのサンプル:
 
-- `system()` / spawn-family calls crash the whole SX session — do not use.
-- `clock()` always returns -1 in an SX task.
-- Environment variables are the SX task environment (essentially `path`).
-- Launching elf2x68k binaries directly from DOS (FSX resident + COMMAND.X
-  shell) currently fails during task adoption; launch from SX instead.
-  This affects elf2x68k binaries in general, not only SX applications.
-- The alarm-clock sample uses stub shims for the commercial music3
-  library, so it displays the clock but plays no sound.
+```sh
+samples/build_sample.sh eventwr   # samples/eventwr/eventwr.x が生成される
+```
 
-## Documentation
+イメージサイズには注意点があります。(text+data+bss) を 8 で割った
+余りが 4 のイメージは、タスク化の際に SX カーネルが拒否します。
+Makefile とサンプルビルドスクリプトは `fixsize.py` で自動調整します。
 
-Detailed research notes (in Japanese) live in `docs/`:
+## 既知の制限 (実測、詳細は docs/)
 
-- `SXSTART-NOTES.md` — startup code design and the measured task-adoption model
-- `SXCALL-NOTES.md` — SX calling conventions and the SXLIB.L extraction
-- `RESOURCE-NOTES.md` — the `.LB` resource file format and creation procedure
-- `CLIB-NOTES.md` — C library behaviour in the SX task context
-- `DEBUG-NOTES.md` — debugger options (official SDB.X vs. ix68k MCP)
-- `BOOK-NOTES.md` — the two published SX-WINDOW books used as references
+- `system()` や spawn 系を呼ぶと SX ごと落下します。使用禁止です。
+- `clock()` は SX タスク内では常に -1 を返します。
+- 環境変数は SX のタスク環境 (実質 `path` のみ) が前提です。
+- DOS から直接起動する経路 (FSX 常駐 + COMMAND.X シェル) では、
+  elf2x68k 製バイナリ全般がタスク化で落下します。SX から起動して
+  ください。SX アプリに限らない elf2x68k 全般の既存問題です。
+- 目覚まし時計サンプルは商用 music3 ライブラリをスタブで吸収して
+  いるため、時計は表示されますが音は出ません。
 
-## License and provenance
+## ドキュメント
 
-This project is a product of analysing and modifying the SX-WINDOW
-development kit software, and is distributed under the terms of the kit's
-licence: free of charge only, source code together with object code, the
-licence document attached, and the original copyright notices retained.
-The licence text (in Japanese, Shift_JIS) is in `docs/SX-LICENSE.txt`.
-See `NOTICE.md` for which files come from the kit and which are original
-to this project. The original software's copyright holders are Sharp,
-Hudson, Keisoku Giken, Access and INC, as stated in the licence document.
+詳細な調査ノートは `docs/` にあります。
+
+- `SXSTART-NOTES.md` — 起動コードの設計とタスク化モデルの実測
+- `SXCALL-NOTES.md` — SX 呼び出し規約と SXLIB.L の抽出
+- `RESOURCE-NOTES.md` — `.LB` リソースファイルの形式と作成手順
+- `CLIB-NOTES.md` — SX タスク文脈での C ライブラリの挙動
+- `DEBUG-NOTES.md` — デバッガの検討 (純正 SDB.X と ix68k MCP)
+- `BOOK-NOTES.md` — 参照した SX-WINDOW 書籍 2 冊の調査
+
+## ライセンスと由来
+
+本プロジェクトは SX-WINDOW 開発キットのソフトウェアを解析・改変した
+成果物であり、キットの許諾条件 (無償配布のみ、ソースコードと
+オブジェクトコードの同時配布、許諾文書の添付、著作権表示の保持) に
+従って配布します。許諾文書 (日本語、Shift_JIS) は
+`docs/SX-LICENSE.txt` にあります。どのファイルがキット由来で、
+どれが本プロジェクトの成果物かは `NOTICE.md` を参照してください。
+原ソフトウェアの権利者は許諾文書に記載のとおり、シャープ、ハドソン、
+計測技研、アクセス、アイエヌシーです。
