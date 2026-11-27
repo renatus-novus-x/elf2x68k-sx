@@ -137,7 +137,16 @@ A案 .X の entry 0x488 の __main を読んだ結果:
   既存 sxglue.s の 23 件と合わせ **651 API** が elf2x68k から呼べる。
 - errno 尾部: MMChHdlNew ($A021) と MMHdlSizeSet ($A03A) のラッパは、エラー時に
   MMMemErrorGet ($A018) を呼び、返値を libc の errno へ格納してから元の結果を返す。
-  sxglue2 側では同形に手書きで再現 (オペランド部以外バイト一致)。
+  当初 sxglue2 側では同形に手書きで再現し「オペランド部以外バイト一致」にとどまって
+  いた (GAS の `movel %d0,errno` はオペランド部が 0 + 再配置になり、原本の番兵
+  46 ff 00 01 と異なる)。2026-11-27 に生成器 gen_glue.py を修正し、errno 格納を
+  オペコードワード 0x23c0 + 原本の番兵 0x46ff0001 をそのまま置き、`.reloc` で
+  R_68K_32 / errno の再配置を明示する形にした。これにより sxglue2.s の全 199 件
+  (クリーン抽出 197 件 + errno 尾部 2 件) がオペランド部を含めバイト完全一致
+  (verify.py のリテラル比較で確認)。リンク後は番兵が errno の実アドレスに
+  書き換わり、HLK が原本ライブラリをリンクした結果と同一になる。同じ HANDWRITTEN
+  ブロックは gen_archive.py も共有するため、アーカイブ経路も再生成時に同形になる。
+
   同じ尾部を持つ MM/RM 系 23 件 (MMHdlNew、RMResOpen 等) はサンプル未使用のため未対応。
 - TSCommunicateS の `cmp.w #-8194,%d0` は原本が CMPI ではなく「即値 EA の CMP」
   (b07c) で符号化されている。GAS は CMPI (0c40) を選ぶため、生成器では原本の
