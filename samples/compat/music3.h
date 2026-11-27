@@ -1,11 +1,10 @@
 /* compat/music3.h -- declaration shim for XC's <music3.h> (OPMDRV3
  * library). Only the functions the kit samples use. The
- * implementations in sxcompat.c are inert stubs: the genuine music3
- * library is part of the commercial XC package and drives OPMDRV3.X
- * through its resident interface. The alarm sample gates all music
- * use behind a real DOS CHMOD("OPM") presence check, so these stubs
- * are only reached when OPMDRV3.X is actually resident; they keep
- * the program functional (no sound is produced). */
+ * implementations in sxcompat.c are real: they drive the resident
+ * OPMDRV3.X through IOCS $F0 (_OPMDRV), replicating the genuine XC
+ * BASLIB.L wrappers (measured from XC 2.1's BASLIB.L and the
+ * OPMDRV3.X binary; see ../../docs/MUSIC-NOTES.md). Argument slots are
+ * int-wide, matching how XC passes its char arguments. */
 #ifndef _SXCOMPAT_MUSIC3_H
 #define _SXCOMPAT_MUSIC3_H
 int m_version(void);
