@@ -1,0 +1,3536 @@
+{
+ "protos": {
+  "MSSetCsr": [
+   "void",
+   "MsCsr **"
+  ],
+  "MSShieldCsr": [
+   "void",
+   "Rect *, LPoint"
+  ],
+  "MSMultiSet": [
+   "long",
+   "long"
+  ],
+  "EXAnimStart": [
+   "int",
+   "int, int, MsCsr ***"
+  ],
+  "KBMapGet": [
+   "char *",
+   "KBoard *"
+  ],
+  "KBShiftGet": [
+   "long",
+   "KBoard *"
+  ],
+  "KBShiftSet": [
+   "long",
+   "KBoard *, long"
+  ],
+  "KBSimulate": [
+   "int",
+   "KBoard *, long"
+  ],
+  "KBScan": [
+   "int",
+   "KBoard *"
+  ],
+  "KBGet": [
+   "int",
+   "KBoard *"
+  ],
+  "KBEmpty": [
+   "void",
+   "KBoard *"
+  ],
+  "KBInit": [
+   "KBoard *",
+   "int, int"
+  ],
+  "KBTini": [
+   "void",
+   "KBoard *"
+  ],
+  "KBOldOnGet": [
+   "BOOLEAN",
+   "KBoard *"
+  ],
+  "KBOldOnSet": [
+   "BOOLEAN",
+   "KBoard *, BOOLEAN"
+  ],
+  "KBFlagGet": [
+   "int",
+   "KBoard *"
+  ],
+  "KBFlagSet": [
+   "int",
+   "KBoard *, int"
+  ],
+  "KMEmpty": [
+   "void",
+   "Key *"
+  ],
+  "KMPost": [
+   "int",
+   "Key *, int, int"
+  ],
+  "KMSimulate": [
+   "int",
+   "Key *, int"
+  ],
+  "KMTask": [
+   "void",
+   "Key *"
+  ],
+  "KMInit": [
+   "Key *",
+   "long"
+  ],
+  "KMTini": [
+   "void",
+   "Key *"
+  ],
+  "CMOpen": [
+   "ifdef __PROTO_TYPE\r\n\r\nControl **",
+   "Window *, Rect *, const _LASCII, BOOLEAN, int, int, int, int, long"
+  ],
+  "CMDispose": [
+   "int",
+   "Control **"
+  ],
+  "CMKill": [
+   "int",
+   "Window *"
+  ],
+  "CMHide": [
+   "int",
+   "Control **"
+  ],
+  "CMShow": [
+   "int",
+   "Control **"
+  ],
+  "CMDraw": [
+   "int",
+   "Window *"
+  ],
+  "CMDrawOne": [
+   "int",
+   "Control **"
+  ],
+  "CMValueSet": [
+   "int",
+   "Control **, int"
+  ],
+  "CMValueGet": [
+   "int",
+   "Control **"
+  ],
+  "CMMinSet": [
+   "int",
+   "Control **, int"
+  ],
+  "CMMinGet": [
+   "int",
+   "Control **"
+  ],
+  "CMMaxSet": [
+   "int",
+   "Control **, int"
+  ],
+  "CMMaxGet": [
+   "int",
+   "Control **"
+  ],
+  "CMMove": [
+   "int",
+   "Control **, LPoint"
+  ],
+  "CMSize": [
+   "int",
+   "Control **, LPoint"
+  ],
+  "CMShine": [
+   "int",
+   "Control **, int"
+  ],
+  "CMFind": [
+   "int",
+   "LPoint, Window *, Control ***"
+  ],
+  "CMRefer": [
+   "Control **",
+   "int, Window *"
+  ],
+  "CMTitleGet": [
+   "int",
+   "Control **, _LASCII"
+  ],
+  "CMDraws": [
+   "int",
+   "Window *, Region **"
+  ],
+  "CMTitleSet": [
+   "int",
+   "Control **, const _LASCII"
+  ],
+  "CMOptionGet": [
+   "unsigned short",
+   "Control **"
+  ],
+  "CMOptionSet": [
+   "void",
+   "Control **, unsigned short"
+  ],
+  "CMUserGet": [
+   "long",
+   "Control **"
+  ],
+  "CMUserSet": [
+   "void",
+   "Control **, long"
+  ],
+  "CMDefDataGet": [
+   "long",
+   "Control **"
+  ],
+  "CMDefDataSet": [
+   "void",
+   "Control **, long"
+  ],
+  "DMFontSet": [
+   "void",
+   "int"
+  ],
+  "DMOpen": [
+   "Dialog *",
+   "Dialog *, Rect *, const _LASCII, BOOLEAN, int, Window *, BOOLEAN, long, _Handle"
+  ],
+  "DMRefer": [
+   "Dialog *",
+   "int, Dialog *, Window *"
+  ],
+  "DMClose": [
+   "int",
+   "Dialog *"
+  ],
+  "DMDispose": [
+   "int",
+   "Dialog *"
+  ],
+  "DMDraw": [
+   "int",
+   "Dialog *"
+  ],
+  "DIGet": [
+   "int",
+   "Dialog *, int, short *, Handle *, Rect *"
+  ],
+  "DISet": [
+   "int",
+   "Dialog *, int, short, Handle, Rect *"
+  ],
+  "DITGet": [
+   "int",
+   "short, Handle, _LASCII"
+  ],
+  "DITSet": [
+   "int",
+   "short, Handle, const _LASCII"
+  ],
+  "DITSelect": [
+   "int",
+   "Dialog *, int, long, long"
+  ],
+  "DIUpdate": [
+   "int",
+   "Dialog *, Region **"
+  ],
+  "DMBeep": [
+   "int",
+   "int"
+  ],
+  "DIHide": [
+   "int",
+   "Dialog *, int"
+  ],
+  "DIShow": [
+   "int",
+   "Dialog *, int"
+  ],
+  "DMError": [
+   "int",
+   "int, const char *"
+  ],
+  "EMSet": [
+   "int",
+   "int, long"
+  ],
+  "EMGet": [
+   "BOOLEAN",
+   "int, Event *"
+  ],
+  "EMScan": [
+   "int",
+   "int, Event *"
+  ],
+  "EMKMapGet": [
+   "void",
+   "char **"
+  ],
+  "EMClean": [
+   "int",
+   "int, int"
+  ],
+  "EMMaskSet": [
+   "void",
+   "int"
+  ],
+  "EMDClickSet": [
+   "void",
+   "unsigned long"
+  ],
+  "EMBlinkSet": [
+   "void",
+   "unsigned long"
+  ],
+  "MNRefer": [
+   "Menu **",
+   "int"
+  ],
+  "MNSelect": [
+   "int",
+   "Menu **, LPoint"
+  ],
+  "MNConvert": [
+   "Menu **",
+   "Menu **, const char *, int"
+  ],
+  "MNSelect2": [
+   "int",
+   "Menu **, LPoint, Rect *"
+  ],
+  "PMOpen": [
+   "int",
+   "int"
+  ],
+  "PMSetDefault": [
+   "int",
+   "Print **"
+  ],
+  "PMValidate": [
+   "int",
+   "Print **"
+  ],
+  "PMImageDialog": [
+   "int",
+   "Print **"
+  ],
+  "PMStrDialog": [
+   "int",
+   "Print **"
+  ],
+  "PMEnvCopy": [
+   "int",
+   "Print **, Print **"
+  ],
+  "PMJobCopy": [
+   "int",
+   "Print **, Print **"
+  ],
+  "PMOpenImage": [
+   "Graph *",
+   "Print **"
+  ],
+  "PMRecordPage": [
+   "int",
+   "Rect *"
+  ],
+  "PMAction": [
+   "int",
+   "int"
+  ],
+  "PMDrawString": [
+   "int",
+   "Print **, char **, long, int"
+  ],
+  "PMDrvrCtrl": [
+   "int",
+   "int, ..."
+  ],
+  "PMMaxRect": [
+   "int",
+   "Print **, int, Rect *"
+  ],
+  "PMSaveEnv": [
+   "int",
+   "Print **"
+  ],
+  "PMDrvrInfo": [
+   "int",
+   "int, PDrvrInfo *"
+  ],
+  "RMRscAdd": [
+   "_Handle",
+   "long, int, _Handle, long"
+  ],
+  "RMRscRemove": [
+   "int",
+   "long, int"
+  ],
+  "RMTypeRemove": [
+   "int",
+   "long"
+  ],
+  "RMResOpen": [
+   "Handle",
+   "const char *"
+  ],
+  "RMRscGet": [
+   "_Handle",
+   "long, int"
+  ],
+  "RMResClose": [
+   "int",
+   "const char *"
+  ],
+  "RMCurResSet": [
+   "Handle",
+   "Handle"
+  ],
+  "RMRscRelease": [
+   "int",
+   "_Handle"
+  ],
+  "RMRscDetach": [
+   "int",
+   "_Handle"
+  ],
+  "RMMaxIDGet": [
+   "int",
+   "long"
+  ],
+  "RMResSave": [
+   "int",
+   "const char *"
+  ],
+  "RMHdlToRsc": [
+   "Handle",
+   "_Handle"
+  ],
+  "RMResLinkGet": [
+   "Handle",
+   "Handle"
+  ],
+  "RMResTypeList": [
+   "int",
+   "int *, long ***, Handle"
+  ],
+  "RMResIDList": [
+   "int",
+   "int *, short ***, Handle, long"
+  ],
+  "GMOpenGraph": [
+   "ifdef __PROTO_TYPE\r\n\r\nint",
+   "int, Graph *"
+  ],
+  "GMCloseGraph": [
+   "int",
+   "Graph *"
+  ],
+  "GMInitGraph": [
+   "int",
+   "Graph *"
+  ],
+  "GMSetGraph": [
+   "int",
+   "Graph *"
+  ],
+  "GMCopyGraph": [
+   "int",
+   "Graph *, Graph *"
+  ],
+  "GMMoveGraph": [
+   "void",
+   "LPoint"
+  ],
+  "GMSlideGraph": [
+   "void",
+   "LPoint"
+  ],
+  "GMSetClip": [
+   "int",
+   "Region **"
+  ],
+  "GMGetClip": [
+   "int",
+   "Region **"
+  ],
+  "GMClipRect": [
+   "int",
+   "Rect *"
+  ],
+  "GMSetHome": [
+   "int",
+   "LPoint"
+  ],
+  "GMSetGraphSize": [
+   "int",
+   "LPoint"
+  ],
+  "GMSetBitmap": [
+   "int",
+   "Bitmap *"
+  ],
+  "GMLocalToGlobal": [
+   "LPoint",
+   "LPoint"
+  ],
+  "GMGlobalToLocal": [
+   "LPoint",
+   "LPoint"
+  ],
+  "GMPenSize": [
+   "LPoint",
+   "LPoint"
+  ],
+  "GMPenMode": [
+   "int",
+   "int"
+  ],
+  "GMPenPat": [
+   "BitImg *",
+   "BitImg *"
+  ],
+  "GMExPat": [
+   "BitImg *",
+   "BitImg *"
+  ],
+  "GMForeColor": [
+   "int",
+   "int"
+  ],
+  "GMBackColor": [
+   "int",
+   "int"
+  ],
+  "GMAPage": [
+   "int",
+   "int"
+  ],
+  "GMGetPen": [
+   "void",
+   "Pen *"
+  ],
+  "GMSetPen": [
+   "void",
+   "Pen *"
+  ],
+  "GMNullRect": [
+   "void",
+   "Rect *"
+  ],
+  "GMSizeRect": [
+   "int",
+   "Rect *, LPoint"
+  ],
+  "GMAndRects": [
+   "int",
+   "int, Rect *, Rect *, Rect *, ..."
+  ],
+  "GMMoveRect": [
+   "int",
+   "Rect *, LPoint"
+  ],
+  "GMSlideRect": [
+   "int",
+   "Rect *, LPoint"
+  ],
+  "GMInsetRect": [
+   "int",
+   "Rect *, LPoint"
+  ],
+  "GMAndRect": [
+   "int",
+   "Rect *, Rect *, Rect *"
+  ],
+  "GMOrRect": [
+   "int",
+   "Rect *, Rect *, Rect *"
+  ],
+  "GMPtInRect": [
+   "BOOLEAN",
+   "Rect *, LPoint"
+  ],
+  "GMEqualRect": [
+   "BOOLEAN",
+   "Rect *, Rect *"
+  ],
+  "GMEmptyRect": [
+   "BOOLEAN",
+   "Rect *"
+  ],
+  "GMAdjustRect": [
+   "int",
+   "Rect *, Rect *, Rect *"
+  ],
+  "GMDisposeRgn": [
+   "int",
+   "Region **"
+  ],
+  "GMCloseRgn": [
+   "int",
+   "Region **"
+  ],
+  "GMNullRgn": [
+   "int",
+   "Region **"
+  ],
+  "GMRectRgn": [
+   "int",
+   "Region **, Rect *"
+  ],
+  "GMCopyRgn": [
+   "int",
+   "Region **, Region **"
+  ],
+  "GMMoveRgn": [
+   "int",
+   "Region **, LPoint"
+  ],
+  "GMSlideRgn": [
+   "int",
+   "Region **, LPoint"
+  ],
+  "GMInsetRgn": [
+   "int",
+   "Region **, LPoint"
+  ],
+  "GMAndRgn": [
+   "int",
+   "Region **, Region **, Region **"
+  ],
+  "GMOrRgn": [
+   "int",
+   "Region **, Region **, Region **"
+  ],
+  "GMDiffRgn": [
+   "int",
+   "Region **, Region **, Region **"
+  ],
+  "GMXorRgn": [
+   "int",
+   "Region **, Region **, Region **"
+  ],
+  "GMPtInRgn": [
+   "int",
+   "Region **, LPoint"
+  ],
+  "GMRectInRgn": [
+   "int",
+   "Region **, Rect *"
+  ],
+  "GMEqualRgn": [
+   "int",
+   "Region **, Region **"
+  ],
+  "GMEmptyRgn": [
+   "int",
+   "Region **"
+  ],
+  "GMImgToRgn": [
+   "int",
+   "Region **, Bitmap *, Rect *"
+  ],
+  "GMInitBitmap": [
+   "int",
+   "int, Bitmap *"
+  ],
+  "GMMove": [
+   "void",
+   "LPoint"
+  ],
+  "GMMoveRel": [
+   "void",
+   "LPoint"
+  ],
+  "GMLine": [
+   "int",
+   "LPoint"
+  ],
+  "GMLineRel": [
+   "int",
+   "LPoint"
+  ],
+  "GMFrameRect": [
+   "int",
+   "Rect *"
+  ],
+  "GMFillRect": [
+   "int",
+   "Rect *"
+  ],
+  "GMFrameOval": [
+   "int",
+   "Rect *"
+  ],
+  "GMFillOval": [
+   "int",
+   "Rect *"
+  ],
+  "GMFrameRRect": [
+   "int",
+   "Rect *, LPoint"
+  ],
+  "GMFillRRect": [
+   "int",
+   "Rect *, LPoint"
+  ],
+  "GMFrameArc": [
+   "int",
+   "Rect *, int, int"
+  ],
+  "GMFillArc": [
+   "int",
+   "Rect *, int, int"
+  ],
+  "GMFrameRgn": [
+   "int",
+   "Region **"
+  ],
+  "GMFillRgn": [
+   "int",
+   "Region **"
+  ],
+  "GMFramePoly": [
+   "int",
+   "Polygon **"
+  ],
+  "GMFillPoly": [
+   "int",
+   "Polygon **"
+  ],
+  "GMScroll": [
+   "int",
+   "Rect *, LPoint, Region **"
+  ],
+  "GMCopy": [
+   "int",
+   "Bitmap *, Bitmap *, Rect *, Rect *, int, Region **"
+  ],
+  "GMCopyMask": [
+   "int",
+   "Bitmap *, Bitmap *, Bitmap *, Rect *, LPoint, Rect *"
+  ],
+  "GMPlotImg": [
+   "int",
+   "BitImg *, Rect *, int"
+  ],
+  "GMPutRImg": [
+   "int",
+   "RectImg *, LPoint"
+  ],
+  "GMDupHImg": [
+   "int",
+   "BitImg *, LPoint, int, int"
+  ],
+  "GMDupVImg": [
+   "int",
+   "BitImg *, LPoint, int, int"
+  ],
+  "GMDupHRImg": [
+   "int",
+   "RectImg *, LPoint, int"
+  ],
+  "GMDupVRImg": [
+   "int",
+   "RectImg *, LPoint, int"
+  ],
+  "GMFontKind": [
+   "int",
+   "int"
+  ],
+  "GMFontFace": [
+   "int",
+   "int"
+  ],
+  "GMFontMode": [
+   "int",
+   "int"
+  ],
+  "GMFontSize": [
+   "LPoint",
+   "LPoint"
+  ],
+  "GMDrawChar": [
+   "int",
+   "int"
+  ],
+  "GMDrawStrL": [
+   "int",
+   "const _LASCII"
+  ],
+  "GMDrawStr": [
+   "int",
+   "const char *, long, int"
+  ],
+  "GMDrawStrZ": [
+   "int",
+   "const char *"
+  ],
+  "GMCharWidth": [
+   "long",
+   "int"
+  ],
+  "GMStrLWidth": [
+   "long",
+   "const _LASCII"
+  ],
+  "GMStrWidth": [
+   "long",
+   "const char *, long, int"
+  ],
+  "GMStrLength": [
+   "int",
+   "const char *, long, int"
+  ],
+  "GMOpenScript": [
+   "int",
+   "Region **"
+  ],
+  "GMCloseScript": [
+   "int",
+   "GScript **"
+  ],
+  "GMDisposeScript": [
+   "int",
+   "GScript **"
+  ],
+  "GMDrawScript": [
+   "int",
+   "GScript **, Rect *"
+  ],
+  "GMGetScript": [
+   "long",
+   "GScript **, long"
+  ],
+  "GMClosePoly": [
+   "int",
+   "Polygon **"
+  ],
+  "GMDisposePoly": [
+   "int",
+   "Polygon **"
+  ],
+  "GMShadowStrZ": [
+   "int",
+   "const char *, LPoint"
+  ],
+  "GMShadowRect": [
+   "int",
+   "Rect *"
+  ],
+  "GMInvertRect": [
+   "int",
+   "Rect *, int"
+  ],
+  "GMInvertBits": [
+   "int",
+   "LPoint, Bitmap *"
+  ],
+  "GMMapPt": [
+   "LPoint",
+   "LPoint, Rect *, Rect *"
+  ],
+  "GMMapRect": [
+   "void",
+   "Rect *, Rect *, Rect *"
+  ],
+  "GMMapPoly": [
+   "void",
+   "Polygon **, Rect *, Rect *"
+  ],
+  "GMMapRgn": [
+   "void",
+   "Region **, Rect *, Rect *"
+  ],
+  "GMScalePt": [
+   "LPoint",
+   "LPoint, Rect *, Rect *"
+  ],
+  "GMDrawG16": [
+   "void",
+   "TX16 *, LPoint"
+  ],
+  "GMGetPixel": [
+   "int",
+   "Bitmap *, LPoint"
+  ],
+  "GMCalcMask": [
+   "int",
+   "BitImg *, BitImg *, int, int, int, int"
+  ],
+  "GMCalcFrame": [
+   "int",
+   "BitImg *, BitImg *, int, int, int, int"
+  ],
+  "SXLongMul": [
+   "void *",
+   "void *, long, long"
+  ],
+  "SXFixRound": [
+   "int",
+   "long"
+  ],
+  "SXFixMul": [
+   "long",
+   "long, long"
+  ],
+  "SXFixDiv": [
+   "long",
+   "int, int"
+  ],
+  "GMStrZWidth": [
+   "long",
+   "const char *"
+  ],
+  "GMTransImg": [
+   "int",
+   "Bitmap *, Bitmap *, Rect *, Rect *"
+  ],
+  "GMFillRImg": [
+   "int",
+   "RectImg *, LPoint"
+  ],
+  "GMFillImg": [
+   "int",
+   "BitImg *, Rect *"
+  ],
+  "GMSlidedRgn": [
+   "int",
+   "Region **, Region **, LPoint"
+  ],
+  "GMPaintRgn": [
+   "int",
+   "Region **, Bitmap *, LPoint"
+  ],
+  "GMSetRgnLine": [
+   "int",
+   "int"
+  ],
+  "GMInitGraphMode": [
+   "int",
+   "int"
+  ],
+  "GMExgGraph": [
+   "Graph *",
+   "Graph *"
+  ],
+  "GMExgBitmap": [
+   "Bitmap *",
+   "Bitmap *"
+  ],
+  "GMCalcBitmap": [
+   "int",
+   "Bitmap *"
+  ],
+  "GMCalcScrnSize": [
+   "long",
+   "Bitmap *"
+  ],
+  "GMNewBits": [
+   "Bits **",
+   "int, Rect *, int"
+  ],
+  "GMDisposeBits": [
+   "void",
+   "Bits **"
+  ],
+  "GMLockBits": [
+   "int",
+   "Bits **"
+  ],
+  "GMUnlockBits": [
+   "int",
+   "Bits **"
+  ],
+  "GMItalicRect": [
+   "int",
+   "Rect *"
+  ],
+  "GMItalicRgn": [
+   "int",
+   "Region **, Rect *"
+  ],
+  "GMFreeBits": [
+   "void",
+   "Bits **"
+  ],
+  "GMCalcGraph": [
+   "int",
+   "Graph *"
+  ],
+  "GMPackImage": [
+   "long",
+   "void *, void *, long"
+  ],
+  "GMUnpackImage": [
+   "long",
+   "void *, void *, long"
+  ],
+  "GMAdjustPt": [
+   "LPoint",
+   "LPoint, Rect *"
+  ],
+  "GMPutImg": [
+   "int",
+   "BitImg *, Rect *"
+  ],
+  "GMCenterRect": [
+   "int",
+   "Rect *, Rect *, LPoint, int"
+  ],
+  "GMScrewRect": [
+   "int",
+   "Rect *"
+  ],
+  "GMAndRectRgn": [
+   "int",
+   "Region **, Region **, Rect *"
+  ],
+  "GMOrRectRgn": [
+   "int",
+   "Region **, Region **, Rect *"
+  ],
+  "GMDiffRectRgn": [
+   "int",
+   "Region **, Region **, Rect *"
+  ],
+  "GMXorRectRgn": [
+   "int",
+   "Region **, Region **, Rect *"
+  ],
+  "GMCharKind": [
+   "int",
+   "int"
+  ],
+  "GMDiffRgnRect": [
+   "int",
+   "Region **, Rect *, Region **"
+  ],
+  "GMDrawGsOne": [
+   "int",
+   "GSOneEnv *"
+  ],
+  "GMPtInImg": [
+   "int",
+   "RectImg *, LPoint, int"
+  ],
+  "GMFrameNPoly": [
+   "int",
+   "NPoly *, NPolyEnv *"
+  ],
+  "GMFillNPoly": [
+   "int",
+   "NPoly *, NPolyEnv *"
+  ],
+  "GMNPolyFrRgn": [
+   "Region **",
+   "Region **, NPoly *, NPolyEnv *, Rect *"
+  ],
+  "GMNPolyFlRgn": [
+   "Region **",
+   "Region **, NPoly *, NPolyEnv *, Rect *"
+  ],
+  "GMPtInNPoly": [
+   "BOOLEAN",
+   "NPoly *, NPolyEnv *, LPoint"
+  ],
+  "GMPtOnNPoly": [
+   "BOOLEAN",
+   "NPoly *, NPolyEnv *, LPoint"
+  ],
+  "GMRecordScript": [
+   "int",
+   "_Handle, long, long"
+  ],
+  "GMNLineRel": [
+   "int",
+   "LPoint, NPolyEnv *"
+  ],
+  "GMNLine": [
+   "int",
+   "LPoint, NPolyEnv *"
+  ],
+  "GMRecordPoly": [
+   "int",
+   "LPoint"
+  ],
+  "GMSetFlattness": [
+   "int",
+   "int"
+  ],
+  "GMDrawBezier": [
+   "int",
+   "LPoint, LPoint, LPoint"
+  ],
+  "GMDrawBSpline": [
+   "int",
+   "LPoint, LPoint"
+  ],
+  "GMSplitBezier": [
+   "int",
+   "LPoint, LPoint, LPoint, long, SpltBz *"
+  ],
+  "GMSplitBSpline": [
+   "int",
+   "LPoint, LPoint, long, SpltBSp *"
+  ],
+  "GMPtOnBezier": [
+   "long",
+   "LPoint, LPoint, LPoint, LPoint"
+  ],
+  "GMPtOnBSpline": [
+   "long",
+   "LPoint, LPoint, LPoint"
+  ],
+  "FMSetCacheSize": [
+   "int",
+   "int"
+  ],
+  "FMSetSpaceWidth": [
+   "int",
+   "int"
+  ],
+  "FMSetTracking": [
+   "int",
+   "int"
+  ],
+  "FMGetKerningWidth": [
+   "int",
+   "int, int"
+  ],
+  "FMFontMenuSelect": [
+   "int",
+   "LPoint"
+  ],
+  "FMGetFontPolyData": [
+   "NPoly *",
+   "int"
+  ],
+  "MMBlockMstGet": [
+   "Master *",
+   "Heap *, Block *"
+  ],
+  "MMMemCompact": [
+   "Block *",
+   "Heap *, long"
+  ],
+  "MMMemPurge": [
+   "Block *",
+   "Heap *, long"
+  ],
+  "MMMemMelt": [
+   "Block *",
+   "Heap *, long"
+  ],
+  "MMMemReserve": [
+   "Block *",
+   "Heap *, long"
+  ],
+  "MMMemSizeFree": [
+   "long",
+   "Heap *"
+  ],
+  "MMMemSizeComp": [
+   "long",
+   "Heap *"
+  ],
+  "MMMemSizePurg": [
+   "long",
+   "Heap *"
+  ],
+  "MMMemSizeMelt": [
+   "long",
+   "Heap *"
+  ],
+  "MMMemErrorSet": [
+   "int",
+   "int"
+  ],
+  "MMChSet": [
+   "void",
+   "Heap *"
+  ],
+  "MMChPtrNew": [
+   "Pointer",
+   "long"
+  ],
+  "MMChHdlNew": [
+   "_Handle",
+   "long"
+  ],
+  "MMChCompact": [
+   "Block *",
+   "long"
+  ],
+  "MMChPurge": [
+   "Block *",
+   "long"
+  ],
+  "MMChMelt": [
+   "Block *",
+   "long"
+  ],
+  "MMChReserve": [
+   "Block *",
+   "long"
+  ],
+  "MMPtrNew": [
+   "Pointer",
+   "Heap *, long"
+  ],
+  "MMPtrHeap": [
+   "Heap *",
+   "Pointer"
+  ],
+  "MMPtrDispose": [
+   "void",
+   "Pointer"
+  ],
+  "MMPtrSizeGet": [
+   "long",
+   "Pointer"
+  ],
+  "MMPtrSizeSet": [
+   "int",
+   "Pointer, long"
+  ],
+  "MMPtrPropGet": [
+   "int",
+   "Pointer"
+  ],
+  "MMPtrPropSet": [
+   "int",
+   "Pointer, int"
+  ],
+  "MMMstAllocate": [
+   "int",
+   "Heap *"
+  ],
+  "MMMstBind": [
+   "Master *",
+   "Heap *"
+  ],
+  "MMHdlNew": [
+   "_Handle",
+   "Heap *, long"
+  ],
+  "MMHdlHeap": [
+   "Heap *",
+   "_Handle"
+  ],
+  "MMHdlDispose": [
+   "void",
+   "_Handle"
+  ],
+  "MMHdlSizeGet": [
+   "long",
+   "_Handle"
+  ],
+  "MMHdlSizeSet": [
+   "int",
+   "_Handle, long"
+  ],
+  "MMHdlEmpty": [
+   "int",
+   "_Handle"
+  ],
+  "MMHdlRealloc": [
+   "int",
+   "_Handle, long"
+  ],
+  "MMHdlMoveHi": [
+   "int",
+   "_Handle"
+  ],
+  "MMHdlPropGet": [
+   "int",
+   "_Handle"
+  ],
+  "MMHdlPropSet": [
+   "int",
+   "_Handle, int"
+  ],
+  "MMHdlLock": [
+   "void",
+   "_Handle"
+  ],
+  "MMHdlUnlock": [
+   "void",
+   "_Handle"
+  ],
+  "MMHdlPurge": [
+   "void",
+   "_Handle"
+  ],
+  "MMHdlNoPurge": [
+   "void",
+   "_Handle"
+  ],
+  "MMHdlIns": [
+   "int",
+   "_Handle, long, long"
+  ],
+  "MMHdlDel": [
+   "int",
+   "_Handle, long, long"
+  ],
+  "MMMemHiReserve": [
+   "Block *",
+   "Heap *, long"
+  ],
+  "MMPtrBlock": [
+   "Block *",
+   "Pointer"
+  ],
+  "MMHdlBlock": [
+   "Block *",
+   "_Handle"
+  ],
+  "MMHdlMstGet": [
+   "Master *",
+   "Heap *, void *"
+  ],
+  "MMChHiReserve": [
+   "Block *",
+   "long"
+  ],
+  "TSInitTsk": [
+   "ifdef __PROTO_TYPE\r\n\r\nHeap *",
+   "void *, void *, const char *, int, int, int, Handle *"
+  ],
+  "TSTiniCrtM": [
+   "int",
+   "int"
+  ],
+  "TSFock": [
+   "int",
+   "int, int, char *, const char *, const char *, long, int"
+  ],
+  "TSFockB": [
+   "int",
+   "int, BOOLEAN, const char *, const char *, const char *, char *"
+  ],
+  "TSFockSItem": [
+   "int",
+   "Handle"
+  ],
+  "TSFockIcon": [
+   "int",
+   "IcState *, int, BOOLEAN, char *, char *"
+  ],
+  "TSEventAvail": [
+   "int",
+   "int, TsEvent *"
+  ],
+  "TSGetEvent": [
+   "int",
+   "int, TsEvent *"
+  ],
+  "TSPostEventTsk": [
+   "int",
+   "long, long, int, BOOLEAN, BOOLEAN"
+  ],
+  "TSGetTdb": [
+   "int",
+   "Task *, int"
+  ],
+  "TSSetTdb": [
+   "int",
+   "Task *, int"
+  ],
+  "TSCommunicate": [
+   "int",
+   "int, TsEvent *, int"
+  ],
+  "TSMakeEvent": [
+   "int",
+   "long, long, int, BOOLEAN, BOOLEAN, TsEvent *"
+  ],
+  "TSSetStartMode": [
+   "void",
+   "int"
+  ],
+  "TSOpen": [
+   "int",
+   "const char *, int"
+  ],
+  "TSClose": [
+   "int",
+   "int"
+  ],
+  "TSRmDirH": [
+   "int",
+   "char **"
+  ],
+  "TSCopyH": [
+   "int",
+   "char **, char **"
+  ],
+  "TSMkDirH": [
+   "int",
+   "char **"
+  ],
+  "TSMoveH": [
+   "int",
+   "char **, char **"
+  ],
+  "TSCreate": [
+   "int",
+   "const char *, int"
+  ],
+  "TSDeleteH": [
+   "int",
+   "char **"
+  ],
+  "TSTrash": [
+   "int",
+   "char **, char **"
+  ],
+  "TSFiles": [
+   "int",
+   "void *, const char *, int"
+  ],
+  "TSNFiles": [
+   "int",
+   "void *, const char *, int"
+  ],
+  "TSCopyP": [
+   "int",
+   ")"
+  ],
+  "TSDeleteP": [
+   "int",
+   ")"
+  ],
+  "TSRmDirP": [
+   "int",
+   "const char *"
+  ],
+  "TSMkDirP": [
+   "int",
+   "const char *"
+  ],
+  "TSMoveP": [
+   "int",
+   "const char *, const char *"
+  ],
+  "TSChMod": [
+   "int",
+   "const char *, int"
+  ],
+  "TSWhatFile": [
+   "long",
+   "TsEvent *, const char *"
+  ],
+  "TSDeleteVoname": [
+   "int",
+   "const char *"
+  ],
+  "TSCreateVoname": [
+   "int",
+   "const char *"
+  ],
+  "TSSearchFileND": [
+   "long",
+   "const char *, char *, const char *"
+  ],
+  "TSGetOpen": [
+   "int",
+   "OpenFile ***"
+  ],
+  "TSPutDrag": [
+   "int",
+   "long, Handle"
+  ],
+  "TSGetDrag": [
+   "int",
+   ")"
+  ],
+  "TSBeginDrag": [
+   "int",
+   "LPoint"
+  ],
+  "TSEndDrag": [
+   "int",
+   "int"
+  ],
+  "TSPutScrap": [
+   "int",
+   "long, Handle"
+  ],
+  "TSGetScrap": [
+   "long",
+   "Scrap **"
+  ],
+  "TSSearchTrashpath": [
+   "int",
+   "char **"
+  ],
+  "TSSearchTrashfile": [
+   "int",
+   "char **"
+  ],
+  "TSSearchdpb": [
+   "int",
+   "int, int"
+  ],
+  "TSDrvctrl": [
+   "int",
+   "int, int"
+  ],
+  "TSDrvctrl2": [
+   "int",
+   "int, int"
+  ],
+  "SXCallWindM": [
+   "int",
+   "Window *, TsEvent *"
+  ],
+  "SXCallCtrlM": [
+   "int",
+   "Window *, TsEvent *, Control **, Control **, Rect *, Control ***"
+  ],
+  "SXInvalScBar": [
+   "int",
+   "Window *"
+  ],
+  "SXValidScBar": [
+   "int",
+   "Window *"
+  ],
+  "TSISRecToStr": [
+   "int",
+   "IcState *, char *"
+  ],
+  "TSCreateISFile": [
+   "int",
+   "char **, IcState *"
+  ],
+  "SXFileConnPath": [
+   "BOOLEAN",
+   "const char *, const char *"
+  ],
+  "SXFileInPath": [
+   "int",
+   "const char *, const char *"
+  ],
+  "SXFnamecmp": [
+   "int",
+   "const char *, int, const char *, int"
+  ],
+  "SXSearchFname": [
+   "long",
+   ")"
+  ],
+  "TSTakeParam": [
+   "int",
+   "const _LASCII, Rect *, char *, int, char **, char **"
+  ],
+  "TSFindTskn": [
+   "long",
+   "const char *, int"
+  ],
+  "TSDriveCheckAll": [
+   "int",
+   "BOOLEAN"
+  ],
+  "TSDriveCheck": [
+   "int",
+   "int"
+  ],
+  "TSISRecToExec": [
+   "int",
+   "IcState *, char *, _LASCII"
+  ],
+  "TSSetDtopMode": [
+   "void",
+   "BOOLEAN"
+  ],
+  "TSSearchOpen": [
+   "int",
+   "char **, int, int, OpenFile **"
+  ],
+  "TSCommunicateS": [
+   "int",
+   "int, TsEvent *, int"
+  ],
+  "TSSearchFile2": [
+   "long",
+   "int, int, void *, const char *, char *, const char *"
+  ],
+  "TSSearchFile": [
+   "long",
+   "const char *, char *, const char *"
+  ],
+  "SXStrCmp": [
+   "int",
+   "const char *, const char *, int"
+  ],
+  "TSCreateISBadge": [
+   "int",
+   "IcState *, int, int"
+  ],
+  "TSGetCMDS": [
+   "int",
+   "int, char *"
+  ],
+  "TSFockCM": [
+   "int",
+   "int, BOOLEAN, int, const char *, const char *, char *"
+  ],
+  "TSPostEventTsk2": [
+   "int",
+   "long, long, int, BOOLEAN, BOOLEAN, int"
+  ],
+  "TSAnswer": [
+   "int",
+   "TsEvent *"
+  ],
+  "TSSendMes": [
+   "int",
+   "int, TsEvent *"
+  ],
+  "TSGetMes": [
+   "BOOLEAN",
+   "TsEvent *, BOOLEAN"
+  ],
+  "TSInitTsk2": [
+   "Heap *",
+   "void *, void *, const char *, int, BOOLEAN, int, char *, Handle *"
+  ],
+  "SXCallWindM2": [
+   "int",
+   "Window *, TsEvent *, Rect *"
+  ],
+  "TSBeginDrag2": [
+   "int",
+   "LPoint, void *, long"
+  ],
+  "SXGetVector": [
+   "void *",
+   "int"
+  ],
+  "SXSetVector": [
+   "void *",
+   "int, void *"
+  ],
+  "TSCellToStr": [
+   "long",
+   "Handle, char *, long, char ***"
+  ],
+  "TSFockMode": [
+   "int",
+   "const char *, char *, long *"
+  ],
+  "TSSetGraphMode": [
+   "int",
+   "BOOLEAN, int"
+  ],
+  "TSGetGraphMode": [
+   "long",
+   "long *"
+  ],
+  "SXGetDispRect": [
+   "int",
+   "Rect *"
+  ],
+  "TSAdjustRect": [
+   "void",
+   "Rect *, Rect *, int"
+  ],
+  "TSPostEventTsk3": [
+   "int",
+   "long, long, int, int, int, int, long, long"
+  ],
+  "TSAnswer2": [
+   "int",
+   "long, long, int, int, int, int, long, long"
+  ],
+  "TSErrDialogN": [
+   "int",
+   "int, const char *"
+  ],
+  "TSResOpen": [
+   "Handle",
+   "const char *"
+  ],
+  "TSResClose": [
+   "int",
+   "const char *"
+  ],
+  "TSResSave": [
+   "int",
+   "const char *"
+  ],
+  "TSCurResSet": [
+   "Handle",
+   "Handle"
+  ],
+  "TSRscAdd": [
+   "_Handle",
+   "long, int, _Handle, long"
+  ],
+  "TSRscGet": [
+   "_Handle",
+   "long, int"
+  ],
+  "TSRscRemove": [
+   "int",
+   "long, int"
+  ],
+  "TSTypeRemove": [
+   "int",
+   "long"
+  ],
+  "TSRscRelease": [
+   "int",
+   "_Handle"
+  ],
+  "TSRscDetach": [
+   "int",
+   "_Handle"
+  ],
+  "TSMaxIDGet": [
+   "int",
+   "long"
+  ],
+  "TSHdlToRsc": [
+   "Handle",
+   "_Handle"
+  ],
+  "TSResLinkGet": [
+   "Handle",
+   "Handle"
+  ],
+  "TSResRouteLink": [
+   "long",
+   "int, long"
+  ],
+  "TSResRouteGet": [
+   "long",
+   "int"
+  ],
+  "TSRscGet2": [
+   "_Handle",
+   ")"
+  ],
+  "TSRscGet3": [
+   "_Handle",
+   "long, int"
+  ],
+  "TSMaxIDGet2": [
+   "int",
+   "long, long"
+  ],
+  "TSFind": [
+   "Handle",
+   "_Handle, long *, long *"
+  ],
+  "TSCurResGet2": [
+   "Handle",
+   "long"
+  ],
+  "TSMaxIDGet3": [
+   "int",
+   "long"
+  ],
+  "TSResFileGet": [
+   "int",
+   "Handle, char *"
+  ],
+  "TSResRouteFind": [
+   "long",
+   "const char *, int, long"
+  ],
+  "TSResTypeList": [
+   "int",
+   "int *, long ***, Handle"
+  ],
+  "TSResIDList": [
+   "int",
+   "int *, short ***, Handle, long"
+  ],
+  "TSReferWM": [
+   "Window *",
+   "int, Window *, Window *"
+  ],
+  "TSReferCM": [
+   "Control **",
+   "int, Window *"
+  ],
+  "TSReferMN": [
+   "Menu **",
+   "int"
+  ],
+  "TSReferDM": [
+   "Dialog *",
+   "int, Dialog *, Window *"
+  ],
+  "TMSetRect": [
+   "int",
+   "TEdit **, Rect *, Rect *"
+  ],
+  "TMChangeText": [
+   "long",
+   "TEdit **, const char *, long"
+  ],
+  "TMIdle": [
+   "int",
+   "TEdit **"
+  ],
+  "TMCaret": [
+   "int",
+   "TEdit **, int"
+  ],
+  "TMDispose": [
+   "int",
+   "TEdit **"
+  ],
+  "TMUpDate": [
+   "int",
+   "TEdit **, Rect *"
+  ],
+  "TMSetText": [
+   "int",
+   "TEdit **, const char *, long"
+  ],
+  "TMGetText": [
+   "long",
+   "TEdit **, char *, long"
+  ],
+  "TMSetSelect": [
+   "int",
+   "TEdit **, long, long, long"
+  ],
+  "TMKey": [
+   "int",
+   "TEdit **, int"
+  ],
+  "TMStr": [
+   "int",
+   "TEdit **, const char *, long"
+  ],
+  "TMCalText": [
+   "int",
+   "TEdit **"
+  ],
+  "TMPinScroll": [
+   "int",
+   "TEdit **"
+  ],
+  "TMClick": [
+   "int",
+   "TEdit **, LPoint, int"
+  ],
+  "TMEvent": [
+   "int",
+   "TEdit **, TsEvent *"
+  ],
+  "TMCut": [
+   "int",
+   "TEdit **"
+  ],
+  "TMCopy": [
+   "int",
+   "TEdit **"
+  ],
+  "TMPaste": [
+   "int",
+   "TEdit **"
+  ],
+  "TMDelete": [
+   "int",
+   "TEdit **"
+  ],
+  "TMInsert": [
+   "int",
+   "TEdit **, const char *, long"
+  ],
+  "TMScrapHandle": [
+   "int",
+   "Handle *"
+  ],
+  "TMTextBox2": [
+   "int",
+   "const char *, long, Rect *, int, int"
+  ],
+  "TMCacheON": [
+   "int",
+   "TEdit **, long"
+  ],
+  "TMCacheOFF": [
+   "int",
+   "TEdit **"
+  ],
+  "TMCacheFlush": [
+   "int",
+   "TEdit **"
+  ],
+  "TMShow": [
+   "int",
+   "TEdit **"
+  ],
+  "TMHide": [
+   "int",
+   "TEdit **"
+  ],
+  "TMSelShow": [
+   "int",
+   "TEdit **"
+  ],
+  "TMSelHide": [
+   "int",
+   "TEdit **"
+  ],
+  "TMTextInWidth2": [
+   "int",
+   "TEdit **, const char *, long, int, int, BOOLEAN *"
+  ],
+  "TMTextWidth2": [
+   "int",
+   "TEdit **, const char *, long, int, int"
+  ],
+  "TMDrawText2": [
+   "int",
+   "TEdit **, const char *, long, int, int, BOOLEAN"
+  ],
+  "TMUpDate2": [
+   "int",
+   "TEdit **, TEHis *"
+  ],
+  "TMUpDate3": [
+   "int",
+   "TEdit **, Rect *"
+  ],
+  "TMCalCOLine": [
+   "int",
+   "TEdit **, TEColumn *, long"
+  ],
+  "TMCalLine": [
+   "int",
+   "TEdit **, TEColumn *, long, BOOLEAN"
+  ],
+  "TMLeftSel": [
+   "long",
+   "TEdit **"
+  ],
+  "TMRightSel": [
+   "long",
+   "TEdit **"
+  ],
+  "TMPointSel": [
+   "int",
+   "TEdit **, long, long, int"
+  ],
+  "TMOffsetSel": [
+   "int",
+   "TEdit **, long, int"
+  ],
+  "TMPointToLine": [
+   "long",
+   "TEdit **, long, long, TEColumn *"
+  ],
+  "TMCalSelPoint": [
+   "int",
+   "TEdit **"
+  ],
+  "TMSetView": [
+   "int",
+   "TEdit **, Rect *"
+  ],
+  "TMScroll": [
+   "int",
+   "TEdit **, long, long"
+  ],
+  "TMPointScroll": [
+   "int",
+   "TEdit **, long, long"
+  ],
+  "TMStr2": [
+   "int",
+   "TEdit **, const char *, long, TEHis *"
+  ],
+  "TMKeyToAsk": [
+   "int",
+   "TEdit **, TsEvent *"
+  ],
+  "TMNextCode": [
+   "long",
+   "TEdit **, int, BOOLEAN"
+  ],
+  "TMSetTextH": [
+   "int",
+   "TEdit **, char **, long"
+  ],
+  "TMOpen": [
+   "int",
+   "const char *, long, Rect *, int, int, TEdit ***"
+  ],
+  "TMNew2": [
+   "int",
+   "Rect *, Rect *, Graph *, TEdit ***"
+  ],
+  "TMNextCodeIn": [
+   "long",
+   "TEdit **, int"
+  ],
+  "TMSelReverse": [
+   "int",
+   "TEdit **, long, long"
+  ],
+  "TMSetSelCal": [
+   "int",
+   "TEdit **, long, long, long"
+  ],
+  "TMActivate2": [
+   "int",
+   "TEdit **"
+  ],
+  "TMDeactivate2": [
+   "int",
+   "TEdit **"
+  ],
+  "TMCheckSel": [
+   "int",
+   "TEdit **, long, long, long"
+  ],
+  "TMCalPoint2": [
+   "void",
+   "TEdit **, long, long *"
+  ],
+  "TMISZen": [
+   "int",
+   "TEdit **, long"
+  ],
+  "TMSetDestOffset": [
+   "int",
+   "TEdit **, long, long"
+  ],
+  "TMGetDestOffset": [
+   "void",
+   "TEdit **, long *"
+  ],
+  "TMGetSelect": [
+   "int",
+   "TEdit **, long *"
+  ],
+  "TMEventW": [
+   "int",
+   "TEdit **, TsEvent *"
+  ],
+  "TMUpDateExist": [
+   "int",
+   "TEdit **, BOOLEAN"
+  ],
+  "WMOpen": [
+   "Window *",
+   "Window *, Rect *, const _LASCII, BOOLEAN, int, Window *, BOOLEAN, long"
+  ],
+  "WMRefer": [
+   "Window *",
+   "int, Window *, Window *"
+  ],
+  "WMClose": [
+   "int",
+   "Window *"
+  ],
+  "WMDispose": [
+   "int",
+   "Window *"
+  ],
+  "WMFind": [
+   "int",
+   "LPoint, Window **"
+  ],
+  "WMSelect": [
+   "int",
+   "Window *"
+  ],
+  "WMCarry2": [
+   "int",
+   "Window *, Window *"
+  ],
+  "WMCarry": [
+   "int",
+   "Window *, Window *"
+  ],
+  "WMShine": [
+   "int",
+   "Window *, int"
+  ],
+  "WMMove": [
+   "int",
+   "Window *, LPoint, BOOLEAN"
+  ],
+  "WMSize": [
+   "int",
+   "Window *, LPoint, BOOLEAN"
+  ],
+  "WMGrow": [
+   "LPoint",
+   "Window *, LPoint, Rect *"
+  ],
+  "WMDrag": [
+   "int",
+   "Window *, LPoint, Rect *"
+  ],
+  "WMZoom": [
+   "int",
+   "Window *, int, BOOLEAN"
+  ],
+  "WMShow": [
+   "int",
+   "Window *"
+  ],
+  "WMHide": [
+   "int",
+   "Window *"
+  ],
+  "WMShowHide": [
+   "int",
+   "Window *, BOOLEAN"
+  ],
+  "WMCheckBox": [
+   "int",
+   "Window *, LPoint, int"
+  ],
+  "WMCheckCBox": [
+   "int",
+   "Window *, LPoint"
+  ],
+  "WMDrawGBox": [
+   "int",
+   "Window *"
+  ],
+  "WMUpdate": [
+   "int",
+   "Window *"
+  ],
+  "WMUpdtOver": [
+   "int",
+   "Window *"
+  ],
+  "WMAddRect": [
+   "int",
+   "Rect *"
+  ],
+  "WMAddRgn": [
+   "int",
+   "Region **"
+  ],
+  "WMSubRect": [
+   "int",
+   "Rect *"
+  ],
+  "WMSubRgn": [
+   "int",
+   "Region **"
+  ],
+  "WMGScriptSet": [
+   "int",
+   "GScript **"
+  ],
+  "WMTitleSet": [
+   "int",
+   "Window *, const _LASCII"
+  ],
+  "WMTitleGet": [
+   "int",
+   "Window *, _LASCII"
+  ],
+  "WMTIDSet": [
+   "int",
+   "long"
+  ],
+  "WMOptionSet": [
+   "void",
+   "unsigned short"
+  ],
+  "WMPtInGBox": [
+   "BOOLEAN",
+   "LPoint"
+  ],
+  "WSOpen": [
+   "Subwin *",
+   "Subwin *, Region **, unsigned long"
+  ],
+  "WSClose": [
+   "int",
+   "Subwin *"
+  ],
+  "WSDispose": [
+   "int",
+   "Subwin *"
+  ],
+  "WSEnlist": [
+   "int",
+   "Subwin *"
+  ],
+  "WSDelist": [
+   "int",
+   "Subwin *"
+  ]
+ },
+ "used": {
+  "DMError": [
+   "adjust",
+   "attrib",
+   "buttun",
+   "cash",
+   "chart",
+   "check",
+   "comm",
+   "cprint",
+   "drag",
+   "edialog",
+   "eventwr",
+   "figure",
+   "inpout",
+   "mitem",
+   "pcontrol",
+   "radio",
+   "scroll",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "slide",
+   "spaint",
+   "subwin",
+   "tedit",
+   "textwr",
+   "tmenu",
+   "wdialog"
+  ],
+  "GMSetGraph": [
+   "adjust",
+   "attrib",
+   "buttun",
+   "cash",
+   "chart",
+   "check",
+   "comm",
+   "cprint",
+   "drag",
+   "edialog",
+   "eventwr",
+   "figure",
+   "inpout",
+   "mitem",
+   "pcontrol",
+   "radio",
+   "scroll",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "slide",
+   "spaint",
+   "subwin",
+   "tedit",
+   "textwr",
+   "tmenu",
+   "wdialog"
+  ],
+  "GMForeColor": [
+   "adjust",
+   "attrib",
+   "buttun",
+   "cash",
+   "chart",
+   "check",
+   "comm",
+   "cprint",
+   "drag",
+   "edialog",
+   "eventwr",
+   "figure",
+   "inpout",
+   "mitem",
+   "pcontrol",
+   "radio",
+   "scroll",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "slide",
+   "spaint",
+   "subwin",
+   "tedit",
+   "textwr",
+   "tmenu",
+   "wdialog"
+  ],
+  "GMBackColor": [
+   "adjust",
+   "attrib",
+   "buttun",
+   "cash",
+   "chart",
+   "check",
+   "comm",
+   "cprint",
+   "drag",
+   "edialog",
+   "eventwr",
+   "figure",
+   "inpout",
+   "mitem",
+   "pcontrol",
+   "radio",
+   "scroll",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "slide",
+   "spaint",
+   "subwin",
+   "tedit",
+   "textwr",
+   "tmenu",
+   "wdialog"
+  ],
+  "GMSlideRect": [
+   "adjust",
+   "attrib",
+   "buttun",
+   "cash",
+   "chart",
+   "check",
+   "comm",
+   "cprint",
+   "drag",
+   "edialog",
+   "eventwr",
+   "figure",
+   "inpout",
+   "mitem",
+   "pcontrol",
+   "radio",
+   "scroll",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "slide",
+   "spaint",
+   "subwin",
+   "tedit",
+   "textwr",
+   "tmenu",
+   "wdialog"
+  ],
+  "GMMove": [
+   "attrib",
+   "buttun",
+   "cash",
+   "chart",
+   "eventwr",
+   "mitem",
+   "scroll",
+   "sdraw",
+   "slide",
+   "spaint",
+   "textwr",
+   "tmenu"
+  ],
+  "GMDrawStrZ": [
+   "attrib",
+   "buttun",
+   "cash",
+   "chart",
+   "eventwr",
+   "mitem",
+   "scroll",
+   "slide",
+   "textwr",
+   "tmenu"
+  ],
+  "TSEventAvail": [
+   "adjust",
+   "attrib",
+   "buttun",
+   "cash",
+   "chart",
+   "check",
+   "comm",
+   "cprint",
+   "drag",
+   "edialog",
+   "eventwr",
+   "figure",
+   "inpout",
+   "mitem",
+   "pcontrol",
+   "radio",
+   "scroll",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "slide",
+   "spaint",
+   "subwin",
+   "tedit",
+   "textwr",
+   "tmenu",
+   "wdialog"
+  ],
+  "TSGetTdb": [
+   "adjust",
+   "attrib",
+   "buttun",
+   "cash",
+   "chart",
+   "check",
+   "comm",
+   "cprint",
+   "drag",
+   "edialog",
+   "eventwr",
+   "figure",
+   "inpout",
+   "mitem",
+   "pcontrol",
+   "radio",
+   "scroll",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "slide",
+   "spaint",
+   "subwin",
+   "tedit",
+   "textwr",
+   "tmenu",
+   "wdialog"
+  ],
+  "SXCallWindM": [
+   "adjust",
+   "attrib",
+   "buttun",
+   "cash",
+   "chart",
+   "check",
+   "comm",
+   "cprint",
+   "drag",
+   "edialog",
+   "eventwr",
+   "figure",
+   "inpout",
+   "mitem",
+   "pcontrol",
+   "radio",
+   "scroll",
+   "sdraw",
+   "slide",
+   "spaint",
+   "subwin",
+   "textwr",
+   "tmenu",
+   "wdialog"
+  ],
+  "TSTakeParam": [
+   "adjust",
+   "attrib",
+   "buttun",
+   "cash",
+   "chart",
+   "check",
+   "comm",
+   "cprint",
+   "drag",
+   "edialog",
+   "eventwr",
+   "figure",
+   "inpout",
+   "mitem",
+   "pcontrol",
+   "radio",
+   "scroll",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "slide",
+   "spaint",
+   "subwin",
+   "tedit",
+   "textwr",
+   "tmenu",
+   "wdialog"
+  ],
+  "TSErrDialogN": [
+   "adjust",
+   "attrib",
+   "buttun",
+   "cash",
+   "chart",
+   "check",
+   "comm",
+   "cprint",
+   "drag",
+   "edialog",
+   "eventwr",
+   "figure",
+   "inpout",
+   "mitem",
+   "pcontrol",
+   "radio",
+   "scroll",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "slide",
+   "spaint",
+   "subwin",
+   "tedit",
+   "textwr",
+   "tmenu",
+   "wdialog"
+  ],
+  "WMOpen": [
+   "adjust",
+   "attrib",
+   "buttun",
+   "cash",
+   "chart",
+   "check",
+   "comm",
+   "cprint",
+   "drag",
+   "edialog",
+   "eventwr",
+   "figure",
+   "inpout",
+   "mitem",
+   "pcontrol",
+   "radio",
+   "scroll",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "slide",
+   "spaint",
+   "subwin",
+   "tedit",
+   "textwr",
+   "tmenu",
+   "wdialog"
+  ],
+  "WMDispose": [
+   "adjust",
+   "attrib",
+   "buttun",
+   "cash",
+   "chart",
+   "check",
+   "comm",
+   "cprint",
+   "drag",
+   "edialog",
+   "eventwr",
+   "figure",
+   "inpout",
+   "mitem",
+   "pcontrol",
+   "radio",
+   "scroll",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "slide",
+   "spaint",
+   "subwin",
+   "tedit",
+   "textwr",
+   "tmenu",
+   "wdialog"
+  ],
+  "WMFind": [
+   "adjust",
+   "attrib",
+   "buttun",
+   "cash",
+   "chart",
+   "check",
+   "comm",
+   "cprint",
+   "drag",
+   "edialog",
+   "eventwr",
+   "figure",
+   "inpout",
+   "mitem",
+   "pcontrol",
+   "radio",
+   "scroll",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "slide",
+   "spaint",
+   "subwin",
+   "tedit",
+   "textwr",
+   "tmenu",
+   "wdialog"
+  ],
+  "WMSelect": [
+   "adjust",
+   "attrib",
+   "buttun",
+   "cash",
+   "chart",
+   "check",
+   "comm",
+   "cprint",
+   "drag",
+   "edialog",
+   "eventwr",
+   "figure",
+   "inpout",
+   "mitem",
+   "pcontrol",
+   "radio",
+   "scroll",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "slide",
+   "spaint",
+   "subwin",
+   "tedit",
+   "textwr",
+   "tmenu",
+   "wdialog"
+  ],
+  "WMShow": [
+   "adjust",
+   "attrib",
+   "buttun",
+   "cash",
+   "chart",
+   "check",
+   "comm",
+   "cprint",
+   "drag",
+   "edialog",
+   "eventwr",
+   "figure",
+   "inpout",
+   "mitem",
+   "pcontrol",
+   "radio",
+   "scroll",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "slide",
+   "spaint",
+   "subwin",
+   "tedit",
+   "textwr",
+   "tmenu",
+   "wdialog"
+  ],
+  "WMUpdate": [
+   "adjust",
+   "attrib",
+   "buttun",
+   "cash",
+   "chart",
+   "check",
+   "comm",
+   "cprint",
+   "drag",
+   "edialog",
+   "eventwr",
+   "figure",
+   "inpout",
+   "mitem",
+   "pcontrol",
+   "radio",
+   "scroll",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "slide",
+   "spaint",
+   "subwin",
+   "tedit",
+   "textwr",
+   "tmenu",
+   "wdialog"
+  ],
+  "WMUpdtOver": [
+   "adjust",
+   "attrib",
+   "buttun",
+   "cash",
+   "chart",
+   "check",
+   "comm",
+   "cprint",
+   "drag",
+   "edialog",
+   "eventwr",
+   "figure",
+   "inpout",
+   "mitem",
+   "pcontrol",
+   "radio",
+   "scroll",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "slide",
+   "spaint",
+   "subwin",
+   "tedit",
+   "textwr",
+   "tmenu",
+   "wdialog"
+  ],
+  "GMFontMode": [
+   "buttun",
+   "chart",
+   "comm",
+   "drag",
+   "eventwr",
+   "inpout",
+   "mitem",
+   "scroll",
+   "sedit",
+   "seditf",
+   "slide",
+   "tedit",
+   "tmenu"
+  ],
+  "GMShadowStrZ": [
+   "cash",
+   "check",
+   "comm",
+   "cprint",
+   "eventwr",
+   "pcontrol",
+   "radio",
+   "sdraw",
+   "sedit",
+   "slide",
+   "tedit"
+  ],
+  "GMShadowRect": [
+   "buttun",
+   "cash",
+   "chart",
+   "comm",
+   "cprint",
+   "eventwr",
+   "pcontrol",
+   "sedit",
+   "slide",
+   "tedit"
+  ],
+  "CMKill": [
+   "adjust",
+   "buttun",
+   "cash",
+   "chart",
+   "check",
+   "comm",
+   "cprint",
+   "edialog",
+   "pcontrol",
+   "radio",
+   "scroll",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "slide",
+   "subwin",
+   "tedit",
+   "wdialog"
+  ],
+  "CMDraw": [
+   "adjust",
+   "buttun",
+   "cash",
+   "chart",
+   "check",
+   "comm",
+   "cprint",
+   "edialog",
+   "pcontrol",
+   "radio",
+   "scroll",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "slide",
+   "subwin",
+   "tedit",
+   "wdialog"
+  ],
+  "GMClipRect": [
+   "cash",
+   "scroll",
+   "sdraw",
+   "sedit",
+   "tedit"
+  ],
+  "GMPenMode": [
+   "attrib",
+   "chart",
+   "drag",
+   "scroll",
+   "sdraw",
+   "spaint",
+   "subwin"
+  ],
+  "GMAPage": [
+   "cash",
+   "chart",
+   "figure",
+   "inpout",
+   "scroll",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "spaint",
+   "subwin",
+   "tedit"
+  ],
+  "GMFillRect": [
+   "attrib",
+   "cash",
+   "chart",
+   "drag",
+   "figure",
+   "pcontrol",
+   "scroll",
+   "sdraw",
+   "sedit",
+   "slide",
+   "spaint",
+   "subwin",
+   "tedit"
+  ],
+  "GMStrWidth": [
+   "chart",
+   "scroll"
+  ],
+  "WMDrawGBox": [
+   "scroll",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "WMOptionSet": [
+   "scroll",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "CMOpen": [
+   "adjust",
+   "buttun",
+   "cash",
+   "chart",
+   "check",
+   "comm",
+   "cprint",
+   "edialog",
+   "pcontrol",
+   "radio",
+   "scroll",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "slide",
+   "subwin",
+   "tedit",
+   "wdialog"
+  ],
+  "CMHide": [
+   "cash",
+   "scroll",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "CMShow": [
+   "cash",
+   "scroll",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "CMValueSet": [
+   "adjust",
+   "pcontrol",
+   "radio",
+   "scroll",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "CMValueGet": [
+   "adjust",
+   "check",
+   "pcontrol",
+   "scroll",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "slide",
+   "tedit"
+  ],
+  "CMMaxSet": [
+   "scroll",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "CMMaxGet": [
+   "adjust",
+   "pcontrol",
+   "scroll",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "CMMove": [
+   "scroll",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "CMSize": [
+   "scroll",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "CMFind": [
+   "adjust",
+   "buttun",
+   "cash",
+   "chart",
+   "pcontrol",
+   "scroll",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "CMDefDataSet": [
+   "scroll",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "GMLocalToGlobal": [
+   "attrib",
+   "cash",
+   "chart",
+   "cprint",
+   "drag",
+   "mitem",
+   "scroll",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "tedit",
+   "tmenu"
+  ],
+  "GMGlobalToLocal": [
+   "buttun",
+   "cash",
+   "scroll",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "spaint",
+   "subwin",
+   "tedit"
+  ],
+  "GMAndRect": [
+   "scroll"
+  ],
+  "GMDisposeRgn": [
+   "cash",
+   "chart",
+   "scroll",
+   "sdraw",
+   "sedit",
+   "spaint",
+   "subwin",
+   "tedit"
+  ],
+  "GMSlideRgn": [
+   "scroll",
+   "sdraw",
+   "subwin"
+  ],
+  "GMScroll": [
+   "scroll"
+  ],
+  "WMAddRect": [
+   "attrib",
+   "cash",
+   "chart",
+   "cprint",
+   "drag",
+   "mitem",
+   "scroll",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "tedit",
+   "tmenu"
+  ],
+  "WMAddRgn": [
+   "scroll"
+  ],
+  "MMChHdlNew": [
+   "cash",
+   "comm",
+   "cprint",
+   "sdraw",
+   "sedit",
+   "spaint",
+   "tedit"
+  ],
+  "MMHdlDispose": [
+   "attrib",
+   "cash",
+   "comm",
+   "cprint",
+   "edialog",
+   "mitem",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "spaint",
+   "tedit",
+   "tmenu"
+  ],
+  "MMHdlLock": [
+   "cash",
+   "comm",
+   "cprint",
+   "drag",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "MMHdlUnlock": [
+   "cash",
+   "comm",
+   "drag",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "SXCallCtrlM": [
+   "adjust",
+   "chart",
+   "check",
+   "comm",
+   "cprint",
+   "edialog",
+   "pcontrol",
+   "radio",
+   "slide",
+   "subwin",
+   "wdialog"
+  ],
+  "TSFindTskn": [
+   "cash",
+   "comm",
+   "tedit"
+  ],
+  "TSSendMes": [
+   "cash",
+   "comm",
+   "cprint",
+   "tedit"
+  ],
+  "TMChangeText": [
+   "comm"
+  ],
+  "TMCaret": [
+   "cash",
+   "comm",
+   "inpout",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "TMDispose": [
+   "cash",
+   "comm",
+   "inpout",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "TMGetText": [
+   "cash",
+   "comm",
+   "sedit",
+   "tedit"
+  ],
+  "TMSetSelect": [
+   "cash",
+   "comm"
+  ],
+  "TMShow": [
+   "cash",
+   "comm",
+   "inpout",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "TMHide": [
+   "cash",
+   "comm",
+   "inpout",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "TMUpDate3": [
+   "comm",
+   "inpout"
+  ],
+  "TMKeyToAsk": [
+   "cash",
+   "comm",
+   "inpout",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "TMNew2": [
+   "cash",
+   "comm",
+   "inpout",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "TMGetSelect": [
+   "comm"
+  ],
+  "TMEventW": [
+   "cash",
+   "comm",
+   "inpout",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "TSGetDrag": [
+   "cprint",
+   "drag",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "TSEndDrag": [
+   "cprint",
+   "drag",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "TSISRecToStr": [
+   "cprint",
+   "drag",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "TMTextBox2": [
+   "drag"
+  ],
+  "WMTitleSet": [
+   "drag",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "MNSelect": [
+   "attrib",
+   "cash",
+   "edialog",
+   "mitem",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "spaint",
+   "tedit",
+   "tmenu"
+  ],
+  "MNConvert": [
+   "attrib",
+   "cash",
+   "edialog",
+   "mitem",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "spaint",
+   "tedit",
+   "tmenu"
+  ],
+  "GMFrameRect": [
+   "cash",
+   "chart",
+   "figure",
+   "sdraw",
+   "spaint",
+   "subwin"
+  ],
+  "GMFrameOval": [
+   "chart",
+   "figure",
+   "sdraw",
+   "spaint"
+  ],
+  "GMFillOval": [
+   "figure",
+   "sdraw",
+   "spaint"
+  ],
+  "GMFrameRRect": [
+   "figure",
+   "sdraw",
+   "spaint"
+  ],
+  "GMFillRRect": [
+   "figure",
+   "sdraw",
+   "spaint"
+  ],
+  "GMFrameArc": [
+   "chart",
+   "figure"
+  ],
+  "GMFillArc": [
+   "chart",
+   "figure"
+  ],
+  "CMMinGet": [
+   "adjust",
+   "pcontrol",
+   "sdraw"
+  ],
+  "CMShine": [
+   "adjust",
+   "cash",
+   "chart",
+   "cprint",
+   "pcontrol",
+   "sdraw",
+   "subwin"
+  ],
+  "CMTitleSet": [
+   "adjust",
+   "cash",
+   "chart",
+   "pcontrol",
+   "sdraw"
+  ],
+  "PMAction": [
+   "cprint"
+  ],
+  "GMPutRImg": [
+   "cprint",
+   "sdraw",
+   "subwin"
+  ],
+  "MMHdlPropGet": [
+   "cprint",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "MMHdlPropSet": [
+   "cprint",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "TSGetEvent": [
+   "cprint",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "TSFiles": [
+   "cash",
+   "chart",
+   "cprint"
+  ],
+  "PMOpen": [
+   "cprint"
+  ],
+  "PMSetDefault": [
+   "cprint"
+  ],
+  "PMImageDialog": [
+   "cprint"
+  ],
+  "PMDrawString": [
+   "cprint"
+  ],
+  "GMFontKind": [
+   "attrib",
+   "cash",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "GMFontFace": [
+   "attrib",
+   "chart"
+  ],
+  "FMFontMenuSelect": [
+   "attrib"
+  ],
+  "TMCacheON": [
+   "inpout",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "TMCacheOFF": [
+   "inpout"
+  ],
+  "GMPtInRect": [
+   "cash",
+   "sdraw",
+   "sedit",
+   "seditf",
+   "subwin",
+   "tedit"
+  ],
+  "GMRectRgn": [
+   "cash",
+   "chart",
+   "sdraw",
+   "sedit",
+   "subwin",
+   "tedit"
+  ],
+  "GMInvertRect": [
+   "sdraw",
+   "subwin"
+  ],
+  "GMOrRectRgn": [
+   "subwin"
+  ],
+  "WSOpen": [
+   "sdraw",
+   "subwin"
+  ],
+  "WSDispose": [
+   "sdraw",
+   "subwin"
+  ],
+  "WSDelist": [
+   "sdraw",
+   "subwin"
+  ],
+  "WSEnlist": [
+   "sdraw",
+   "subwin"
+  ],
+  "TSFockB": [
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "SXValidScBar": [
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "SXCallWindM2": [
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "TMUpDate": [
+   "cash",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "TMSetView": [
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "CMDispose": [
+   "cash",
+   "sedit",
+   "tedit"
+  ],
+  "CMDrawOne": [
+   "cash",
+   "sedit",
+   "tedit"
+  ],
+  "GMSetClip": [
+   "cash",
+   "sedit",
+   "tedit"
+  ],
+  "GMScrewRect": [
+   "cash",
+   "sedit",
+   "tedit"
+  ],
+  "GMDiffRectRgn": [
+   "cash",
+   "chart",
+   "sedit",
+   "tedit"
+  ],
+  "TMSetText": [
+   "cash",
+   "sedit",
+   "tedit"
+  ],
+  "TMInsert": [
+   "sedit",
+   "tedit"
+  ],
+  "MMHdlSizeSet": [
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "TSDrvctrl": [
+   "cash",
+   "chart",
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "TMPinScroll": [
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "TMDelete": [
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "TMCacheFlush": [
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "TMSetSelCal": [
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "TMCheckSel": [
+   "sedit",
+   "seditf"
+  ],
+  "TMSetDestOffset": [
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "TMGetDestOffset": [
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "TMUpDateExist": [
+   "sedit",
+   "seditf",
+   "tedit"
+  ],
+  "GMPenSize": [
+   "chart",
+   "sdraw",
+   "spaint"
+  ],
+  "GMEmptyRect": [
+   "sdraw"
+  ],
+  "GMCloseRgn": [
+   "sdraw",
+   "spaint"
+  ],
+  "GMEmptyRgn": [
+   "sdraw"
+  ],
+  "GMLine": [
+   "cash",
+   "chart",
+   "sdraw",
+   "spaint"
+  ],
+  "GMFrameRgn": [
+   "sdraw",
+   "spaint"
+  ],
+  "GMFillRgn": [
+   "chart",
+   "sdraw",
+   "spaint"
+  ],
+  "GMXorRectRgn": [
+   "sdraw"
+  ],
+  "SXSearchFname": [
+   "chart"
+  ],
+  "TSSearchFile": [
+   "chart",
+   "tedit"
+  ],
+  "GMSetBitmap": [
+   "chart"
+  ],
+  "GMExgBitmap": [
+   "chart"
+  ],
+  "GMInsetRect": [
+   "cash"
+  ],
+  "TMSetRect": [
+   "cash"
+  ],
+  "SXStrCmp": [
+   "tedit"
+  ],
+  "TSSetTdb": [
+   "tedit"
+  ]
+ }
+}

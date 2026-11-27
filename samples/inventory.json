@@ -1,0 +1,7853 @@
+{
+ "samples": [
+  {
+   "dir": "work2/ｻﾝﾌﾟﾙ基礎編/イベント描画",
+   "srcs": [
+    "EVENTWR.C"
+   ],
+   "hdrs": [
+    "EVENTWR.H"
+   ],
+   "lb": [],
+   "apis": [
+    "DMError",
+    "EMDClickGet",
+    "EMLStill",
+    "GMBackColor",
+    "GMDrawStrZ",
+    "GMFontMode",
+    "GMForeColor",
+    "GMMove",
+    "GMSetGraph",
+    "GMShadowRect",
+    "GMShadowStrZ",
+    "GMSlideRect",
+    "SXCallWindM",
+    "SXVer",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMDispose",
+    "WMFind",
+    "WMOpen",
+    "WMSelect",
+    "WMShow",
+    "WMUpdate",
+    "WMUpdtOver"
+   ]
+  },
+  {
+   "dir": "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "srcs": [
+    "SCMAIN.C",
+    "SCROLL.C"
+   ],
+   "hdrs": [
+    "SCROLL.H"
+   ],
+   "lb": [],
+   "apis": [
+    "CMCheck",
+    "CMDefDataSet",
+    "CMDraw",
+    "CMFind",
+    "CMHide",
+    "CMKill",
+    "CMMaxGet",
+    "CMMaxSet",
+    "CMMove",
+    "CMOpen",
+    "CMShow",
+    "CMSize",
+    "CMValueGet",
+    "CMValueSet",
+    "DMError",
+    "EMLBttn",
+    "EMLStill",
+    "GMAPage",
+    "GMAndRect",
+    "GMBackColor",
+    "GMClipRect",
+    "GMDisposeRgn",
+    "GMDrawStrZ",
+    "GMFillRect",
+    "GMFontMode",
+    "GMForeColor",
+    "GMGlobalToLocal",
+    "GMLocalToGlobal",
+    "GMMove",
+    "GMNewRgn",
+    "GMPenMode",
+    "GMScroll",
+    "GMSetGraph",
+    "GMSlideRect",
+    "GMSlideRgn",
+    "GMStrWidth",
+    "SXCallWindM",
+    "SXVer",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMAddRect",
+    "WMAddRgn",
+    "WMDispose",
+    "WMDrawGBox",
+    "WMFind",
+    "WMOpen",
+    "WMOptionSet",
+    "WMSelect",
+    "WMShow",
+    "WMUpdate",
+    "WMUpdtOver"
+   ]
+  },
+  {
+   "dir": "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "srcs": [
+    "COMM.C"
+   ],
+   "hdrs": [
+    "COMM.H"
+   ],
+   "lb": [],
+   "apis": [
+    "CMDraw",
+    "CMKill",
+    "CMOpen",
+    "DMError",
+    "EMLStill",
+    "EMSysTime",
+    "GMBackColor",
+    "GMFontMode",
+    "GMForeColor",
+    "GMGetGraph",
+    "GMSetGraph",
+    "GMShadowRect",
+    "GMShadowStrZ",
+    "GMSlideRect",
+    "MMChHdlNew",
+    "MMHdlDispose",
+    "MMHdlLock",
+    "MMHdlUnlock",
+    "SXCallCtrlM",
+    "SXCallWindM",
+    "SXVer",
+    "TMCaret",
+    "TMDispose",
+    "TMEventW",
+    "TMGetSelect",
+    "TMGetText",
+    "TMHide",
+    "TMKeyToAsk",
+    "TMNew2",
+    "TMSetSelect",
+    "TMShow",
+    "TMUpDate3",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSFindOwn",
+    "TSFindTskn",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSSendMes",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMDispose",
+    "WMFind",
+    "WMOpen",
+    "WMSelect",
+    "WMShow",
+    "WMUpdate",
+    "WMUpdtOver"
+   ]
+  },
+  {
+   "dir": "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "srcs": [
+    "DIMAIN.C",
+    "DITEM.C"
+   ],
+   "hdrs": [
+    "DITEM.H"
+   ],
+   "lb": [
+    "ダイアログ.LB"
+   ],
+   "apis": [
+    "CMDraw",
+    "CMKill",
+    "CMOpen",
+    "CMValueGet",
+    "CMValueSet",
+    "DIGet",
+    "DITGet",
+    "DITSet",
+    "DMClose",
+    "DMControl",
+    "DMDraw",
+    "DMError",
+    "DMOpen",
+    "EMLStill",
+    "GMBackColor",
+    "GMExgGraph",
+    "GMForeColor",
+    "GMLocalToGlobal",
+    "GMSetGraph",
+    "GMShadowStrZ",
+    "GMSlideRect",
+    "SXCallCtrlM",
+    "SXCallWindM",
+    "SXVer",
+    "TMIdle",
+    "TMKeyToAsk",
+    "TSAdjustRect",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSGetEvent",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSResLoad",
+    "TSResOpen",
+    "TSResRemove",
+    "TSRscGet",
+    "TSSearchFile",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMDispose",
+    "WMFind",
+    "WMOpen",
+    "WMSelect",
+    "WMShow",
+    "WMUpdate",
+    "WMUpdtOver"
+   ]
+  },
+  {
+   "dir": "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "srcs": [
+    "DRAG.C"
+   ],
+   "hdrs": [
+    "DRAG.H"
+   ],
+   "lb": [],
+   "apis": [
+    "DMError",
+    "EMLStill",
+    "GMBackColor",
+    "GMFillRect",
+    "GMFontMode",
+    "GMForeColor",
+    "GMLocalToGlobal",
+    "GMPenMode",
+    "GMSetGraph",
+    "GMSlideRect",
+    "MMHdlLock",
+    "MMHdlUnlock",
+    "SXCallWindM",
+    "SXVer",
+    "TMTextBox2",
+    "TSEndDrag",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSGetDrag",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSHideDrag",
+    "TSISRecToStr",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMAddRect",
+    "WMDispose",
+    "WMFind",
+    "WMOpen",
+    "WMSelect",
+    "WMShow",
+    "WMTitleSet",
+    "WMUpdate",
+    "WMUpdtOver"
+   ]
+  },
+  {
+   "dir": "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "srcs": [
+    "FILE.C",
+    "FLDITEM.C",
+    "FLMAIN.C"
+   ],
+   "hdrs": [
+    "FILE.H"
+   ],
+   "lb": [
+    "ファイル操作.LB"
+   ],
+   "apis": [
+    "DIGet",
+    "DITGet",
+    "DITSet",
+    "DMClose",
+    "DMControl",
+    "DMDraw",
+    "DMError",
+    "DMOpen",
+    "EMDeCross",
+    "EMEnCross",
+    "EMLStill",
+    "GMBackColor",
+    "GMExgGraph",
+    "GMForeColor",
+    "GMLocalToGlobal",
+    "GMSetGraph",
+    "GMShadowStrZ",
+    "GMSlideRect",
+    "MMHdlDispose",
+    "MNConvert",
+    "MNSelect",
+    "SXCallWindM",
+    "SXStrCmp",
+    "SXVer",
+    "TMIdle",
+    "TMKeyToAsk",
+    "TSAdjustRect",
+    "TSCopyP",
+    "TSDeleteP",
+    "TSDrvctrl",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSFiles",
+    "TSGetEvent",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSMkDirP",
+    "TSMoveP",
+    "TSResLoad",
+    "TSResOpen",
+    "TSResRemove",
+    "TSRmDirP",
+    "TSRscGet",
+    "TSSearchFile",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMDispose",
+    "WMFind",
+    "WMOpen",
+    "WMSelect",
+    "WMShow",
+    "WMUpdate",
+    "WMUpdtOver"
+   ]
+  },
+  {
+   "dir": "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "srcs": [
+    "MITEM.C"
+   ],
+   "hdrs": [
+    "MITEM.H"
+   ],
+   "lb": [],
+   "apis": [
+    "DMError",
+    "EMLStill",
+    "GMBackColor",
+    "GMDrawStrZ",
+    "GMFontMode",
+    "GMForeColor",
+    "GMLocalToGlobal",
+    "GMMove",
+    "GMSetGraph",
+    "GMSlideRect",
+    "MMHdlDispose",
+    "MNConvert",
+    "MNSelect",
+    "SXCallWindM",
+    "SXVer",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMAddRect",
+    "WMDispose",
+    "WMFind",
+    "WMOpen",
+    "WMSelect",
+    "WMShow",
+    "WMUpdate",
+    "WMUpdtOver"
+   ]
+  },
+  {
+   "dir": "work2/ｻﾝﾌﾟﾙ基礎編/ラジオボタン",
+   "srcs": [
+    "RADIO.C"
+   ],
+   "hdrs": [
+    "RADIO.H"
+   ],
+   "lb": [],
+   "apis": [
+    "CMDraw",
+    "CMKill",
+    "CMOpen",
+    "CMValueSet",
+    "DMError",
+    "EMLStill",
+    "GMBackColor",
+    "GMForeColor",
+    "GMSetGraph",
+    "GMShadowStrZ",
+    "GMSlideRect",
+    "SXCallCtrlM",
+    "SXCallWindM",
+    "SXVer",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMDispose",
+    "WMFind",
+    "WMOpen",
+    "WMSelect",
+    "WMShow",
+    "WMUpdate",
+    "WMUpdtOver"
+   ]
+  },
+  {
+   "dir": "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "srcs": [
+    "FIGURE.C"
+   ],
+   "hdrs": [
+    "FIGURE.H"
+   ],
+   "lb": [],
+   "apis": [
+    "DMError",
+    "EMLStill",
+    "GMAPage",
+    "GMBackColor",
+    "GMFillArc",
+    "GMFillOval",
+    "GMFillRRect",
+    "GMFillRect",
+    "GMForeColor",
+    "GMFrameArc",
+    "GMFrameOval",
+    "GMFrameRRect",
+    "GMFrameRect",
+    "GMSetGraph",
+    "GMSlideRect",
+    "SXCallWindM",
+    "SXVer",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMDispose",
+    "WMFind",
+    "WMOpen",
+    "WMSelect",
+    "WMShow",
+    "WMUpdate",
+    "WMUpdtOver"
+   ]
+  },
+  {
+   "dir": "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "srcs": [
+    "ADJUST.C"
+   ],
+   "hdrs": [
+    "ADJUST.H"
+   ],
+   "lb": [],
+   "apis": [
+    "CMDraw",
+    "CMFind",
+    "CMKill",
+    "CMMaxGet",
+    "CMMinGet",
+    "CMOpen",
+    "CMShine",
+    "CMTitleSet",
+    "CMValueGet",
+    "CMValueSet",
+    "DMError",
+    "EMLStill",
+    "EMMSLoc",
+    "EMSysTime",
+    "GMBackColor",
+    "GMForeColor",
+    "GMSetGraph",
+    "GMSlideRect",
+    "SXCallCtrlM",
+    "SXCallWindM",
+    "SXVer",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMDispose",
+    "WMFind",
+    "WMOpen",
+    "WMSelect",
+    "WMShow",
+    "WMUpdate",
+    "WMUpdtOver"
+   ]
+  },
+  {
+   "dir": "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ",
+   "srcs": [
+    "WDIALOG.C"
+   ],
+   "hdrs": [
+    "WDIALOG.H"
+   ],
+   "lb": [],
+   "apis": [
+    "CMDraw",
+    "CMKill",
+    "CMOpen",
+    "DMError",
+    "DMWaitClose",
+    "DMWaitOpen",
+    "DMWaitWhile",
+    "EMLStill",
+    "EMSysTime",
+    "GMBackColor",
+    "GMForeColor",
+    "GMSetGraph",
+    "GMSlideRect",
+    "SXCallCtrlM",
+    "SXCallWindM",
+    "SXVer",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMDispose",
+    "WMFind",
+    "WMOpen",
+    "WMSelect",
+    "WMShow",
+    "WMUpdate",
+    "WMUpdtOver"
+   ]
+  },
+  {
+   "dir": "work2/ｻﾝﾌﾟﾙ基礎編/標準ｳｨﾝﾄﾞｳ",
+   "srcs": [
+    "SKELETON.C"
+   ],
+   "hdrs": [
+    "SKELETON.H"
+   ],
+   "lb": [],
+   "apis": [
+    "DMError",
+    "EMLStill",
+    "GMBackColor",
+    "GMForeColor",
+    "GMSetGraph",
+    "GMSlideRect",
+    "SXCallWindM",
+    "SXVer",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMDispose",
+    "WMFind",
+    "WMOpen",
+    "WMSelect",
+    "WMShow",
+    "WMUpdate",
+    "WMUpdtOver"
+   ]
+  },
+  {
+   "dir": "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "srcs": [
+    "PCONTROL.C"
+   ],
+   "hdrs": [
+    "PCONTROL.H"
+   ],
+   "lb": [],
+   "apis": [
+    "CMDraw",
+    "CMFind",
+    "CMKill",
+    "CMMaxGet",
+    "CMMinGet",
+    "CMOpen",
+    "CMShine",
+    "CMTitleSet",
+    "CMValueGet",
+    "CMValueSet",
+    "DMError",
+    "EMLStill",
+    "EMMSLoc",
+    "EMSysTime",
+    "GMBackColor",
+    "GMFillRect",
+    "GMForeColor",
+    "GMSetGraph",
+    "GMShadowRect",
+    "GMShadowStrZ",
+    "GMSlideRect",
+    "SXCallCtrlM",
+    "SXCallWindM",
+    "SXVer",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMDispose",
+    "WMFind",
+    "WMOpen",
+    "WMSelect",
+    "WMShow",
+    "WMUpdate",
+    "WMUpdtOver"
+   ]
+  },
+  {
+   "dir": "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "srcs": [
+    "BUTTUN.C"
+   ],
+   "hdrs": [
+    "BUTTUN.H"
+   ],
+   "lb": [],
+   "apis": [
+    "CMCheck",
+    "CMDraw",
+    "CMFind",
+    "CMKill",
+    "CMOpen",
+    "DMError",
+    "EMLStill",
+    "GMBackColor",
+    "GMDrawStrZ",
+    "GMFontMode",
+    "GMForeColor",
+    "GMGlobalToLocal",
+    "GMMove",
+    "GMSetGraph",
+    "GMShadowRect",
+    "GMSlideRect",
+    "SXCallWindM",
+    "SXVer",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMDispose",
+    "WMFind",
+    "WMOpen",
+    "WMSelect",
+    "WMShow",
+    "WMUpdate",
+    "WMUpdtOver"
+   ]
+  },
+  {
+   "dir": "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "srcs": [
+    "CPMAIN.C",
+    "CPRINT.C"
+   ],
+   "hdrs": [
+    "CPBMP.H",
+    "CPRINT.H"
+   ],
+   "lb": [],
+   "apis": [
+    "CMDraw",
+    "CMKill",
+    "CMOpen",
+    "CMShine",
+    "DMError",
+    "EMLStill",
+    "EMSysTime",
+    "GMBackColor",
+    "GMForeColor",
+    "GMGetGraph",
+    "GMLocalToGlobal",
+    "GMPutRImg",
+    "GMSetGraph",
+    "GMShadowRect",
+    "GMShadowStrZ",
+    "GMSlideRect",
+    "MMChHdlNew",
+    "MMHdlDispose",
+    "MMHdlLock",
+    "MMHdlPropGet",
+    "MMHdlPropSet",
+    "PMAction",
+    "PMClose",
+    "PMDrawString",
+    "PMImageDialog",
+    "PMOpen",
+    "PMSetDefault",
+    "SXCallCtrlM",
+    "SXCallWindM",
+    "SXVer",
+    "TSEndDrag",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSFiles",
+    "TSFindOwn",
+    "TSGetDrag",
+    "TSGetEvent",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSHideDrag",
+    "TSISRecToStr",
+    "TSSendMes",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMAddRect",
+    "WMDispose",
+    "WMFind",
+    "WMOpen",
+    "WMSelect",
+    "WMShow",
+    "WMUpdate",
+    "WMUpdtOver"
+   ]
+  },
+  {
+   "dir": "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "srcs": [
+    "ATTRIB.C"
+   ],
+   "hdrs": [
+    "ATTRIB.H"
+   ],
+   "lb": [],
+   "apis": [
+    "DMError",
+    "EMLStill",
+    "FMFontMenuSelect",
+    "GMBackColor",
+    "GMDrawStrZ",
+    "GMFillRect",
+    "GMFontFace",
+    "GMFontInfo",
+    "GMFontKind",
+    "GMForeColor",
+    "GMLocalToGlobal",
+    "GMMove",
+    "GMPenMode",
+    "GMSetGraph",
+    "GMSlideRect",
+    "MMHdlDispose",
+    "MNConvert",
+    "MNSelect",
+    "SXCallWindM",
+    "SXVer",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMAddRect",
+    "WMDispose",
+    "WMFind",
+    "WMOpen",
+    "WMSelect",
+    "WMShow",
+    "WMUpdate",
+    "WMUpdtOver"
+   ]
+  },
+  {
+   "dir": "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "srcs": [
+    "INPOUT.C"
+   ],
+   "hdrs": [
+    "INPOUT.H"
+   ],
+   "lb": [],
+   "apis": [
+    "DMError",
+    "EMLStill",
+    "GMAPage",
+    "GMBackColor",
+    "GMFontMode",
+    "GMForeColor",
+    "GMSetGraph",
+    "GMSlideRect",
+    "SXCallWindM",
+    "SXVer",
+    "TMCacheOFF",
+    "TMCacheON",
+    "TMCaret",
+    "TMDispose",
+    "TMEventW",
+    "TMHide",
+    "TMKeyToAsk",
+    "TMNew2",
+    "TMShow",
+    "TMUpDate3",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMDispose",
+    "WMFind",
+    "WMOpen",
+    "WMSelect",
+    "WMShow",
+    "WMUpdate",
+    "WMUpdtOver"
+   ]
+  },
+  {
+   "dir": "work2/ｻﾝﾌﾟﾙ基礎編/文字列描画",
+   "srcs": [
+    "TEXTWR.C"
+   ],
+   "hdrs": [
+    "TEXTWR.H"
+   ],
+   "lb": [],
+   "apis": [
+    "DMError",
+    "EMLStill",
+    "GMBackColor",
+    "GMDrawStrZ",
+    "GMForeColor",
+    "GMMove",
+    "GMSetGraph",
+    "GMSlideRect",
+    "SXCallWindM",
+    "SXVer",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMDispose",
+    "WMFind",
+    "WMOpen",
+    "WMSelect",
+    "WMShow",
+    "WMUpdate",
+    "WMUpdtOver"
+   ]
+  },
+  {
+   "dir": "work2/ｻﾝﾌﾟﾙ基礎編/ｴﾗｰﾀﾞｲｱﾛｸﾞ",
+   "srcs": [
+    "EDIALOG.C"
+   ],
+   "hdrs": [
+    "EDIALOG.H"
+   ],
+   "lb": [],
+   "apis": [
+    "CMDraw",
+    "CMKill",
+    "CMOpen",
+    "DMError",
+    "EMLStill",
+    "GMBackColor",
+    "GMForeColor",
+    "GMSetGraph",
+    "GMSlideRect",
+    "MMHdlDispose",
+    "MNConvert",
+    "MNSelect",
+    "SXCallCtrlM",
+    "SXCallWindM",
+    "SXVer",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMDispose",
+    "WMFind",
+    "WMOpen",
+    "WMSelect",
+    "WMShow",
+    "WMUpdate",
+    "WMUpdtOver"
+   ]
+  },
+  {
+   "dir": "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "srcs": [
+    "SUBWIN.C",
+    "SWMAIN.C"
+   ],
+   "hdrs": [
+    "SUBWIN.H"
+   ],
+   "lb": [],
+   "apis": [
+    "CMDraw",
+    "CMKill",
+    "CMOpen",
+    "CMShine",
+    "DMError",
+    "EMLStill",
+    "EMMSLoc",
+    "GMAPage",
+    "GMBackColor",
+    "GMDisposeRgn",
+    "GMFillRect",
+    "GMForeColor",
+    "GMFrameRect",
+    "GMGlobalToLocal",
+    "GMInvertRect",
+    "GMNewRgn",
+    "GMOrRectRgn",
+    "GMPenMode",
+    "GMPtInRect",
+    "GMPutRImg",
+    "GMRectRgn",
+    "GMSetGraph",
+    "GMSlideRect",
+    "GMSlideRgn",
+    "SXCallCtrlM",
+    "SXCallWindM",
+    "SXVer",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMDispose",
+    "WMFind",
+    "WMOpen",
+    "WMSelect",
+    "WMShow",
+    "WMUpdate",
+    "WMUpdtOver",
+    "WSDelist",
+    "WSDispose",
+    "WSEnlist",
+    "WSOpen"
+   ]
+  },
+  {
+   "dir": "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "srcs": [
+    "SLIDE.C"
+   ],
+   "hdrs": [
+    "SLIDE.H"
+   ],
+   "lb": [],
+   "apis": [
+    "CMDraw",
+    "CMKill",
+    "CMOpen",
+    "CMValueGet",
+    "DMError",
+    "EMLStill",
+    "GMBackColor",
+    "GMDrawStrZ",
+    "GMFillRect",
+    "GMFontMode",
+    "GMForeColor",
+    "GMMove",
+    "GMSetGraph",
+    "GMShadowRect",
+    "GMShadowStrZ",
+    "GMSlideRect",
+    "SXCallCtrlM",
+    "SXCallWindM",
+    "SXVer",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMDispose",
+    "WMFind",
+    "WMOpen",
+    "WMSelect",
+    "WMShow",
+    "WMUpdate",
+    "WMUpdtOver"
+   ]
+  },
+  {
+   "dir": "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "srcs": [
+    "TMENU.C"
+   ],
+   "hdrs": [
+    "TMENU.H"
+   ],
+   "lb": [],
+   "apis": [
+    "DMError",
+    "EMLStill",
+    "GMBackColor",
+    "GMDrawStrZ",
+    "GMFontMode",
+    "GMForeColor",
+    "GMLocalToGlobal",
+    "GMMove",
+    "GMSetGraph",
+    "GMSlideRect",
+    "MMHdlDispose",
+    "MNConvert",
+    "MNSelect",
+    "SXCallWindM",
+    "SXVer",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMAddRect",
+    "WMDispose",
+    "WMFind",
+    "WMOpen",
+    "WMSelect",
+    "WMShow",
+    "WMUpdate",
+    "WMUpdtOver"
+   ]
+  },
+  {
+   "dir": "work2/ｻﾝﾌﾟﾙ基礎編/ﾁｪｯｸﾎﾞｯｸｽ",
+   "srcs": [
+    "CHECK.C"
+   ],
+   "hdrs": [
+    "CHECK.H"
+   ],
+   "lb": [],
+   "apis": [
+    "CMDraw",
+    "CMKill",
+    "CMOpen",
+    "CMValueGet",
+    "DMError",
+    "EMLStill",
+    "GMBackColor",
+    "GMForeColor",
+    "GMSetGraph",
+    "GMShadowStrZ",
+    "GMSlideRect",
+    "SXCallCtrlM",
+    "SXCallWindM",
+    "SXVer",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMDispose",
+    "WMFind",
+    "WMOpen",
+    "WMSelect",
+    "WMShow",
+    "WMUpdate",
+    "WMUpdtOver"
+   ]
+  },
+  {
+   "dir": "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "srcs": [
+    "SEDIT.C",
+    "SEFILE.C",
+    "SESCROLL.C"
+   ],
+   "hdrs": [
+    "SEDIT.H"
+   ],
+   "lb": [],
+   "apis": [
+    "CMCheck",
+    "CMDefDataSet",
+    "CMDraw",
+    "CMFind",
+    "CMHide",
+    "CMKill",
+    "CMMaxGet",
+    "CMMaxSet",
+    "CMMove",
+    "CMOpen",
+    "CMShow",
+    "CMSize",
+    "CMValueGet",
+    "CMValueSet",
+    "DMError",
+    "EMLBttn",
+    "EMLStill",
+    "EMMSLoc",
+    "GMAPage",
+    "GMBackColor",
+    "GMFontKind",
+    "GMFontMode",
+    "GMForeColor",
+    "GMGlobalToLocal",
+    "GMLocalToGlobal",
+    "GMPtInRect",
+    "GMSetGraph",
+    "GMSlideRect",
+    "MMHdlDispose",
+    "MMHdlLock",
+    "MMHdlPropGet",
+    "MMHdlPropSet",
+    "MMHdlSizeSet",
+    "MMHdlUnlock",
+    "MNConvert",
+    "MNSelect",
+    "SXCallWindM2",
+    "SXValidScBar",
+    "SXVer",
+    "TMCacheFlush",
+    "TMCacheON",
+    "TMCaret",
+    "TMCheckSel",
+    "TMDelete",
+    "TMDispose",
+    "TMEventW",
+    "TMGetDestOffset",
+    "TMHide",
+    "TMKeyToAsk",
+    "TMNew2",
+    "TMPinScroll",
+    "TMSetDestOffset",
+    "TMSetSelCal",
+    "TMSetView",
+    "TMShow",
+    "TMUpDate",
+    "TMUpDateExist",
+    "TSDrvctrl",
+    "TSEndDrag",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSFockB",
+    "TSGetDrag",
+    "TSGetEvent",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSHideDrag",
+    "TSISRecToStr",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMAddRect",
+    "WMDispose",
+    "WMDrawGBox",
+    "WMFind",
+    "WMOpen",
+    "WMOptionSet",
+    "WMSelect",
+    "WMShow",
+    "WMTitleSet",
+    "WMUpdate",
+    "WMUpdtOver"
+   ]
+  },
+  {
+   "dir": "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "srcs": [
+    "GIMAGE.C",
+    "GIMAIN.C",
+    "GISUBWIN.C"
+   ],
+   "hdrs": [
+    "GIMAGE.H"
+   ],
+   "lb": [
+    "イメージ編集.LB"
+   ],
+   "apis": [
+    "CMDraw",
+    "CMFind",
+    "CMKill",
+    "CMMaxGet",
+    "CMMinGet",
+    "CMOpen",
+    "CMShine",
+    "CMTitleSet",
+    "CMValueGet",
+    "CMValueSet",
+    "DMError",
+    "EMDClickGet",
+    "EMDeCross",
+    "EMEnCross",
+    "EMGet",
+    "EMLStill",
+    "EMLWait",
+    "EMMSLoc",
+    "EMSysTime",
+    "GMAPage",
+    "GMBackColor",
+    "GMCalcGraph",
+    "GMCloseGraph",
+    "GMCloseRgn",
+    "GMCopyRgn",
+    "GMDiffRgn",
+    "GMDisposeBits",
+    "GMDisposeRgn",
+    "GMFillOval",
+    "GMFillRRect",
+    "GMFillRect",
+    "GMFillRgn",
+    "GMFontMode",
+    "GMForeColor",
+    "GMFrameOval",
+    "GMFrameRRect",
+    "GMFrameRect",
+    "GMFrameRgn",
+    "GMGlobalToLocal",
+    "GMImgToRgn",
+    "GMInsetRect",
+    "GMInvertRect",
+    "GMLine",
+    "GMLockBits",
+    "GMMove",
+    "GMMoveRgn",
+    "GMNewBits",
+    "GMNewRgn",
+    "GMOpenRgn",
+    "GMOrRectRgn",
+    "GMPenMode",
+    "GMPenSize",
+    "GMPtInRect",
+    "GMPutRImg",
+    "GMRectRgn",
+    "GMSetGraph",
+    "GMShadowStrZ",
+    "GMSlideRect",
+    "GMSlideRgn",
+    "GMSlidedRgn",
+    "GMTransImg",
+    "GMUnlockBits",
+    "MMChHdlNew",
+    "MMHdlDispose",
+    "MNConvert",
+    "MNSelect",
+    "SXCallCtrlM",
+    "SXCallWindM",
+    "SXVer",
+    "TSAdjustRect",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSResLoad",
+    "TSResOpen",
+    "TSResRemove",
+    "TSRscGet",
+    "TSSearchFile",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMDispose",
+    "WMFind",
+    "WMOpen",
+    "WMSelect",
+    "WMShow",
+    "WMUpdate",
+    "WMUpdtOver",
+    "WSDelist",
+    "WSDispose",
+    "WSEnlist",
+    "WSOpen"
+   ]
+  },
+  {
+   "dir": "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "srcs": [
+    "SEDIT.C",
+    "SEESE.C",
+    "SEFILE.C",
+    "SESCROLL.C"
+   ],
+   "hdrs": [
+    "SEDIT.H"
+   ],
+   "lb": [],
+   "apis": [
+    "CMCheck",
+    "CMDefDataSet",
+    "CMDispose",
+    "CMDraw",
+    "CMDrawOne",
+    "CMFind",
+    "CMHide",
+    "CMKill",
+    "CMMaxGet",
+    "CMMaxSet",
+    "CMMove",
+    "CMOpen",
+    "CMShow",
+    "CMSize",
+    "CMValueGet",
+    "CMValueSet",
+    "DMError",
+    "EMLBttn",
+    "EMLStill",
+    "EMMSLoc",
+    "GMAPage",
+    "GMBackColor",
+    "GMClipRect",
+    "GMDiffRectRgn",
+    "GMDisposeRgn",
+    "GMFillRect",
+    "GMFontKind",
+    "GMFontMode",
+    "GMForeColor",
+    "GMGlobalToLocal",
+    "GMLocalToGlobal",
+    "GMNewRgn",
+    "GMPenHide",
+    "GMPenShow",
+    "GMPtInRect",
+    "GMRectRgn",
+    "GMScrewRect",
+    "GMSetClip",
+    "GMSetGraph",
+    "GMShadowRect",
+    "GMShadowStrZ",
+    "GMSlideRect",
+    "MMChHdlNew",
+    "MMHdlDispose",
+    "MMHdlLock",
+    "MMHdlPropGet",
+    "MMHdlPropSet",
+    "MMHdlSizeSet",
+    "MMHdlUnlock",
+    "MNConvert",
+    "MNSelect",
+    "SXCallWindM2",
+    "SXValidScBar",
+    "SXVer",
+    "TMCacheFlush",
+    "TMCacheON",
+    "TMCaret",
+    "TMCheckSel",
+    "TMDelete",
+    "TMDispose",
+    "TMEventW",
+    "TMGetDestOffset",
+    "TMGetText",
+    "TMHide",
+    "TMInsert",
+    "TMKeyToAsk",
+    "TMNew2",
+    "TMPinScroll",
+    "TMSetDestOffset",
+    "TMSetSelCal",
+    "TMSetText",
+    "TMSetView",
+    "TMShow",
+    "TMUpDate",
+    "TMUpDateExist",
+    "TSDrvctrl",
+    "TSEndDrag",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSFockB",
+    "TSGetDrag",
+    "TSGetEvent",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSHideDrag",
+    "TSISRecToStr",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMAddRect",
+    "WMDispose",
+    "WMDrawGBox",
+    "WMFind",
+    "WMOpen",
+    "WMOptionSet",
+    "WMSelect",
+    "WMShow",
+    "WMTitleSet",
+    "WMUpdate",
+    "WMUpdtOver"
+   ]
+  },
+  {
+   "dir": "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "srcs": [
+    "SDMAIN.C",
+    "SDRAW.C",
+    "SDSUBWIN.C"
+   ],
+   "hdrs": [
+    "SDBMP.H",
+    "SDRAW.H"
+   ],
+   "lb": [],
+   "apis": [
+    "CMDraw",
+    "CMFind",
+    "CMKill",
+    "CMMaxGet",
+    "CMMinGet",
+    "CMOpen",
+    "CMShine",
+    "CMTitleSet",
+    "CMValueGet",
+    "CMValueSet",
+    "DMError",
+    "EMDClickGet",
+    "EMLStill",
+    "EMMSLoc",
+    "EMSysTime",
+    "GMAPage",
+    "GMBackColor",
+    "GMClipRect",
+    "GMCloseRgn",
+    "GMDisposeRgn",
+    "GMEmptyRect",
+    "GMEmptyRgn",
+    "GMFillOval",
+    "GMFillRRect",
+    "GMFillRect",
+    "GMFillRgn",
+    "GMForeColor",
+    "GMFrameOval",
+    "GMFrameRRect",
+    "GMFrameRect",
+    "GMFrameRgn",
+    "GMGlobalToLocal",
+    "GMInvertRect",
+    "GMLine",
+    "GMLocalToGlobal",
+    "GMMove",
+    "GMNewRgn",
+    "GMOpenRgn",
+    "GMPenMode",
+    "GMPenSize",
+    "GMPtInRect",
+    "GMPutRImg",
+    "GMRectRgn",
+    "GMSetGraph",
+    "GMShadowStrZ",
+    "GMSlideRect",
+    "GMSlideRgn",
+    "GMXorRectRgn",
+    "MMChHdlNew",
+    "MMHdlDispose",
+    "MNConvert",
+    "MNSelect",
+    "SXCallWindM",
+    "SXVer",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMAddRect",
+    "WMDispose",
+    "WMFind",
+    "WMOpen",
+    "WMSelect",
+    "WMShow",
+    "WMUpdate",
+    "WMUpdtOver",
+    "WSDelist",
+    "WSDispose",
+    "WSEnlist",
+    "WSOpen"
+   ]
+  },
+  {
+   "dir": "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "srcs": [
+    "SPAINT.C",
+    "SPMAIN.C"
+   ],
+   "hdrs": [
+    "SPAINT.H"
+   ],
+   "lb": [],
+   "apis": [
+    "DMError",
+    "EMDClickGet",
+    "EMLStill",
+    "EMMSLoc",
+    "GMAPage",
+    "GMBackColor",
+    "GMCloseRgn",
+    "GMDisposeRgn",
+    "GMFillOval",
+    "GMFillRRect",
+    "GMFillRect",
+    "GMFillRgn",
+    "GMForeColor",
+    "GMFrameOval",
+    "GMFrameRRect",
+    "GMFrameRect",
+    "GMFrameRgn",
+    "GMGlobalToLocal",
+    "GMLine",
+    "GMMove",
+    "GMNewRgn",
+    "GMOpenRgn",
+    "GMPenMode",
+    "GMPenSize",
+    "GMSetGraph",
+    "GMSlideRect",
+    "MMChHdlNew",
+    "MMHdlDispose",
+    "MNConvert",
+    "MNSelect",
+    "SXCallWindM",
+    "SXVer",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMDispose",
+    "WMFind",
+    "WMOpen",
+    "WMSelect",
+    "WMShow",
+    "WMUpdate",
+    "WMUpdtOver"
+   ]
+  },
+  {
+   "dir": "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "srcs": [
+    "CHART.C",
+    "CHDRAW.C",
+    "CHFILE.C",
+    "CHMAIN.C"
+   ],
+   "hdrs": [
+    "CHART.H",
+    "CSFILE.H"
+   ],
+   "lb": [],
+   "apis": [
+    "CMDraw",
+    "CMFind",
+    "CMKill",
+    "CMOpen",
+    "CMShine",
+    "CMTitleSet",
+    "DMError",
+    "EMDeCross",
+    "EMEnCross",
+    "EMLStill",
+    "EMMSLoc",
+    "EMSysTime",
+    "GMAPage",
+    "GMBackColor",
+    "GMDiffRectRgn",
+    "GMDisposeRgn",
+    "GMDrawStrZ",
+    "GMExgBitmap",
+    "GMFillArc",
+    "GMFillRect",
+    "GMFillRgn",
+    "GMFontFace",
+    "GMFontInfo",
+    "GMFontMode",
+    "GMForeColor",
+    "GMFrameArc",
+    "GMFrameOval",
+    "GMFrameRect",
+    "GMLine",
+    "GMLocalToGlobal",
+    "GMMove",
+    "GMNewRgn",
+    "GMPenMode",
+    "GMPenSize",
+    "GMRectRgn",
+    "GMSetBitmap",
+    "GMSetGraph",
+    "GMShadowRect",
+    "GMSlideRect",
+    "GMStrWidth",
+    "SXCallCtrlM",
+    "SXCallWindM",
+    "SXSearchFname",
+    "SXVer",
+    "TSDrvctrl",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSFiles",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSSearchFile",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMAddRect",
+    "WMDispose",
+    "WMFind",
+    "WMOpen",
+    "WMSelect",
+    "WMShow",
+    "WMUpdate",
+    "WMUpdtOver"
+   ]
+  },
+  {
+   "dir": "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "srcs": [
+    "GPAINT.C",
+    "GPCOLOR.C",
+    "GPFILE.C",
+    "GPLUPE.C",
+    "GPMAIN.C",
+    "GPPALET.C",
+    "GPSUB.C",
+    "GPSUBWIN.C",
+    "GPTOOL.C"
+   ],
+   "hdrs": [
+    "GPAINT.H"
+   ],
+   "lb": [
+    "ペイント.LB"
+   ],
+   "apis": [
+    "CMDraw",
+    "CMFind",
+    "CMKill",
+    "CMMaxGet",
+    "CMMinGet",
+    "CMOpen",
+    "CMShine",
+    "CMShow",
+    "CMTitleSet",
+    "CMValueGet",
+    "CMValueSet",
+    "DMError",
+    "EMDClickGet",
+    "EMDeCross",
+    "EMEnCross",
+    "EMGet",
+    "EMLStill",
+    "EMLWait",
+    "EMMSLoc",
+    "EMSysTime",
+    "GMAPage",
+    "GMAndRect",
+    "GMAndRectRgn",
+    "GMBackColor",
+    "GMCalcGraph",
+    "GMCloseGraph",
+    "GMCloseRgn",
+    "GMCopy",
+    "GMCopyMask",
+    "GMCopyRgn",
+    "GMDiffRgn",
+    "GMDisposeBits",
+    "GMDisposeRgn",
+    "GMDrawChar",
+    "GMEmptyRgn",
+    "GMEqualRect",
+    "GMFillImg",
+    "GMFillOval",
+    "GMFillRRect",
+    "GMFillRect",
+    "GMFillRgn",
+    "GMFontMode",
+    "GMForeColor",
+    "GMFrameOval",
+    "GMFrameRRect",
+    "GMFrameRect",
+    "GMFrameRgn",
+    "GMGlobalToLocal",
+    "GMImgToRgn",
+    "GMInvertRect",
+    "GMLine",
+    "GMLocalToGlobal",
+    "GMLockBits",
+    "GMMove",
+    "GMMoveRgn",
+    "GMNewBits",
+    "GMNewRgn",
+    "GMNullRect",
+    "GMOpenRgn",
+    "GMPaintRgn",
+    "GMPenMode",
+    "GMPenPat",
+    "GMPenSize",
+    "GMPlotImg",
+    "GMPtInRect",
+    "GMPutImg",
+    "GMPutRImg",
+    "GMRectRgn",
+    "GMScrewRect",
+    "GMSetGraph",
+    "GMShadowRect",
+    "GMShadowStrZ",
+    "GMSlideRect",
+    "GMSlideRgn",
+    "GMSlidedRgn",
+    "GMTransImg",
+    "GMUnlockBits",
+    "GMXorRectRgn",
+    "MMChHdlNew",
+    "MMHdlDispose",
+    "MMHdlLock",
+    "MMHdlUnlock",
+    "MNConvert",
+    "MNSelect",
+    "MSInitCsr",
+    "MSSetCsr",
+    "SXCallCtrlM",
+    "SXCallWindM",
+    "SXVer",
+    "TMCaret",
+    "TMDispose",
+    "TMEventW",
+    "TMHide",
+    "TMInsert",
+    "TMNew2",
+    "TMSetSelect",
+    "TMShow",
+    "TMUpDate",
+    "TSAdjustRect",
+    "TSDrvctrl",
+    "TSEndDrag",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSGetDrag",
+    "TSGetEvent",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSHideDrag",
+    "TSISRecToStr",
+    "TSResLoad",
+    "TSResOpen",
+    "TSResRemove",
+    "TSRscGet",
+    "TSSearchFile",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMAddRect",
+    "WMDispose",
+    "WMFind",
+    "WMOpen",
+    "WMSelect",
+    "WMShow",
+    "WMSize",
+    "WMTitleSet",
+    "WMUpdate",
+    "WMUpdtOver",
+    "WSDelist",
+    "WSDispose",
+    "WSEnlist",
+    "WSOpen"
+   ]
+  },
+  {
+   "dir": "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "srcs": [
+    "CASH.C",
+    "CSCELL.C",
+    "CSESE.C",
+    "CSFILE.C",
+    "CSMAIN.C"
+   ],
+   "hdrs": [
+    "CASH.H",
+    "CSFILE.H"
+   ],
+   "lb": [],
+   "apis": [
+    "CMCheck",
+    "CMDispose",
+    "CMDraw",
+    "CMDrawOne",
+    "CMFind",
+    "CMHide",
+    "CMKill",
+    "CMOpen",
+    "CMShine",
+    "CMShow",
+    "CMTitleSet",
+    "DMError",
+    "EMDeCross",
+    "EMEnCross",
+    "EMLStill",
+    "EMMSLoc",
+    "EMSysTime",
+    "GMAPage",
+    "GMBackColor",
+    "GMClipRect",
+    "GMDiffRectRgn",
+    "GMDisposeRgn",
+    "GMDrawStrZ",
+    "GMFillRect",
+    "GMFontKind",
+    "GMForeColor",
+    "GMFrameRect",
+    "GMGetGraph",
+    "GMGlobalToLocal",
+    "GMInsetRect",
+    "GMLine",
+    "GMLocalToGlobal",
+    "GMMove",
+    "GMNewRgn",
+    "GMPenHide",
+    "GMPenShow",
+    "GMPtInRect",
+    "GMRectRgn",
+    "GMScrewRect",
+    "GMSetClip",
+    "GMSetGraph",
+    "GMShadowRect",
+    "GMShadowStrZ",
+    "GMSlideRect",
+    "MMChHdlNew",
+    "MMHdlDispose",
+    "MMHdlLock",
+    "MMHdlUnlock",
+    "MNConvert",
+    "MNSelect",
+    "SXCallWindM",
+    "SXVer",
+    "TMCaret",
+    "TMDispose",
+    "TMEventW",
+    "TMGetText",
+    "TMHide",
+    "TMKeyToAsk",
+    "TMNew2",
+    "TMSetRect",
+    "TMSetSelect",
+    "TMSetText",
+    "TMShow",
+    "TMUpDate",
+    "TSDrvctrl",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSFiles",
+    "TSFindTskn",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSSendMes",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMAddRect",
+    "WMDispose",
+    "WMFind",
+    "WMOpen",
+    "WMSelect",
+    "WMShow",
+    "WMUpdate",
+    "WMUpdtOver"
+   ]
+  },
+  {
+   "dir": "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "srcs": [
+    "BMMAIN.C",
+    "BOMB.C"
+   ],
+   "hdrs": [
+    "BOMB.H"
+   ],
+   "lb": [
+    "爆弾ゲーム.LB"
+   ],
+   "apis": [
+    "DIGet",
+    "DITGet",
+    "DITSet",
+    "DMClose",
+    "DMControl",
+    "DMDraw",
+    "DMError",
+    "DMOpen",
+    "EMLStill",
+    "EMMSLoc",
+    "EMSysTime",
+    "GMAPage",
+    "GMBackColor",
+    "GMClipRect",
+    "GMDrawStrZ",
+    "GMFillRect",
+    "GMFontFace",
+    "GMFontKind",
+    "GMFontMode",
+    "GMForeColor",
+    "GMFrameRect",
+    "GMGetGraph",
+    "GMGlobalToLocal",
+    "GMLocalToGlobal",
+    "GMMove",
+    "GMPenMode",
+    "GMPlotImg",
+    "GMPtInRect",
+    "GMPutRImg",
+    "GMSetGraph",
+    "GMShadowRect",
+    "GMShadowStrZ",
+    "GMSlideRect",
+    "MMHdlDispose",
+    "MMHdlLock",
+    "MMHdlUnlock",
+    "MNConvert",
+    "MNSelect",
+    "SXCallWindM",
+    "SXVer",
+    "TMIdle",
+    "TSAdjustRect",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSFindOwn",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSResLoad",
+    "TSResOpen",
+    "TSResRemove",
+    "TSRscGet",
+    "TSSearchFile",
+    "TSSendMes",
+    "TSSetAbort",
+    "TSSetTdb",
+    "TSTakeParam",
+    "WMAddRect",
+    "WMDispose",
+    "WMFind",
+    "WMOpen",
+    "WMSelect",
+    "WMShow",
+    "WMSize",
+    "WMUpdate",
+    "WMUpdtOver"
+   ]
+  },
+  {
+   "dir": "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "srcs": [
+    "ALARM.C",
+    "ALMAIN.C"
+   ],
+   "hdrs": [
+    "ALARM.H",
+    "ALCHART.H"
+   ],
+   "lb": [
+    "目覚まし時計.LB"
+   ],
+   "apis": [
+    "CMDraw",
+    "CMKill",
+    "CMOpen",
+    "DMError",
+    "EMDClickGet",
+    "EMDeCross",
+    "EMEnCross",
+    "EMLStill",
+    "EMSysTime",
+    "GMAPage",
+    "GMBackColor",
+    "GMCloseGraph",
+    "GMDisposeRgn",
+    "GMDrawStrZ",
+    "GMFillRect",
+    "GMFontMode",
+    "GMFontSize",
+    "GMForeColor",
+    "GMGlobalToLocal",
+    "GMInsetRect",
+    "GMLocalToGlobal",
+    "GMMove",
+    "GMNewRgn",
+    "GMOpenGraph",
+    "GMPenMode",
+    "GMPlotImg",
+    "GMPtInRect",
+    "GMRectRgn",
+    "GMSetGraph",
+    "GMShadowRect",
+    "GMShadowStrZ",
+    "GMSlideRect",
+    "MMChHdlNew",
+    "MMHdlDispose",
+    "MMHdlLock",
+    "MMHdlSizeGet",
+    "MMHdlUnlock",
+    "MNConvert",
+    "MNSelect",
+    "SXCallCtrlM",
+    "SXCallWindM",
+    "SXVer",
+    "TMCacheON",
+    "TMCaret",
+    "TMDispose",
+    "TMEventW",
+    "TMGetText",
+    "TMHide",
+    "TMKeyToAsk",
+    "TMNew2",
+    "TMSetText",
+    "TMShow",
+    "TMUpDate3",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSResLoad",
+    "TSResOpen",
+    "TSResRemove",
+    "TSRscGet",
+    "TSSearchFile",
+    "TSSetAbort",
+    "TSTakeParam",
+    "WMAddRect",
+    "WMDispose",
+    "WMDragRgn",
+    "WMFind",
+    "WMMove",
+    "WMOpen",
+    "WMSelect",
+    "WMShow",
+    "WMUpdate",
+    "WMUpdtOver"
+   ]
+  },
+  {
+   "dir": "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ",
+   "srcs": [
+    "TEDIT.C",
+    "TEESE.C",
+    "TEFILE.C",
+    "TESCROLL.C"
+   ],
+   "hdrs": [
+    "TEDIT.H"
+   ],
+   "lb": [],
+   "apis": [
+    "CMCheck",
+    "CMDefDataSet",
+    "CMDispose",
+    "CMDraw",
+    "CMDrawOne",
+    "CMFind",
+    "CMHide",
+    "CMKill",
+    "CMMaxGet",
+    "CMMaxSet",
+    "CMMove",
+    "CMOpen",
+    "CMShow",
+    "CMSize",
+    "CMValueGet",
+    "CMValueSet",
+    "DMError",
+    "EMLBttn",
+    "EMLStill",
+    "EMMSLoc",
+    "EMSysTime",
+    "GMAPage",
+    "GMBackColor",
+    "GMClipRect",
+    "GMDiffRectRgn",
+    "GMDisposeRgn",
+    "GMFillRect",
+    "GMFontKind",
+    "GMFontMode",
+    "GMForeColor",
+    "GMGetGraph",
+    "GMGlobalToLocal",
+    "GMLocalToGlobal",
+    "GMNewRgn",
+    "GMPenHide",
+    "GMPenShow",
+    "GMPtInRect",
+    "GMRectRgn",
+    "GMScrewRect",
+    "GMSetClip",
+    "GMSetGraph",
+    "GMShadowRect",
+    "GMShadowStrZ",
+    "GMSlideRect",
+    "MMChHdlNew",
+    "MMHdlDispose",
+    "MMHdlLock",
+    "MMHdlPropGet",
+    "MMHdlPropSet",
+    "MMHdlSizeSet",
+    "MMHdlUnlock",
+    "MNConvert",
+    "MNSelect",
+    "SXCallWindM2",
+    "SXStrCmp",
+    "SXValidScBar",
+    "SXVer",
+    "TMCacheFlush",
+    "TMCacheON",
+    "TMCaret",
+    "TMDelete",
+    "TMDispose",
+    "TMEventW",
+    "TMGetDestOffset",
+    "TMGetText",
+    "TMHide",
+    "TMInsert",
+    "TMKeyToAsk",
+    "TMNew2",
+    "TMPinScroll",
+    "TMSetDestOffset",
+    "TMSetSelCal",
+    "TMSetText",
+    "TMSetView",
+    "TMShow",
+    "TMUpDate",
+    "TMUpDateExist",
+    "TSDrvctrl",
+    "TSEndDrag",
+    "TSErrDialogN",
+    "TSEventAvail",
+    "TSFindOwn",
+    "TSFindTskn",
+    "TSFockB",
+    "TSGetDrag",
+    "TSGetEvent",
+    "TSGetID",
+    "TSGetTdb",
+    "TSGetWindowPos",
+    "TSHideDrag",
+    "TSISRecToStr",
+    "TSSearchFile",
+    "TSSendMes",
+    "TSSetAbort",
+    "TSSetTdb",
+    "TSTakeParam",
+    "WMAddRect",
+    "WMDispose",
+    "WMDrawGBox",
+    "WMFind",
+    "WMOpen",
+    "WMOptionSet",
+    "WMSelect",
+    "WMShow",
+    "WMTitleSet",
+    "WMUpdate",
+    "WMUpdtOver"
+   ]
+  }
+ ],
+ "api_users": {
+  "CMCheck": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "CMDefDataSet": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "CMDispose": [
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "CMDraw": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ラジオボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｴﾗｰﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾁｪｯｸﾎﾞｯｸｽ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "CMDrawOne": [
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "CMFind": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "CMHide": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "CMKill": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ラジオボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｴﾗｰﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾁｪｯｸﾎﾞｯｸｽ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "CMMaxGet": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "CMMaxSet": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "CMMinGet": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "CMMove": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "CMOpen": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ラジオボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｴﾗｰﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾁｪｯｸﾎﾞｯｸｽ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "CMShine": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳"
+  ],
+  "CMShow": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "CMSize": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "CMTitleSet": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳"
+  ],
+  "CMValueGet": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾁｪｯｸﾎﾞｯｸｽ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "CMValueSet": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ラジオボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "DIGet": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム"
+  ],
+  "DITGet": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム"
+  ],
+  "DITSet": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム"
+  ],
+  "DMClose": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム"
+  ],
+  "DMControl": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム"
+  ],
+  "DMDraw": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム"
+  ],
+  "DMError": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/イベント描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ラジオボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/標準ｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｴﾗｰﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾁｪｯｸﾎﾞｯｸｽ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "DMOpen": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム"
+  ],
+  "DMWaitClose": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ"
+  ],
+  "DMWaitOpen": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ"
+  ],
+  "DMWaitWhile": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ"
+  ],
+  "EMDClickGet": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/イベント描画",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計"
+  ],
+  "EMDeCross": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計"
+  ],
+  "EMEnCross": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計"
+  ],
+  "EMGet": [
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "EMLBttn": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "EMLStill": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/イベント描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ラジオボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/標準ｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｴﾗｰﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾁｪｯｸﾎﾞｯｸｽ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "EMLWait": [
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "EMMSLoc": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "EMSysTime": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "FMFontMenuSelect": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定"
+  ],
+  "GMAPage": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "GMAndRect": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMAndRectRgn": [
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMBackColor": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/イベント描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ラジオボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/標準ｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｴﾗｰﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾁｪｯｸﾎﾞｯｸｽ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "GMCalcGraph": [
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMClipRect": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "GMCloseGraph": [
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計"
+  ],
+  "GMCloseRgn": [
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMCopy": [
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMCopyMask": [
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMCopyRgn": [
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMDiffRectRgn": [
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "GMDiffRgn": [
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMDisposeBits": [
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMDisposeRgn": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "GMDrawChar": [
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMDrawStrZ": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/イベント描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計"
+  ],
+  "GMEmptyRect": [
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー"
+  ],
+  "GMEmptyRgn": [
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMEqualRect": [
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMExgBitmap": [
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート"
+  ],
+  "GMExgGraph": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作"
+  ],
+  "GMFillArc": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート"
+  ],
+  "GMFillImg": [
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMFillOval": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMFillRRect": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMFillRect": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "GMFillRgn": [
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMFontFace": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム"
+  ],
+  "GMFontInfo": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート"
+  ],
+  "GMFontKind": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "GMFontMode": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/イベント描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "GMFontSize": [
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計"
+  ],
+  "GMForeColor": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/イベント描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ラジオボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/標準ｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｴﾗｰﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾁｪｯｸﾎﾞｯｸｽ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "GMFrameArc": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート"
+  ],
+  "GMFrameOval": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMFrameRRect": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMFrameRect": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム"
+  ],
+  "GMFrameRgn": [
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMGetGraph": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "GMGlobalToLocal": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "GMImgToRgn": [
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMInsetRect": [
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計"
+  ],
+  "GMInvertRect": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMLine": [
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳"
+  ],
+  "GMLocalToGlobal": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "GMLockBits": [
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMMove": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/イベント描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計"
+  ],
+  "GMMoveRgn": [
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMNewBits": [
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMNewRgn": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "GMNullRect": [
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMOpenGraph": [
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計"
+  ],
+  "GMOpenRgn": [
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMOrRectRgn": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集"
+  ],
+  "GMPaintRgn": [
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMPenHide": [
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "GMPenMode": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計"
+  ],
+  "GMPenPat": [
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMPenShow": [
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "GMPenSize": [
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMPlotImg": [
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計"
+  ],
+  "GMPtInRect": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "GMPutImg": [
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMPutRImg": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム"
+  ],
+  "GMRectRgn": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "GMScrewRect": [
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "GMScroll": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール"
+  ],
+  "GMSetBitmap": [
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート"
+  ],
+  "GMSetClip": [
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "GMSetGraph": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/イベント描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ラジオボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/標準ｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｴﾗｰﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾁｪｯｸﾎﾞｯｸｽ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "GMShadowRect": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/イベント描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "GMShadowStrZ": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/イベント描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ラジオボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾁｪｯｸﾎﾞｯｸｽ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "GMSlideRect": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/イベント描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ラジオボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/標準ｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｴﾗｰﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾁｪｯｸﾎﾞｯｸｽ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "GMSlideRgn": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMSlidedRgn": [
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMStrWidth": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート"
+  ],
+  "GMTransImg": [
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMUnlockBits": [
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "GMXorRectRgn": [
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "MMChHdlNew": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "MMHdlDispose": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｴﾗｰﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "MMHdlLock": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "MMHdlPropGet": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "MMHdlPropSet": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "MMHdlSizeGet": [
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計"
+  ],
+  "MMHdlSizeSet": [
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "MMHdlUnlock": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "MNConvert": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｴﾗｰﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "MNSelect": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｴﾗｰﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "MSInitCsr": [
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "MSSetCsr": [
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "PMAction": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字"
+  ],
+  "PMClose": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字"
+  ],
+  "PMDrawString": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字"
+  ],
+  "PMImageDialog": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字"
+  ],
+  "PMOpen": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字"
+  ],
+  "PMSetDefault": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字"
+  ],
+  "SXCallCtrlM": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ラジオボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｴﾗｰﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾁｪｯｸﾎﾞｯｸｽ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計"
+  ],
+  "SXCallWindM": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/イベント描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ラジオボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/標準ｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｴﾗｰﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾁｪｯｸﾎﾞｯｸｽ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計"
+  ],
+  "SXCallWindM2": [
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "SXSearchFname": [
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート"
+  ],
+  "SXStrCmp": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "SXValidScBar": [
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "SXVer": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/イベント描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ラジオボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/標準ｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｴﾗｰﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾁｪｯｸﾎﾞｯｸｽ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TMCacheFlush": [
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TMCacheOFF": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力"
+  ],
+  "TMCacheON": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TMCaret": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TMCheckSel": [
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ"
+  ],
+  "TMDelete": [
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TMDispose": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TMEventW": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TMGetDestOffset": [
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TMGetSelect": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信"
+  ],
+  "TMGetText": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TMHide": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TMIdle": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム"
+  ],
+  "TMInsert": [
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TMKeyToAsk": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TMNew2": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TMPinScroll": [
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TMSetDestOffset": [
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TMSetRect": [
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳"
+  ],
+  "TMSetSelCal": [
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TMSetSelect": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳"
+  ],
+  "TMSetText": [
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TMSetView": [
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TMShow": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TMTextBox2": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ"
+  ],
+  "TMUpDate": [
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TMUpDate3": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計"
+  ],
+  "TMUpDateExist": [
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TSAdjustRect": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム"
+  ],
+  "TSCopyP": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作"
+  ],
+  "TSDeleteP": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作"
+  ],
+  "TSDrvctrl": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TSEndDrag": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TSErrDialogN": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/イベント描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ラジオボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/標準ｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｴﾗｰﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾁｪｯｸﾎﾞｯｸｽ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TSEventAvail": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/イベント描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ラジオボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/標準ｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｴﾗｰﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾁｪｯｸﾎﾞｯｸｽ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TSFiles": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳"
+  ],
+  "TSFindOwn": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TSFindTskn": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TSFockB": [
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TSGetDrag": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TSGetEvent": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TSGetID": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/イベント描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ラジオボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/標準ｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｴﾗｰﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾁｪｯｸﾎﾞｯｸｽ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TSGetTdb": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/イベント描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ラジオボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/標準ｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｴﾗｰﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾁｪｯｸﾎﾞｯｸｽ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TSGetWindowPos": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/イベント描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ラジオボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/標準ｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｴﾗｰﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾁｪｯｸﾎﾞｯｸｽ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TSHideDrag": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TSISRecToStr": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TSMkDirP": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作"
+  ],
+  "TSMoveP": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作"
+  ],
+  "TSResLoad": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計"
+  ],
+  "TSResOpen": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計"
+  ],
+  "TSResRemove": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計"
+  ],
+  "TSRmDirP": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作"
+  ],
+  "TSRscGet": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計"
+  ],
+  "TSSearchFile": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TSSendMes": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TSSetAbort": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/イベント描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ラジオボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/標準ｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｴﾗｰﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾁｪｯｸﾎﾞｯｸｽ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TSSetTdb": [
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "TSTakeParam": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/イベント描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ラジオボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/標準ｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｴﾗｰﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾁｪｯｸﾎﾞｯｸｽ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "WMAddRect": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "WMAddRgn": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール"
+  ],
+  "WMDispose": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/イベント描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ラジオボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/標準ｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｴﾗｰﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾁｪｯｸﾎﾞｯｸｽ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "WMDragRgn": [
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計"
+  ],
+  "WMDrawGBox": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "WMFind": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/イベント描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ラジオボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/標準ｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｴﾗｰﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾁｪｯｸﾎﾞｯｸｽ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "WMMove": [
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計"
+  ],
+  "WMOpen": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/イベント描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ラジオボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/標準ｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｴﾗｰﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾁｪｯｸﾎﾞｯｸｽ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "WMOptionSet": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "WMSelect": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/イベント描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ラジオボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/標準ｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｴﾗｰﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾁｪｯｸﾎﾞｯｸｽ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "WMShow": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/イベント描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ラジオボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/標準ｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｴﾗｰﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾁｪｯｸﾎﾞｯｸｽ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "WMSize": [
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム"
+  ],
+  "WMTitleSet": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "WMUpdate": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/イベント描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ラジオボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/標準ｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｴﾗｰﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾁｪｯｸﾎﾞｯｸｽ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "WMUpdtOver": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/イベント描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/スクロール",
+   "work2/ｻﾝﾌﾟﾙ基礎編/タスク間通信",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ダイアログ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ドラッグ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ファイル操作",
+   "work2/ｻﾝﾌﾟﾙ基礎編/メニュー",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ラジオボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/図形表示",
+   "work2/ｻﾝﾌﾟﾙ基礎編/数値調整ﾎﾞﾀﾝ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/踏切ﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/標準ｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/複数ｺﾝﾄﾛｰﾙ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字ボタン",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字印字",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字属性設定",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列入出力",
+   "work2/ｻﾝﾌﾟﾙ基礎編/文字列描画",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｴﾗｰﾀﾞｲｱﾛｸﾞ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｽﾗｲﾄﾞﾎﾞﾘｭｰﾑ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾀｲﾄﾙ付ﾒﾆｭｰ",
+   "work2/ｻﾝﾌﾟﾙ基礎編/ﾁｪｯｸﾎﾞｯｸｽ",
+   "work3/福袋/例題ﾌﾟﾛｸﾞﾗﾑ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易エディタ",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/チャート",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント",
+   "work3/ｻﾝﾌﾟﾙ実用編/小遣い帳",
+   "work3/ｻﾝﾌﾟﾙ実用編/爆弾ゲーム",
+   "work3/ｻﾝﾌﾟﾙ実用編/目覚まし時計",
+   "work3/ｻﾝﾌﾟﾙ実用編/ﾃｷｽﾄｴﾃﾞｨﾀ"
+  ],
+  "WSDelist": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "WSDispose": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "WSEnlist": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ],
+  "WSOpen": [
+   "work2/ｻﾝﾌﾟﾙ基礎編/ｻﾌﾞｳｨﾝﾄﾞｳ",
+   "work3/ｻﾝﾌﾟﾙ応用編/イメージ編集",
+   "work3/ｻﾝﾌﾟﾙ応用編/簡易ドロー",
+   "work3/ｻﾝﾌﾟﾙ実用編/ペイント"
+  ]
+ },
+ "protos": {
+  "MMHeapInit": [
+   "else\r\n\r\n \r\n \r\n \r\n\r\nHeap\t*",
+   ""
+  ],
+  "MMBlockMstGet": [
+   "Master\t*",
+   ""
+  ],
+  "MMMemCompact": [
+   "Block\t*",
+   ""
+  ],
+  "MMMemPurge": [
+   "Block\t*",
+   ""
+  ],
+  "MMMemMelt": [
+   "Block\t*",
+   ""
+  ],
+  "MMMemReserve": [
+   "Block\t*",
+   ""
+  ],
+  "MMMemSizeFree": [
+   "long",
+   ""
+  ],
+  "MMMemSizeComp": [
+   "long",
+   ""
+  ],
+  "MMMemSizePurg": [
+   "long",
+   ""
+  ],
+  "MMMemSizeMelt": [
+   "long",
+   ""
+  ],
+  "MMMemErrorGet": [
+   "int",
+   ""
+  ],
+  "MMMemErrorSet": [
+   "int",
+   ""
+  ],
+  "MMChGet": [
+   "Heap\t*",
+   ""
+  ],
+  "MMChSet": [
+   "int",
+   ""
+  ],
+  "MMChPtrNew": [
+   "pointer",
+   ""
+  ],
+  "MMChMstMore": [
+   "int",
+   ""
+  ],
+  "MMChMstNew": [
+   "Master\t*",
+   ""
+  ],
+  "MMChHdlNew": [
+   "handle",
+   ""
+  ],
+  "MMChCompact": [
+   "Block\t*",
+   ""
+  ],
+  "MMChPurge": [
+   "Block\t*",
+   ""
+  ],
+  "MMChMelt": [
+   "Block\t*",
+   ""
+  ],
+  "MMChReserve": [
+   "Block\t*",
+   ""
+  ],
+  "MMChFreeSize": [
+   "long",
+   ""
+  ],
+  "MMChGrowHeapGet": [
+   "long",
+   ""
+  ],
+  "MMChGrowHeapSet": [
+   "long",
+   ""
+  ],
+  "MMChPurgeGet": [
+   "long",
+   ""
+  ],
+  "MMChPurgeSet": [
+   "long",
+   ""
+  ],
+  "MMChCompactGet": [
+   "long",
+   ""
+  ],
+  "MMChCompactSet": [
+   "long",
+   ""
+  ],
+  "MMPtrNew": [
+   "pointer",
+   ""
+  ],
+  "MMPtrHeap": [
+   "Heap\t*",
+   ""
+  ],
+  "MMPtrDispose": [
+   "int",
+   ""
+  ],
+  "MMPtrSizeGet": [
+   "long",
+   ""
+  ],
+  "MMPtrSizeSet": [
+   "int",
+   ""
+  ],
+  "MMPtrPropGet": [
+   "int",
+   ""
+  ],
+  "MMPtrPropSet": [
+   "int",
+   ""
+  ],
+  "MMMstAllocate": [
+   "int",
+   ""
+  ],
+  "MMMstBind": [
+   "Master\t*",
+   ""
+  ],
+  "MMHdlNew": [
+   "handle",
+   ""
+  ],
+  "MMHdlHeap": [
+   "Heap\t*",
+   ""
+  ],
+  "MMHdlDispose": [
+   "int",
+   ""
+  ],
+  "MMHdlSizeGet": [
+   "long",
+   ""
+  ],
+  "MMHdlSizeSet": [
+   "int",
+   ""
+  ],
+  "MMHdlEmpty": [
+   "int",
+   ""
+  ],
+  "MMHdlRealloc": [
+   "int",
+   ""
+  ],
+  "MMHdlMoveHi": [
+   "int",
+   ""
+  ],
+  "MMHdlPropGet": [
+   "int",
+   ""
+  ],
+  "MMHdlPropSet": [
+   "int",
+   ""
+  ],
+  "MMHdlLock": [
+   "int",
+   ""
+  ],
+  "MMHdlUnlock": [
+   "int",
+   ""
+  ],
+  "MMHdlPurge": [
+   "int",
+   ""
+  ],
+  "MMHdlNoPurge": [
+   "int",
+   ""
+  ],
+  "MMHdlIns": [
+   "int",
+   ""
+  ],
+  "MMHdlDel": [
+   "int",
+   ""
+  ],
+  "MMMemHiReserve": [
+   "Block\t*",
+   ""
+  ],
+  "MMPtrBlock": [
+   "Block\t*",
+   ""
+  ],
+  "MMHdlBlock": [
+   "Block\t*",
+   ""
+  ],
+  "MMHdlMstGet": [
+   "handle",
+   ""
+  ],
+  "MMChHiReserve": [
+   "Block\t*",
+   ""
+  ],
+  "EXEnVDISPST": [
+   "int",
+   ""
+  ],
+  "EXDeVDISPST": [
+   "int",
+   ""
+  ],
+  "MSInitCsr": [
+   "void",
+   ""
+  ],
+  "MSShowCsr": [
+   "void",
+   ""
+  ],
+  "MSHideCsr": [
+   "void",
+   ""
+  ],
+  "MSSetCsr": [
+   "void",
+   ""
+  ],
+  "MSObscureCsr": [
+   "void",
+   ""
+  ],
+  "MSShieldCsr": [
+   "void",
+   ""
+  ],
+  "MSGetCurMsr": [
+   "MsRec\t*",
+   ""
+  ],
+  "MSMultiGet": [
+   "long",
+   ""
+  ],
+  "MSMultiSet": [
+   "long",
+   ""
+  ],
+  "EXAnimStart": [
+   "int",
+   ""
+  ],
+  "EXAnimEnd": [
+   "int",
+   ""
+  ],
+  "EXAnimTest": [
+   "int",
+   ""
+  ],
+  "KBMapGet": [
+   "char\t*",
+   ""
+  ],
+  "KBShiftGet": [
+   "int",
+   ""
+  ],
+  "KBShiftSet": [
+   "long",
+   ""
+  ],
+  "KBSimulate": [
+   "int",
+   ""
+  ],
+  "KBScan": [
+   "int",
+   ""
+  ],
+  "KBGet": [
+   "int",
+   ""
+  ],
+  "KBEmpty": [
+   "int",
+   ""
+  ],
+  "KBInit": [
+   "KbRec\t*",
+   ""
+  ],
+  "KBTini": [
+   "int",
+   ""
+  ],
+  "KBCurKbrGet": [
+   "KbRec\t*",
+   ""
+  ],
+  "KBOldOnGet": [
+   "int",
+   ""
+  ],
+  "KBOldOnSet": [
+   "long",
+   ""
+  ],
+  "KbFlagGet": [
+   "int",
+   ""
+  ],
+  "KbFlagSet": [
+   "int",
+   ""
+  ],
+  "KMEmpty": [
+   "void",
+   ""
+  ],
+  "KMPost": [
+   "int",
+   ""
+  ],
+  "KMAscJobSet": [
+   "pointer",
+   ""
+  ],
+  "KMSimulate": [
+   "int",
+   ""
+  ],
+  "KMTask": [
+   "void",
+   ""
+  ],
+  "KMInit": [
+   "KmRec\t*",
+   ""
+  ],
+  "KMTini": [
+   "int",
+   ""
+  ],
+  "KMCurKmrGet": [
+   "KmRec\t*",
+   ""
+  ],
+  "EMInit": [
+   "void",
+   ""
+  ],
+  "EMTini": [
+   "void",
+   ""
+  ],
+  "EMSet": [
+   "int",
+   ""
+  ],
+  "EMGet": [
+   "int",
+   ""
+  ],
+  "EMScan": [
+   "int",
+   ""
+  ],
+  "EMMSLoc": [
+   "int",
+   ""
+  ],
+  "EMLBttn": [
+   "int",
+   ""
+  ],
+  "EMRBttn": [
+   "int",
+   ""
+  ],
+  "EMLStill": [
+   "int",
+   ""
+  ],
+  "EMRStill": [
+   "int",
+   ""
+  ],
+  "EMLWait": [
+   "int",
+   ""
+  ],
+  "EMRWait": [
+   "int",
+   ""
+  ],
+  "EMKMapGet": [
+   "void",
+   ""
+  ],
+  "EMSysTime": [
+   "ULONG",
+   ""
+  ],
+  "EMDClickGet": [
+   "ULONG",
+   ""
+  ],
+  "EMBlinkGet": [
+   "ULONG",
+   ""
+  ],
+  "EMClean": [
+   "int",
+   ""
+  ],
+  "EMMaskSet": [
+   "void",
+   ""
+  ],
+  "EMDClickSet": [
+   "void",
+   ""
+  ],
+  "EMBlinkSet": [
+   "void",
+   ""
+  ],
+  "EMEnCross": [
+   "int",
+   ""
+  ],
+  "EMDeCross": [
+   "int",
+   ""
+  ],
+  "RMInit": [
+   "int",
+   ""
+  ],
+  "RMTini": [
+   "int",
+   ""
+  ],
+  "RMResNew": [
+   "handle",
+   ""
+  ],
+  "RMRscAdd": [
+   "handle",
+   ""
+  ],
+  "RMRscRemove": [
+   "int",
+   ""
+  ],
+  "RMTypeRemove": [
+   "int",
+   ""
+  ],
+  "RMResDispose": [
+   "int",
+   ""
+  ],
+  "RMResOpen": [
+   "handle",
+   ""
+  ],
+  "RMRscGet": [
+   "handle",
+   ""
+  ],
+  "RMResClose": [
+   "int",
+   ""
+  ],
+  "RMResRemove": [
+   "int",
+   ""
+  ],
+  "RMCurResSet": [
+   "handle",
+   ""
+  ],
+  "RMRscRelease": [
+   "int",
+   ""
+  ],
+  "RMRscDetach": [
+   "int",
+   ""
+  ],
+  "RMMaxIDGet": [
+   "int",
+   ""
+  ],
+  "RMResSave": [
+   "int",
+   ""
+  ],
+  "RMHdlToRsc": [
+   "int",
+   ""
+  ],
+  "RMCurResGet": [
+   "handle",
+   ""
+  ],
+  "RMLastResGet": [
+   "handle",
+   ""
+  ],
+  "RMResLoad": [
+   "int",
+   ""
+  ],
+  "RMResLinkGet": [
+   "handle",
+   "handle"
+  ],
+  "RMResTypeList": [
+   "int",
+   "int *, long ***, handle"
+  ],
+  "RMResIDList": [
+   "int",
+   "int *, short ***, handle , long"
+  ],
+  "GMOpenGraph": [
+   "int",
+   ""
+  ],
+  "GMCloseGraph": [
+   "int",
+   ""
+  ],
+  "GMInitGraph": [
+   "int",
+   ""
+  ],
+  "GMSetGraph": [
+   "int",
+   ""
+  ],
+  "GMGetGraph": [
+   "graph\t*",
+   ""
+  ],
+  "GMCopyGraph": [
+   "int",
+   ""
+  ],
+  "GMMoveGraph": [
+   "void",
+   ""
+  ],
+  "GMSlideGraph": [
+   "void",
+   ""
+  ],
+  "GMSetClip": [
+   "int",
+   ""
+  ],
+  "GMGetClip": [
+   "int",
+   ""
+  ],
+  "GMClipRect": [
+   "int",
+   ""
+  ],
+  "GMSetHome": [
+   "int",
+   ""
+  ],
+  "GMSetGraphSize": [
+   "int",
+   ""
+  ],
+  "GMSetBitmap": [
+   "int",
+   ""
+  ],
+  "GMLocalToGlobal": [
+   "int",
+   ""
+  ],
+  "GMGlobalToLocal": [
+   "int",
+   ""
+  ],
+  "GMInitPen": [
+   "void",
+   ""
+  ],
+  "GMPenShow": [
+   "int",
+   ""
+  ],
+  "GMPenHide": [
+   "int",
+   ""
+  ],
+  "GMPenSize": [
+   "int",
+   ""
+  ],
+  "GMPenMode": [
+   "int",
+   ""
+  ],
+  "GMPenPat": [
+   "UWORD\t*",
+   ""
+  ],
+  "GMExPat": [
+   "UWORD\t*",
+   ""
+  ],
+  "GMForeColor": [
+   "int",
+   ""
+  ],
+  "GMBackColor": [
+   "int",
+   ""
+  ],
+  "GMAPage": [
+   "int",
+   ""
+  ],
+  "GMGetLoc": [
+   "int",
+   ""
+  ],
+  "GMGetPen": [
+   "void",
+   ""
+  ],
+  "GMSetPen": [
+   "void",
+   ""
+  ],
+  "GMInitialize": [
+   "void",
+   ""
+  ],
+  "GMNullRect": [
+   "void",
+   ""
+  ],
+  "GMSizeRect": [
+   "int",
+   ""
+  ],
+  "GMAndRects": [
+   "int",
+   ""
+  ],
+  "GMMoveRect": [
+   "int",
+   ""
+  ],
+  "GMSlideRect": [
+   "int",
+   ""
+  ],
+  "GMInsetRect": [
+   "int",
+   ""
+  ],
+  "GMAndRect": [
+   "int",
+   ""
+  ],
+  "GMOrRect": [
+   "int",
+   ""
+  ],
+  "GMPtInRect": [
+   "int",
+   ""
+  ],
+  "GMEqualRect": [
+   "int",
+   ""
+  ],
+  "GMEmptyRect": [
+   "int",
+   ""
+  ],
+  "GMAdjustRect": [
+   "int",
+   ""
+  ],
+  "GMNewRgn": [
+   "region\t**",
+   ""
+  ],
+  "GMDisposeRgn": [
+   "int",
+   ""
+  ],
+  "GMOpenRgn": [
+   "int",
+   ""
+  ],
+  "GMCloseRgn": [
+   "int",
+   ""
+  ],
+  "GMNullRgn": [
+   "int",
+   ""
+  ],
+  "GMRectRgn": [
+   "int",
+   ""
+  ],
+  "GMCopyRgn": [
+   "int",
+   ""
+  ],
+  "GMMoveRgn": [
+   "int",
+   ""
+  ],
+  "GMSlideRgn": [
+   "int",
+   ""
+  ],
+  "GMInsetRgn": [
+   "int",
+   ""
+  ],
+  "GMAndRgn": [
+   "int",
+   ""
+  ],
+  "GMOrRgn": [
+   "int",
+   ""
+  ],
+  "GMDiffRgn": [
+   "int",
+   ""
+  ],
+  "GMXorRgn": [
+   "int",
+   ""
+  ],
+  "GMPtInRgn": [
+   "int",
+   ""
+  ],
+  "GMRectInRgn": [
+   "int",
+   ""
+  ],
+  "GMEqualRgn": [
+   "int",
+   ""
+  ],
+  "GMEmptyRgn": [
+   "int",
+   ""
+  ],
+  "GMImgToRgn": [
+   "int",
+   ""
+  ],
+  "GMInitBitmap": [
+   "int",
+   ""
+  ],
+  "GMMove": [
+   "void",
+   ""
+  ],
+  "GMMoveRel": [
+   "void",
+   ""
+  ],
+  "GMLine": [
+   "int",
+   ""
+  ],
+  "GMLineRel": [
+   "int",
+   ""
+  ],
+  "GMFrameRect": [
+   "int",
+   ""
+  ],
+  "GMFillRect": [
+   "int",
+   ""
+  ],
+  "GMFrameOval": [
+   "int",
+   ""
+  ],
+  "GMFillOval": [
+   "int",
+   ""
+  ],
+  "GMFrameRRect": [
+   "int",
+   ""
+  ],
+  "GMFillRRect": [
+   "int",
+   ""
+  ],
+  "GMFrameArc": [
+   "int",
+   ""
+  ],
+  "GMFillArc": [
+   "int",
+   ""
+  ],
+  "GMFrameRgn": [
+   "int",
+   ""
+  ],
+  "GMFillRgn": [
+   "int",
+   ""
+  ],
+  "GMFramePoly": [
+   "int",
+   ""
+  ],
+  "GMFillPoly": [
+   "int",
+   ""
+  ],
+  "GMScroll": [
+   "int",
+   ""
+  ],
+  "GMCopy": [
+   "int",
+   ""
+  ],
+  "GMCopyMask": [
+   "int",
+   ""
+  ],
+  "GMPlotImg": [
+   "int",
+   ""
+  ],
+  "GMPutRImg": [
+   "int",
+   ""
+  ],
+  "GMDupHImg": [
+   "int",
+   ""
+  ],
+  "GMDupVImg": [
+   "int",
+   ""
+  ],
+  "GMDupHRImg": [
+   "int",
+   ""
+  ],
+  "GMDupVRImg": [
+   "int",
+   ""
+  ],
+  "GMFontKind": [
+   "int",
+   ""
+  ],
+  "GMFontFace": [
+   "int",
+   ""
+  ],
+  "GMFontMode": [
+   "int",
+   ""
+  ],
+  "GMFontSize": [
+   "int",
+   ""
+  ],
+  "GMDrawChar": [
+   "int",
+   ""
+  ],
+  "GMDrawStrL": [
+   "int",
+   ""
+  ],
+  "GMDrawStr": [
+   "int",
+   ""
+  ],
+  "GMDrawStrZ": [
+   "int",
+   ""
+  ],
+  "GMCharWidth": [
+   "int",
+   ""
+  ],
+  "GMStrLWidth": [
+   "int",
+   ""
+  ],
+  "GMStrWidth": [
+   "int",
+   ""
+  ],
+  "GMStrLength": [
+   "int",
+   ""
+  ],
+  "GMFontInfo": [
+   "int",
+   ""
+  ],
+  "GMOpenScript": [
+   "int",
+   ""
+  ],
+  "GMCloseScript": [
+   "int",
+   ""
+  ],
+  "GMDisposeScript": [
+   "int",
+   ""
+  ],
+  "GMDrawScript": [
+   "int",
+   ""
+  ],
+  "GMGetScript": [
+   "int",
+   ""
+  ],
+  "GMOpenPoly": [
+   "int",
+   ""
+  ],
+  "GMClosePoly": [
+   "int",
+   ""
+  ],
+  "GMDisposePoly": [
+   "int",
+   ""
+  ],
+  "GMShadowStrZ": [
+   "int",
+   ""
+  ],
+  "GMShadowRect": [
+   "int",
+   ""
+  ],
+  "GMInvertRect": [
+   "int",
+   ""
+  ],
+  "GMInvertBits": [
+   "int",
+   ""
+  ],
+  "GMMapPt": [
+   "int",
+   ""
+  ],
+  "GMMapRect": [
+   "void",
+   ""
+  ],
+  "GMMapPoly": [
+   "void",
+   ""
+  ],
+  "GMMapRgn": [
+   "void",
+   ""
+  ],
+  "GMScalePt": [
+   "int",
+   ""
+  ],
+  "GMInitPalet": [
+   "void",
+   ""
+  ],
+  "GMDrawG16": [
+   "void",
+   ""
+  ],
+  "GMGetPixel": [
+   "int",
+   ""
+  ],
+  "GMCalcMask": [
+   "int",
+   ""
+  ],
+  "GMCalcFrame": [
+   "int",
+   ""
+  ],
+  "SXLongMul": [
+   "void\t*",
+   ""
+  ],
+  "SXFixRound": [
+   "int",
+   ""
+  ],
+  "SXFixMul": [
+   "long",
+   ""
+  ],
+  "SXFixDiv": [
+   "long",
+   ""
+  ],
+  "GMGetFontTable": [
+   "fontTbl\t*",
+   ""
+  ],
+  "GMCopyStdProc": [
+   "int",
+   ""
+  ],
+  "GMStrZWidth": [
+   "int",
+   ""
+  ],
+  "GMTransImg": [
+   "int",
+   ""
+  ],
+  "GMFillRImg": [
+   "int",
+   ""
+  ],
+  "GMFillImg": [
+   "int",
+   ""
+  ],
+  "GMSlidedRgn": [
+   "int",
+   ""
+  ],
+  "GMPaintRgn": [
+   "int",
+   ""
+  ],
+  "GMSetRgnLine": [
+   "int",
+   ""
+  ],
+  "GMGetRgnLine": [
+   "int",
+   ""
+  ],
+  "GMInitGraphMode": [
+   "int",
+   ""
+  ],
+  "GMCurFont": [
+   "int",
+   ""
+  ],
+  "GMGetScrnSize": [
+   "int",
+   ""
+  ],
+  "GMExgGraph": [
+   "graph\t*",
+   ""
+  ],
+  "GMExgBitmap": [
+   "bitmap\t*",
+   ""
+  ],
+  "GMGetBitmap": [
+   "bitmap\t*",
+   ""
+  ],
+  "GMCalcBitmap": [
+   "int",
+   ""
+  ],
+  "GMCalcScrnSize": [
+   "int",
+   ""
+  ],
+  "GMNewBits": [
+   "bits\t**",
+   ""
+  ],
+  "GMDisposeBits": [
+   "int",
+   ""
+  ],
+  "GMLockBits": [
+   "int",
+   ""
+  ],
+  "GMUnlockBits": [
+   "int",
+   ""
+  ],
+  "GMItalicRect": [
+   "int",
+   ""
+  ],
+  "GMItalicRgn": [
+   "int",
+   ""
+  ],
+  "GMFreeBits": [
+   "int",
+   ""
+  ],
+  "GMCalcGraph": [
+   "int",
+   ""
+  ],
+  "GMPackImage": [
+   "int",
+   ""
+  ],
+  "GMUnpackImage": [
+   "int",
+   ""
+  ],
+  "GMAdjustPt": [
+   "int",
+   ""
+  ],
+  "GMPutImg": [
+   "int",
+   ""
+  ],
+  "GMCenterRect": [
+   "int",
+   ""
+  ],
+  "GMScrewRect": [
+   "int",
+   ""
+  ],
+  "GMAndRectRgn": [
+   "int",
+   ""
+  ],
+  "GMOrRectRgn": [
+   "int",
+   ""
+  ],
+  "GMDiffRectRgn": [
+   "int",
+   ""
+  ],
+  "GMXorRectRgn": [
+   "int",
+   ""
+  ],
+  "GMCharKind": [
+   "int",
+   ""
+  ],
+  "GMDiffRgnRect": [
+   "int",
+   ""
+  ],
+  "GMGetHProcTbl": [
+   "hProc\t*",
+   ""
+  ],
+  "GMGetStdProcTbl": [
+   "gProc\t*",
+   ""
+  ],
+  "GMGetFontProcTbl": [
+   "fontProc *",
+   ""
+  ],
+  "GMGetRgnProcTbl": [
+   "rgnProc\t*",
+   ""
+  ],
+  "GMDrawGsOne": [
+   "int",
+   ""
+  ],
+  "GMPtInImg": [
+   "int",
+   ""
+  ],
+  "GMFrameNPoly": [
+   "int",
+   ""
+  ],
+  "GMFillNPoly": [
+   "int",
+   ""
+  ],
+  "GMNPolyFrRgn": [
+   "region\t**",
+   ""
+  ],
+  "GMNPolyFlRgn": [
+   "region\t**",
+   ""
+  ],
+  "GMPtInNPoly": [
+   "int",
+   ""
+  ],
+  "GMPtOnNPoly": [
+   "int",
+   ""
+  ],
+  "GMRecordScript": [
+   "int",
+   ""
+  ],
+  "GMNLineRel": [
+   "int",
+   ""
+  ],
+  "GMNLine": [
+   "int",
+   ""
+  ],
+  "GMRecordPoly": [
+   "int",
+   ""
+  ],
+  "GMSetFlattness": [
+   "int",
+   ""
+  ],
+  "GMGetFlattness": [
+   "int",
+   ""
+  ],
+  "GMDrawBezier": [
+   "long",
+   ""
+  ],
+  "GMDrawBSpline": [
+   "long",
+   ""
+  ],
+  "GMSplitBezier": [
+   "long",
+   ""
+  ],
+  "GMSplitBSpline": [
+   "long",
+   ""
+  ],
+  "GMPtOnBezier": [
+   "long",
+   ""
+  ],
+  "GMPtOnBSpline": [
+   "long",
+   ""
+  ],
+  "WMInit": [
+   "int",
+   ""
+  ],
+  "WMOpen": [
+   "window\t*",
+   ""
+  ],
+  "WMRefer": [
+   "window\t*",
+   ""
+  ],
+  "WMClose": [
+   "int",
+   ""
+  ],
+  "WMDispose": [
+   "int",
+   ""
+  ],
+  "WMFind": [
+   "int",
+   ""
+  ],
+  "WMSelect": [
+   "int",
+   ""
+  ],
+  "WMSelect2": [
+   "int",
+   ""
+  ],
+  "WMCarry": [
+   "int",
+   ""
+  ],
+  "WMShine": [
+   "int",
+   ""
+  ],
+  "WMMove": [
+   "int",
+   ""
+  ],
+  "WMSize": [
+   "int",
+   ""
+  ],
+  "WMGrow": [
+   "int",
+   ""
+  ],
+  "WMDrag": [
+   "int",
+   ""
+  ],
+  "WMZoom": [
+   "int",
+   ""
+  ],
+  "WMShow": [
+   "int",
+   ""
+  ],
+  "WMHide": [
+   "int",
+   ""
+  ],
+  "WMShowHide": [
+   "int",
+   ""
+  ],
+  "WMCheckBox": [
+   "int",
+   ""
+  ],
+  "WMCheckCBox": [
+   "int",
+   ""
+  ],
+  "WMDrawGBox": [
+   "int",
+   ""
+  ],
+  "WMUpdate": [
+   "int",
+   ""
+  ],
+  "WMUpdtOver": [
+   "int",
+   ""
+  ],
+  "WMActive": [
+   "window\t*",
+   ""
+  ],
+  "WMAddRect": [
+   "int",
+   ""
+  ],
+  "WMAddRgn": [
+   "int",
+   ""
+  ],
+  "WMSubRect": [
+   "int",
+   ""
+  ],
+  "WMSubRgn": [
+   "int",
+   ""
+  ],
+  "WMGScriptSet": [
+   "int",
+   ""
+  ],
+  "WMTitleSet": [
+   "int",
+   ""
+  ],
+  "WMTitleGet": [
+   "int",
+   ""
+  ],
+  "WMTIDSet": [
+   "int",
+   ""
+  ],
+  "WMTIDGet": [
+   "int",
+   ""
+  ],
+  "WMGetDTGS": [
+   "long",
+   ""
+  ],
+  "WMDragRgn": [
+   "int",
+   ""
+  ],
+  "WMOptionGet": [
+   "int",
+   ""
+  ],
+  "WMOptionSet": [
+   "int",
+   ""
+  ],
+  "WMPtInGBox": [
+   "int",
+   ""
+  ],
+  "WSOpen": [
+   "subWindow *",
+   ""
+  ],
+  "WSClose": [
+   "int",
+   ""
+  ],
+  "WSDispose": [
+   "int",
+   ""
+  ],
+  "WSEnlist": [
+   "int",
+   ""
+  ],
+  "WSDelist": [
+   "int",
+   ""
+  ],
+  "MNInit": [
+   "void",
+   ""
+  ],
+  "MNRefer": [
+   "menu\t**",
+   ""
+  ],
+  "MNSelect": [
+   "int",
+   ""
+  ],
+  "MNConvert": [
+   "menu\t**",
+   ""
+  ],
+  "MNSelect2": [
+   "int",
+   ""
+  ],
+  "CMOpen": [
+   "control\t**",
+   ""
+  ],
+  "CMDispose": [
+   "int",
+   ""
+  ],
+  "CMKill": [
+   "int",
+   ""
+  ],
+  "CMHide": [
+   "int",
+   ""
+  ],
+  "CMShow": [
+   "int",
+   ""
+  ],
+  "CMDraw": [
+   "int",
+   ""
+  ],
+  "CMDrawOne": [
+   "int",
+   ""
+  ],
+  "CMValueSet": [
+   "int",
+   ""
+  ],
+  "CMValueGet": [
+   "int",
+   ""
+  ],
+  "CMMinSet": [
+   "int",
+   ""
+  ],
+  "CMMinGet": [
+   "int",
+   ""
+  ],
+  "CMMaxSet": [
+   "int",
+   ""
+  ],
+  "CMMaxGet": [
+   "int",
+   ""
+  ],
+  "CMMove": [
+   "int",
+   ""
+  ],
+  "CMSize": [
+   "int",
+   ""
+  ],
+  "CMShine": [
+   "int",
+   ""
+  ],
+  "CMFind": [
+   "int",
+   ""
+  ],
+  "CMCheck": [
+   "int",
+   ""
+  ],
+  "CMRefer": [
+   "control\t**",
+   ""
+  ],
+  "CMTitleGet": [
+   "int",
+   ""
+  ],
+  "CMDraws": [
+   "int",
+   ""
+  ],
+  "CMTitleSet": [
+   "int",
+   ""
+  ],
+  "CMOptionGet": [
+   "UWORD",
+   ""
+  ],
+  "CMOptionSet": [
+   "void",
+   ""
+  ],
+  "CMUserGet": [
+   "UINT",
+   ""
+  ],
+  "CMUserSet": [
+   "void",
+   ""
+  ],
+  "CMDefDataGet": [
+   "long",
+   ""
+  ],
+  "CMDefDataSet": [
+   "void",
+   ""
+  ],
+  "DMInit": [
+   "void",
+   ""
+  ],
+  "DMFontSet": [
+   "void",
+   ""
+  ],
+  "DMOpen": [
+   "dialog\t*",
+   ""
+  ],
+  "DMRefer": [
+   "dialog\t*",
+   ""
+  ],
+  "DMClose": [
+   "int",
+   ""
+  ],
+  "DMDispose": [
+   "int",
+   ""
+  ],
+  "DMControl": [
+   "int",
+   ""
+  ],
+  "DMDraw": [
+   "int",
+   ""
+  ],
+  "DIGet": [
+   "int",
+   ""
+  ],
+  "DISet": [
+   "int",
+   ""
+  ],
+  "DITGet": [
+   "int",
+   ""
+  ],
+  "DITSet": [
+   "int",
+   ""
+  ],
+  "DITSelect": [
+   "int",
+   ""
+  ],
+  "DIUpdate": [
+   "int",
+   ""
+  ],
+  "DMBeep": [
+   "int",
+   ""
+  ],
+  "DIHide": [
+   "int",
+   ""
+  ],
+  "DIShow": [
+   "int",
+   ""
+  ],
+  "DMError": [
+   "int",
+   ""
+  ],
+  "DMWaitOpen": [
+   "int",
+   ""
+  ],
+  "DMWaitClose": [
+   "int",
+   ""
+  ],
+  "DMWaitWhile": [
+   "int",
+   ""
+  ],
+  "TMInit": [
+   "int",
+   ""
+  ],
+  "TMSetRect": [
+   "int",
+   ""
+  ],
+  "TMChengeText": [
+   "int",
+   ""
+  ],
+  "TMIdle": [
+   "int",
+   ""
+  ],
+  "TMCaret": [
+   "int",
+   ""
+  ],
+  "TMDispose": [
+   "int",
+   ""
+  ],
+  "TMUpDate": [
+   "int",
+   ""
+  ],
+  "TMSetText": [
+   "int",
+   ""
+  ],
+  "TMGetText": [
+   "int",
+   ""
+  ],
+  "TMSetSelect": [
+   "int",
+   ""
+  ],
+  "TMKey": [
+   "int",
+   ""
+  ],
+  "TMStr": [
+   "int",
+   ""
+  ],
+  "TMCalText": [
+   "int",
+   ""
+  ],
+  "TMPinScroll": [
+   "int",
+   ""
+  ],
+  "TMClick": [
+   "int",
+   ""
+  ],
+  "TMEvent": [
+   "int",
+   ""
+  ],
+  "TMCut": [
+   "int",
+   ""
+  ],
+  "TMCopy": [
+   "int",
+   ""
+  ],
+  "TMPaste": [
+   "int",
+   ""
+  ],
+  "TMDelete": [
+   "int",
+   ""
+  ],
+  "TMInsert": [
+   "int",
+   ""
+  ],
+  "TMFromScrap": [
+   "int",
+   ""
+  ],
+  "TMToScrap": [
+   "int",
+   ""
+  ],
+  "TMScrapHandle": [
+   "int",
+   ""
+  ],
+  "TMGetScrapLen": [
+   "int",
+   ""
+  ],
+  "TMTextBox2": [
+   "int",
+   ""
+  ],
+  "TMCacheON": [
+   "int",
+   ""
+  ],
+  "TMCacheOFF": [
+   "int",
+   ""
+  ],
+  "TMCacheFlush": [
+   "int",
+   ""
+  ],
+  "TMShow": [
+   "int",
+   ""
+  ],
+  "TMHide": [
+   "int",
+   ""
+  ],
+  "TMSelShow": [
+   "int",
+   ""
+  ],
+  "TMSelHide": [
+   "int",
+   ""
+  ],
+  "TMSearchStrF": [
+   "int",
+   ""
+  ],
+  "TMSearchStrB": [
+   "int",
+   ""
+  ],
+  "TMTextInWidth2": [
+   "int",
+   ""
+  ],
+  "TMTextWidth2": [
+   "int",
+   ""
+  ],
+  "TMDrawText2": [
+   "int",
+   ""
+  ],
+  "TMUpDate2": [
+   "int",
+   ""
+  ],
+  "TMUpDate3": [
+   "int",
+   ""
+  ],
+  "TMCalCOLine": [
+   "int",
+   ""
+  ],
+  "TMCalLine": [
+   "int",
+   ""
+  ],
+  "TMLeftSel": [
+   "int",
+   ""
+  ],
+  "TMRightSel": [
+   "int",
+   ""
+  ],
+  "TMPointSel": [
+   "int",
+   ""
+  ],
+  "TMOffsetSel": [
+   "int",
+   ""
+  ],
+  "TMPointToLine": [
+   "int",
+   ""
+  ],
+  "TMCalSelPoint": [
+   "int",
+   ""
+  ],
+  "TMSetView": [
+   "int",
+   ""
+  ],
+  "TMScroll": [
+   "int",
+   ""
+  ],
+  "TMPointScroll": [
+   "int",
+   ""
+  ],
+  "TMStr2": [
+   "int",
+   ""
+  ],
+  "TMKeyToAsk": [
+   "int",
+   ""
+  ],
+  "TMNextCode": [
+   "int",
+   ""
+  ],
+  "TMSetTextH": [
+   "int",
+   ""
+  ],
+  "TMOpen": [
+   "int",
+   ""
+  ],
+  "TMNew2": [
+   "int",
+   ""
+  ],
+  "TMNextCodeIn": [
+   "int",
+   ""
+  ],
+  "TMSelReverse": [
+   "int",
+   ""
+  ],
+  "TMTini": [
+   "int",
+   ""
+  ],
+  "TMSetSelCal": [
+   "int",
+   ""
+  ],
+  "TMActivate2": [
+   "int",
+   ""
+  ],
+  "TMDeactivate2": [
+   "int",
+   ""
+  ],
+  "TMCheckSel": [
+   "int",
+   ""
+  ],
+  "TMCalPoint2": [
+   "int",
+   ""
+  ],
+  "TMISZen": [
+   "int",
+   ""
+  ],
+  "TMSetDestOffset": [
+   "int",
+   ""
+  ],
+  "TMGetDestOffset": [
+   "int",
+   ""
+  ],
+  "TMGetSelect": [
+   "int",
+   ""
+  ],
+  "TMEventW": [
+   "int",
+   ""
+  ],
+  "TMUpDateExist": [
+   "int",
+   ""
+  ],
+  "TSInitTsk": [
+   "void\t*",
+   ""
+  ],
+  "TSInitCrtM": [
+   "int",
+   ""
+  ],
+  "TSTiniCrtM": [
+   "int",
+   ""
+  ],
+  "TSFock": [
+   "int",
+   ""
+  ],
+  "TSFockB": [
+   "int",
+   ""
+  ],
+  "TSFockSItem": [
+   "int",
+   ""
+  ],
+  "TSFockIcon": [
+   "int",
+   ""
+  ],
+  "TSEventAvail": [
+   "int",
+   ""
+  ],
+  "TSGetEvent": [
+   "void",
+   ""
+  ],
+  "TSPostEventTsk": [
+   "int",
+   ""
+  ],
+  "TSGetTdb": [
+   "int",
+   ""
+  ],
+  "TSSetTdb": [
+   "int",
+   ""
+  ],
+  "TSGetWindowPos": [
+   "int",
+   ""
+  ],
+  "TSCommunicate": [
+   "int",
+   ""
+  ],
+  "TSGetID": [
+   "int",
+   ""
+  ],
+  "TSMakeEvent": [
+   "int",
+   ""
+  ],
+  "TSGetStartMode": [
+   "int",
+   ""
+  ],
+  "TSSetStartMode": [
+   "void",
+   ""
+  ],
+  "TSOpen": [
+   "int",
+   ""
+  ],
+  "TSClose": [
+   "int",
+   ""
+  ],
+  "TSRmDirH": [
+   "int",
+   ""
+  ],
+  "TSCopyH": [
+   "int",
+   ""
+  ],
+  "TSMkDirH": [
+   "int",
+   ""
+  ],
+  "TSMoveH": [
+   "int",
+   ""
+  ],
+  "TSCreate": [
+   "int",
+   ""
+  ],
+  "TSDeleteH": [
+   "int",
+   ""
+  ],
+  "TSTrash": [
+   "int",
+   ""
+  ],
+  "TSFiles": [
+   "int",
+   ""
+  ],
+  "TSNFiles": [
+   "int",
+   ""
+  ],
+  "TSCopyP": [
+   "int",
+   ""
+  ],
+  "TSDeleteP": [
+   "int",
+   ""
+  ],
+  "TSRmDirP": [
+   "int",
+   ""
+  ],
+  "TSMkDirP": [
+   "int",
+   ""
+  ],
+  "TSMoveP": [
+   "int",
+   ""
+  ],
+  "TSChMod": [
+   "int",
+   ""
+  ],
+  "TSWhatFile": [
+   "long",
+   ""
+  ],
+  "TSDeleteVoname": [
+   "int",
+   ""
+  ],
+  "TSCreateVoname": [
+   "int",
+   ""
+  ],
+  "TSSearchFileND": [
+   "int",
+   ""
+  ],
+  "TSGetOpen": [
+   "int",
+   ""
+  ],
+  "TSZeroDrag": [
+   "int",
+   ""
+  ],
+  "TSPutDrag": [
+   "int",
+   ""
+  ],
+  "TSGetDrag": [
+   "int",
+   ""
+  ],
+  "TSBeginDrag": [
+   "int",
+   ""
+  ],
+  "TSEndDrag": [
+   "int",
+   ""
+  ],
+  "TSHideDrag": [
+   "int",
+   ""
+  ],
+  "TSShowDrag": [
+   "int",
+   ""
+  ],
+  "TSZeroScrap": [
+   "int",
+   ""
+  ],
+  "TSPutScrap": [
+   "int",
+   ""
+  ],
+  "TSGetScrap": [
+   "int",
+   ""
+  ],
+  "TSSearchTrashpath": [
+   "int",
+   ""
+  ],
+  "TSSearchTrashfile": [
+   "int",
+   ""
+  ],
+  "TSEmptyTrash": [
+   "int",
+   ""
+  ],
+  "TSSearchdpb": [
+   "int",
+   ""
+  ],
+  "TSDrvctrl": [
+   "int",
+   ""
+  ],
+  "TSDrvctrl2": [
+   "int",
+   ""
+  ],
+  "SXCallWindM": [
+   "int",
+   ""
+  ],
+  "SXCallCtrlM": [
+   "int",
+   ""
+  ],
+  "SXInvalScBar": [
+   "int",
+   ""
+  ],
+  "SXValidScBar": [
+   "int",
+   ""
+  ],
+  "TSISRecToStr": [
+   "int",
+   ""
+  ],
+  "TSCreateISFile": [
+   "int",
+   ""
+  ],
+  "SXFileConnPath": [
+   "int",
+   ""
+  ],
+  "SXFileInPath": [
+   "int",
+   ""
+  ],
+  "SXFnamecmp": [
+   "int",
+   ""
+  ],
+  "SXSearchFname": [
+   "int",
+   ""
+  ],
+  "SXStoLower": [
+   "void",
+   ""
+  ],
+  "SXStoUpper": [
+   "void",
+   ""
+  ],
+  "SXStoUpper2": [
+   "void",
+   ""
+  ],
+  "SXVer": [
+   "int",
+   ""
+  ],
+  "TSTakeParam": [
+   "int",
+   ""
+  ],
+  "TSFindTskn": [
+   "int",
+   ""
+  ],
+  "TSDriveCheckAll": [
+   "int",
+   ""
+  ],
+  "TSDriveCheck": [
+   "int",
+   ""
+  ],
+  "TSISRecToExec": [
+   "int",
+   ""
+  ],
+  "TSGetDtopMode": [
+   "int",
+   ""
+  ],
+  "TSSetDtopMode": [
+   "void",
+   ""
+  ],
+  "TSSearchOpen": [
+   "int",
+   ""
+  ],
+  "TSFindOwn": [
+   "int",
+   ""
+  ],
+  "TSCommunicateS": [
+   "int",
+   ""
+  ],
+  "TSSearchFile2": [
+   "int",
+   ""
+  ],
+  "TSSearchFile": [
+   "int",
+   ""
+  ],
+  "SXStrCmp": [
+   "int",
+   ""
+  ],
+  "TSCreateISBadge": [
+   "int",
+   ""
+  ],
+  "TSGetCMDS": [
+   "int",
+   ""
+  ],
+  "TSFockCM": [
+   "int",
+   ""
+  ],
+  "TSTiniTsk": [
+   "int",
+   ""
+  ],
+  "TSPostEventTsk2": [
+   "int",
+   ""
+  ],
+  "TSAnswer": [
+   "int",
+   ""
+  ],
+  "TSSendMes": [
+   "int",
+   ""
+  ],
+  "TSGetMes": [
+   "int",
+   ""
+  ],
+  "TSInitTsk2": [
+   "void\t*",
+   ""
+  ],
+  "SXCallWindM2": [
+   "int",
+   ""
+  ],
+  "TSBeginDrag2": [
+   "int",
+   ""
+  ],
+  "SXGetVector": [
+   "int",
+   ""
+  ],
+  "SXSetVector": [
+   "int",
+   ""
+  ],
+  "TSCellToStr": [
+   "int",
+   ""
+  ],
+  "SXLockFSX": [
+   "void",
+   ""
+  ],
+  "SXUnlockFSX": [
+   "void",
+   ""
+  ],
+  "TSFockMode": [
+   "int",
+   ""
+  ],
+  "TSSetGraphMode": [
+   "int",
+   ""
+  ],
+  "TSGetGraphMode": [
+   "int",
+   ""
+  ],
+  "SXGetDispRect": [
+   "int",
+   ""
+  ],
+  "SXSRAMVer": [
+   "int",
+   ""
+  ],
+  "SXSRAMRese": [
+   "int",
+   "void"
+  ],
+  "SXSRAMCheck": [
+   "int",
+   ""
+  ],
+  "TSSetAbort": [
+   "int",
+   ""
+  ],
+  "TSAdjustRect": [
+   "void",
+   ""
+  ],
+  "TSPostEventTsk3": [
+   "int",
+   ""
+  ],
+  "TSAnswer2": [
+   "int",
+   ""
+  ],
+  "TSErrDialogN": [
+   "int",
+   ""
+  ],
+  "TSSearchFile3": [
+   "int",
+   ""
+  ],
+  "TSResNew": [
+   "handle",
+   ""
+  ],
+  "TSResOpen": [
+   "handle",
+   ""
+  ],
+  "TSResClose": [
+   "int",
+   ""
+  ],
+  "TSResSave": [
+   "int",
+   ""
+  ],
+  "TSResRemove": [
+   "int",
+   ""
+  ],
+  "TSResLoad": [
+   "int",
+   ""
+  ],
+  "TSResDispose": [
+   "int",
+   ""
+  ],
+  "TSCurResGet": [
+   "handle",
+   ""
+  ],
+  "TSLastResGet": [
+   "handle",
+   ""
+  ],
+  "TSCurResSet": [
+   "handle",
+   ""
+  ],
+  "TSRscAdd": [
+   "handle",
+   ""
+  ],
+  "TSRscGet": [
+   "handle",
+   ""
+  ],
+  "TSRscRemove": [
+   "int",
+   ""
+  ],
+  "TSTypeRemove": [
+   "int",
+   ""
+  ],
+  "TSRscRelease": [
+   "int",
+   ""
+  ],
+  "TSRscDetach": [
+   "int",
+   ""
+  ],
+  "TSMaxIDGet": [
+   "int",
+   ""
+  ],
+  "TSHdlToRsc": [
+   "handle",
+   ""
+  ],
+  "TSResLinkGet": [
+   "handle",
+   ""
+  ],
+  "TSResRouteLink": [
+   "int",
+   ""
+  ],
+  "TSResRouteGet": [
+   "int",
+   ""
+  ],
+  "TSRscGet2": [
+   "handle",
+   ""
+  ],
+  "TSRscGet3": [
+   "handle",
+   ""
+  ],
+  "TSResRouteUnLink": [
+   "int",
+   ""
+  ],
+  "TSMaxIDGet2": [
+   "int",
+   ""
+  ],
+  "TSFind": [
+   "handle",
+   ""
+  ],
+  "TSCurResGet2": [
+   "handle",
+   ""
+  ],
+  "TSMaxIDGet3": [
+   "int",
+   ""
+  ],
+  "TSResFileGet": [
+   "int",
+   ""
+  ],
+  "TSResRouteFind": [
+   "short",
+   ""
+  ],
+  "TSResTypeList": [
+   "int",
+   ""
+  ],
+  "TSResIDList": [
+   "int",
+   ""
+  ],
+  "PMInit": [
+   "int",
+   ""
+  ],
+  "PMTini": [
+   "int",
+   ""
+  ],
+  "PMOpen": [
+   "int",
+   ""
+  ],
+  "PMClose": [
+   "int",
+   ""
+  ],
+  "PMSetDefault": [
+   "int",
+   ""
+  ],
+  "PMValidate": [
+   "int",
+   ""
+  ],
+  "PMImageDialog": [
+   "int",
+   ""
+  ],
+  "PMStrDialog": [
+   "int",
+   ""
+  ],
+  "PMEnvCopy": [
+   "int",
+   ""
+  ],
+  "PMJobCopy": [
+   "int",
+   ""
+  ],
+  "PMOpenImage": [
+   "graph\t*",
+   ""
+  ],
+  "PMRecordPage": [
+   "int",
+   ""
+  ],
+  "PMPrintPage": [
+   "int",
+   ""
+  ],
+  "PMCancelPage": [
+   "int",
+   ""
+  ],
+  "PMAction": [
+   "int",
+   ""
+  ],
+  "PMCloseImage": [
+   "int",
+   ""
+  ],
+  "PMDrawString": [
+   "int",
+   ""
+  ],
+  "PMVer": [
+   "int",
+   ""
+  ],
+  "PMDrvrVer": [
+   "int",
+   ""
+  ],
+  "PMDrvrCtrl": [
+   "int",
+   ""
+  ],
+  "PMDrvrID": [
+   "int",
+   ""
+  ],
+  "PMDrvrHdl": [
+   "handle",
+   ""
+  ],
+  "PMMaxRect": [
+   "int",
+   ""
+  ],
+  "PMSaveEnv": [
+   "int",
+   ""
+  ],
+  "PMReady": [
+   "int",
+   ""
+  ],
+  "PMProcPrint": [
+   "int",
+   ""
+  ],
+  "PMDrvrInfo": [
+   "int",
+   ""
+  ],
+  "FMInit": [
+   "long",
+   ""
+  ],
+  "FMTini": [
+   "long",
+   ""
+  ],
+  "FMGetFontList": [
+   "FontListPtr",
+   ""
+  ],
+  "FMSetCacheSize": [
+   "long",
+   ""
+  ],
+  "FMGetCacheSize": [
+   "long",
+   ""
+  ],
+  "FMSetSpaceWidth": [
+   "long",
+   ""
+  ],
+  "FMGetSpaceWidth": [
+   "long",
+   ""
+  ],
+  "FMSetTracking": [
+   "long",
+   ""
+  ],
+  "FMGetTracking": [
+   "long",
+   ""
+  ],
+  "FMGetKerningWidth": [
+   "long",
+   ""
+  ],
+  "FMFontMenuSelect": [
+   "short",
+   ""
+  ],
+  "FMGetFontPolyData": [
+   "npoly",
+   ""
+  ],
+  "ResLinkGet": [
+   "handle",
+   ""
+  ],
+  "ResTypeList": [
+   "int",
+   ""
+  ],
+  "ResIDList": [
+   "int",
+   ""
+  ],
+  "SXSRAMReset": [
+   "int",
+   ""
+  ]
+ },
+ "callnum": {
+  "CMCheck": 41626,
+  "CMDefDataGet": 41638,
+  "CMDefDataSet": 41639,
+  "CMDispose": 41610,
+  "CMDraw": 41614,
+  "CMDrawOne": 41615,
+  "CMDraws": 41630,
+  "CMFind": 41625,
+  "CMHide": 41612,
+  "CMKill": 41611,
+  "CMMaxGet": 41621,
+  "CMMaxSet": 41620,
+  "CMMinGet": 41619,
+  "CMMinSet": 41618,
+  "CMMove": 41622,
+  "CMOpen": 41609,
+  "CMOptionGet": 41632,
+  "CMOptionSet": 41633,
+  "CMProcGet": 41636,
+  "CMProcSet": 41637,
+  "CMRefer": 41627,
+  "CMShine": 41624,
+  "CMShow": 41613,
+  "CMSize": 41623,
+  "CMTitleGet": 41628,
+  "CMTitleSet": 41631,
+  "CMUserGet": 41634,
+  "CMUserSet": 41635,
+  "CMValueGet": 41617,
+  "CMValueSet": 41616,
+  "DIGet": 41679,
+  "DIHide": 41688,
+  "DISet": 41680,
+  "DIShow": 41689,
+  "DITGet": 41681,
+  "DITSelect": 41683,
+  "DITSet": 41682,
+  "DIUpdate": 41686,
+  "DMBeep": 41687,
+  "DMClose": 41669,
+  "DMControl": 41671,
+  "DMDispose": 41670,
+  "DMDraw": 41672,
+  "DMError": 41718,
+  "DMFontSet": 41666,
+  "DMInit": 41664,
+  "DMOpen": 41667,
+  "DMRefer": 41668,
+  "DMWaitClose": 41720,
+  "DMWaitOpen": 41719,
+  "DMWaitWhile": 41721,
+  "EMBlinkGet": 41137,
+  "EMBlinkSet": 41142,
+  "EMClean": 41138,
+  "EMDClickGet": 41136,
+  "EMDClickSet": 41141,
+  "EMDeCross": 41144,
+  "EMEnCross": 41143,
+  "EMGet": 41125,
+  "EMInit": 41122,
+  "EMKMapGet": 41134,
+  "EMLBttn": 41128,
+  "EMLStill": 41130,
+  "EMLWait": 41132,
+  "EMMSLoc": 41127,
+  "EMMaskSet": 41139,
+  "EMRBttn": 41129,
+  "EMRStill": 41131,
+  "EMRWait": 41133,
+  "EMScan": 41126,
+  "EMSet": 41124,
+  "EMSysTime": 41135,
+  "EMTini": 41123,
+  "EXAnimEnd": 41076,
+  "EXAnimStart": 41075,
+  "EXAnimTest": 41077,
+  "EXDeVDISPST": 41065,
+  "EXEnVDISPST": 41064,
+  "FMFontMenuSelect": 42250,
+  "FMGetCacheSize": 42244,
+  "FMGetFontList": 42242,
+  "FMGetFontPolyData": 42251,
+  "FMGetKerningWidth": 42249,
+  "FMGetSpaceWidth": 42246,
+  "FMGetTracking": 42248,
+  "FMInit": 42240,
+  "FMSetCacheSize": 42243,
+  "FMSetSpaceWidth": 42245,
+  "FMSetTracking": 42247,
+  "FMTini": 42241,
+  "GMAPage": 41289,
+  "GMAddFont": 41440,
+  "GMAdjustPt": 41428,
+  "GMAdjustRect": 41305,
+  "GMAndRect": 41300,
+  "GMAndRectRgn": 41432,
+  "GMAndRects": 41296,
+  "GMAndRgn": 41316,
+  "GMBackColor": 41288,
+  "GMCalcBitmap": 41416,
+  "GMCalcFrame": 41394,
+  "GMCalcGraph": 41425,
+  "GMCalcMask": 41393,
+  "GMCalcScrnSize": 41417,
+  "GMCenterRect": 41430,
+  "GMCharKind": 41436,
+  "GMCharWidth": 41364,
+  "GMClipRect": 41274,
+  "GMCloseGraph": 41262,
+  "GMClosePoly": 41375,
+  "GMCloseRgn": 41309,
+  "GMCloseScript": 41370,
+  "GMCopy": 41343,
+  "GMCopyGraph": 41267,
+  "GMCopyMask": 41344,
+  "GMCopyRgn": 41312,
+  "GMCopyStdProc": 41401,
+  "GMCurFont": 41411,
+  "GMDiffRectRgn": 41434,
+  "GMDiffRgn": 41318,
+  "GMDiffRgnRect": 41437,
+  "GMDisposeBits": 41419,
+  "GMDisposePoly": 41376,
+  "GMDisposeRgn": 41307,
+  "GMDisposeScript": 41371,
+  "GMDrawBSpline": 42309,
+  "GMDrawBezier": 42308,
+  "GMDrawChar": 41359,
+  "GMDrawG16": 41389,
+  "GMDrawGsOne": 41449,
+  "GMDrawScript": 41372,
+  "GMDrawStr": 41361,
+  "GMDrawStrL": 41360,
+  "GMDrawStrZ": 41362,
+  "GMDupHImg": 41350,
+  "GMDupHRImg": 41352,
+  "GMDupVImg": 41351,
+  "GMDupVRImg": 41353,
+  "GMEmptyRect": 41304,
+  "GMEmptyRgn": 41323,
+  "GMEqualRect": 41303,
+  "GMEqualRgn": 41322,
+  "GMExPat": 41286,
+  "GMExgBitmap": 41414,
+  "GMExgGraph": 41413,
+  "GMFillArc": 41337,
+  "GMFillImg": 41405,
+  "GMFillNPoly": 41452,
+  "GMFillOval": 41333,
+  "GMFillPoly": 41341,
+  "GMFillRImg": 41404,
+  "GMFillRRect": 41335,
+  "GMFillRect": 41331,
+  "GMFillRgn": 41339,
+  "GMFontFace": 41356,
+  "GMFontInfo": 41368,
+  "GMFontKind": 41355,
+  "GMFontMode": 41357,
+  "GMFontSize": 41358,
+  "GMForeColor": 41287,
+  "GMFrameArc": 41336,
+  "GMFrameNPoly": 41451,
+  "GMFrameOval": 41332,
+  "GMFramePoly": 41340,
+  "GMFrameRRect": 41334,
+  "GMFrameRect": 41330,
+  "GMFrameRgn": 41338,
+  "GMFreeBits": 41424,
+  "GMGetBSError": 42315,
+  "GMGetBitmap": 41415,
+  "GMGetClip": 41273,
+  "GMGetFlattness": 42305,
+  "GMGetFontLink": 41442,
+  "GMGetFontProcTbl": 41447,
+  "GMGetFontTable": 41400,
+  "GMGetGSDraw": 42321,
+  "GMGetGSGet": 42323,
+  "GMGetGraph": 41266,
+  "GMGetHProcTbl": 41443,
+  "GMGetLoc": 41290,
+  "GMGetPen": 41291,
+  "GMGetPixel": 41391,
+  "GMGetRgnLine": 41409,
+  "GMGetRgnProcTbl": 41448,
+  "GMGetScript": 41373,
+  "GMGetScrnSize": 41412,
+  "GMGetStdProcTbl": 41446,
+  "GMGlobalToLocal": 41279,
+  "GMImgToRgn": 41324,
+  "GMInitBitmap": 41325,
+  "GMInitGraph": 41264,
+  "GMInitGraphMode": 41410,
+  "GMInitPalet": 41387,
+  "GMInitPen": 41280,
+  "GMInitialize": 41293,
+  "GMInsetRect": 41299,
+  "GMInsetRgn": 41315,
+  "GMInvertBits": 41381,
+  "GMInvertRect": 41379,
+  "GMItalicRect": 41422,
+  "GMItalicRgn": 41423,
+  "GMLine": 41328,
+  "GMLineRel": 41329,
+  "GMLocalToGlobal": 41278,
+  "GMLockBits": 41420,
+  "GMMapPoly": 41384,
+  "GMMapPt": 41382,
+  "GMMapRect": 41383,
+  "GMMapRgn": 41385,
+  "GMMove": 41326,
+  "GMMoveGraph": 41270,
+  "GMMoveRect": 41297,
+  "GMMoveRel": 41327,
+  "GMMoveRgn": 41313,
+  "GMNLine": 41459,
+  "GMNLineRel": 41458,
+  "GMNPolyFlRgn": 41454,
+  "GMNPolyFrRgn": 41453,
+  "GMNewBits": 41418,
+  "GMNewRgn": 41306,
+  "GMNullRect": 41294,
+  "GMNullRgn": 41310,
+  "GMOpenGraph": 41261,
+  "GMOpenPoly": 41374,
+  "GMOpenRgn": 41308,
+  "GMOpenScript": 41369,
+  "GMOrRect": 41301,
+  "GMOrRectRgn": 41433,
+  "GMOrRgn": 41317,
+  "GMPackImage": 41426,
+  "GMPaintRgn": 41407,
+  "GMPenHide": 41282,
+  "GMPenMode": 41284,
+  "GMPenPat": 41285,
+  "GMPenShow": 41281,
+  "GMPenSize": 41283,
+  "GMPlotImg": 41346,
+  "GMPtInImg": 41450,
+  "GMPtInNPoly": 41455,
+  "GMPtInRect": 41302,
+  "GMPtInRgn": 41320,
+  "GMPtOnBSpline": 42313,
+  "GMPtOnBezier": 42312,
+  "GMPtOnNPoly": 41456,
+  "GMPutImg": 41429,
+  "GMPutRImg": 41347,
+  "GMRecordPoly": 41460,
+  "GMRecordScript": 41457,
+  "GMRectInRgn": 41321,
+  "GMRectRgn": 41311,
+  "GMRemoveFont": 41441,
+  "GMScalePt": 41386,
+  "GMScrewRect": 41431,
+  "GMScroll": 41342,
+  "GMSetBSError": 42314,
+  "GMSetBitmap": 41277,
+  "GMSetClip": 41272,
+  "GMSetFlattness": 42304,
+  "GMSetGSDraw": 42320,
+  "GMSetGSGet": 42322,
+  "GMSetGraph": 41265,
+  "GMSetGraphSize": 41276,
+  "GMSetHome": 41275,
+  "GMSetPen": 41292,
+  "GMSetRgnLine": 41408,
+  "GMShadowRect": 41378,
+  "GMShadowStrZ": 41377,
+  "GMSizeRect": 41295,
+  "GMSlideGraph": 41271,
+  "GMSlideRect": 41298,
+  "GMSlideRgn": 41314,
+  "GMSlidedRgn": 41406,
+  "GMSplitBSpline": 42311,
+  "GMSplitBezier": 42310,
+  "GMStrLWidth": 41365,
+  "GMStrLength": 41367,
+  "GMStrWidth": 41366,
+  "GMStrZWidth": 41402,
+  "GMTransImg": 41403,
+  "GMUnlockBits": 41421,
+  "GMUnpackImage": 41427,
+  "GMXorRectRgn": 41435,
+  "GMXorRgn": 41319,
+  "KBCurKbrGet": 41103,
+  "KBEmpty": 41100,
+  "KBFlagGet": 41106,
+  "KBFlagSet": 41107,
+  "KBGet": 41099,
+  "KBInit": 41101,
+  "KBMapGet": 41094,
+  "KBOldOnGet": 41104,
+  "KBOldOnSet": 41105,
+  "KBScan": 41098,
+  "KBShiftGet": 41095,
+  "KBShiftSet": 41096,
+  "KBSimulate": 41097,
+  "KBTini": 41102,
+  "KMAscJobSet": 41116,
+  "KMCurKmrGet": 41121,
+  "KMEmpty": 41114,
+  "KMInit": 41119,
+  "KMPost": 41115,
+  "KMSimulate": 41117,
+  "KMTask": 41118,
+  "KMTini": 41120,
+  "MMBlockMstGet": 40975,
+  "MMBlockUsrFlagGet": 41032,
+  "MMBlockUsrFlagSet": 41033,
+  "MMBlockUsrWordGet": 41034,
+  "MMBlockUsrWordSet": 41035,
+  "MMChCompact": 40994,
+  "MMChCompactGet": 41003,
+  "MMChCompactSet": 41004,
+  "MMChFreeSize": 40998,
+  "MMChGet": 40988,
+  "MMChGrowHeapGet": 40999,
+  "MMChGrowHeapSet": 41000,
+  "MMChHdlNew": 40993,
+  "MMChHiReserve": 41041,
+  "MMChMelt": 40996,
+  "MMChMstMore": 40991,
+  "MMChMstNew": 40992,
+  "MMChPtrNew": 40990,
+  "MMChPurge": 40995,
+  "MMChPurgeGet": 41001,
+  "MMChPurgeSet": 41002,
+  "MMChReserve": 40997,
+  "MMChSet": 40989,
+  "MMChUsrFlagGet": 41042,
+  "MMChUsrFlagSet": 41043,
+  "MMChUsrWordGet": 41044,
+  "MMChUsrWordSet": 41045,
+  "MMCompactMem": 40973,
+  "MMDisposeHandle": 40965,
+  "MMDisposePtr": 40970,
+  "MMGetCurrentHeap": 40961,
+  "MMGetHandleSize": 40966,
+  "MMGetPtrSize": 40971,
+  "MMHLock": 40967,
+  "MMHUnlock": 40968,
+  "MMHdlBlock": 41039,
+  "MMHdlDel": 41031,
+  "MMHdlDispose": 41016,
+  "MMHdlEmpty": 41019,
+  "MMHdlHeap": 41015,
+  "MMHdlIns": 41030,
+  "MMHdlLock": 41024,
+  "MMHdlMoveHi": 41021,
+  "MMHdlMstGet": 41040,
+  "MMHdlNew": 41014,
+  "MMHdlNoPurge": 41027,
+  "MMHdlNoResource": 41029,
+  "MMHdlPropGet": 41022,
+  "MMHdlPropSet": 41023,
+  "MMHdlPurge": 41026,
+  "MMHdlRealloc": 41020,
+  "MMHdlResource": 41028,
+  "MMHdlSizeGet": 41017,
+  "MMHdlSizeSet": 41018,
+  "MMHdlUnlock": 41025,
+  "MMHeapInit": 40974,
+  "MMInitHeap": 40960,
+  "MMMemAmiTPeach": 41036,
+  "MMMemCompact": 40976,
+  "MMMemErrorGet": 40984,
+  "MMMemErrorSet": 40985,
+  "MMMemHiReserve": 41037,
+  "MMMemMelt": 40978,
+  "MMMemPurge": 40977,
+  "MMMemReserve": 40979,
+  "MMMemSizeComp": 40981,
+  "MMMemSizeFree": 40980,
+  "MMMemSizeMelt": 40983,
+  "MMMemSizePurg": 40982,
+  "MMMstAllocate": 41012,
+  "MMMstBind": 41013,
+  "MMNewHandle": 40963,
+  "MMNewPtr": 40969,
+  "MMPtrBlock": 41038,
+  "MMPtrDispose": 41007,
+  "MMPtrHeap": 41006,
+  "MMPtrNew": 41005,
+  "MMPtrPropGet": 41010,
+  "MMPtrPropSet": 41011,
+  "MMPtrSizeGet": 41008,
+  "MMPtrSizeSet": 41009,
+  "MMSetCurrentHeap": 40962,
+  "MMSetHandleSize": 40964,
+  "MMSetPtrSize": 40972,
+  "MNConvert": 41577,
+  "MNInit": 41574,
+  "MNRefer": 41575,
+  "MNSelect": 41576,
+  "MNSelect2": 41578,
+  "MSBoundGet": 41078,
+  "MSBoundSet": 41079,
+  "MSGetCurMsr": 41072,
+  "MSHideCsr": 41068,
+  "MSInitCsr": 41066,
+  "MSMove": 41080,
+  "MSMultiGet": 41073,
+  "MSMultiSet": 41074,
+  "MSObscureCsr": 41070,
+  "MSSetCsr": 41069,
+  "MSShieldCsr": 41071,
+  "MSShowCsr": 41067,
+  "PMAction": 42223,
+  "PMCancelPage": 42222,
+  "PMClose": 42211,
+  "PMCloseImage": 42224,
+  "PMDrawString": 42225,
+  "PMDrvrCtrl": 42228,
+  "PMDrvrHdl": 42230,
+  "PMDrvrID": 42229,
+  "PMDrvrInfo": 42235,
+  "PMDrvrVer": 42227,
+  "PMEnvCopy": 42217,
+  "PMImageDialog": 42214,
+  "PMInit": 42208,
+  "PMJobCopy": 42218,
+  "PMMaxRect": 42231,
+  "PMOpen": 42210,
+  "PMOpenImage": 42219,
+  "PMPrintPage": 42221,
+  "PMProcPrint": 42234,
+  "PMReady": 42233,
+  "PMRecordPage": 42220,
+  "PMSaveEnv": 42232,
+  "PMSetDefault": 42212,
+  "PMStrDialog": 42215,
+  "PMTini": 42209,
+  "PMValidate": 42213,
+  "PMVer": 42226,
+  "RMCurResGet": 41194,
+  "RMCurResSet": 41188,
+  "RMHdlToRsc": 41193,
+  "RMInit": 41177,
+  "RMLastResGet": 41195,
+  "RMMaxIDGet": 41191,
+  "RMResClose": 41186,
+  "RMResDispose": 41183,
+  "RMResIDList": 41199,
+  "RMResLinkGet": 41197,
+  "RMResLoad": 41196,
+  "RMResNew": 41179,
+  "RMResOpen": 41184,
+  "RMResRemove": 41187,
+  "RMResSave": 41192,
+  "RMResTypeList": 41198,
+  "RMRscAdd": 41180,
+  "RMRscDetach": 41190,
+  "RMRscGet": 41185,
+  "RMRscRelease": 41189,
+  "RMRscRemove": 41181,
+  "RMTini": 41178,
+  "RMTypeRemove": 41182,
+  "SXCallCtrlM": 41891,
+  "SXCallWindM": 41890,
+  "SXCallWindM2": 42015,
+  "SXFileConnPath": 41932,
+  "SXFileInPath": 41933,
+  "SXFixDiv": 41399,
+  "SXFixMul": 41398,
+  "SXFixRound": 41396,
+  "SXFnamecmp": 41936,
+  "SXGetDispRect": 42034,
+  "SXGetVector": 42018,
+  "SXInvalScBar": 41898,
+  "SXLockFSX": 42026,
+  "SXLongMul": 41395,
+  "SXSRAMCheck": 42039,
+  "SXSRAMReset": 42038,
+  "SXSRAMVer": 42037,
+  "SXSearchFname": 41940,
+  "SXSetVector": 42019,
+  "SXStoLower": 41944,
+  "SXStoUpper": 41945,
+  "SXStoUpper2": 41946,
+  "SXStrCmp": 41990,
+  "SXUnlockFSX": 42027,
+  "SXValidScBar": 41899,
+  "SXVer": 41961,
+  "TMActivate2": 42085,
+  "TMCacheFlush": 41774,
+  "TMCacheOFF": 41773,
+  "TMCacheON": 41772,
+  "TMCalCOLine": 41786,
+  "TMCalLine": 41788,
+  "TMCalPoint2": 42088,
+  "TMCalSelPoint": 41795,
+  "TMCalText": 41753,
+  "TMCaret": 41745,
+  "TMChangeText": 41741,
+  "TMCheckSel": 42087,
+  "TMClick": 41755,
+  "TMCopy": 41761,
+  "TMCut": 41760,
+  "TMDeactivate2": 42086,
+  "TMDelete": 41763,
+  "TMDispose": 41746,
+  "TMDrawText2": 41783,
+  "TMEvent": 41756,
+  "TMEventW": 42094,
+  "TMFromScrap": 41765,
+  "TMGetDestOffset": 42092,
+  "TMGetScrapLen": 41768,
+  "TMGetSelect": 42093,
+  "TMGetText": 41749,
+  "TMHide": 41776,
+  "TMISZen": 42090,
+  "TMIdle": 41742,
+  "TMInit": 41738,
+  "TMInsert": 41764,
+  "TMKey": 41751,
+  "TMKeyToAsk": 41801,
+  "TMLeftSel": 41789,
+  "TMNew2": 41985,
+  "TMNextCode": 41802,
+  "TMNextCodeIn": 42080,
+  "TMOffsetSel": 41792,
+  "TMOpen": 41830,
+  "TMPaste": 41762,
+  "TMPinScroll": 41754,
+  "TMPointScroll": 41799,
+  "TMPointSel": 41791,
+  "TMPointToLine": 41793,
+  "TMRightSel": 41790,
+  "TMScrapHandle": 41767,
+  "TMScroll": 41798,
+  "TMSearchStrB": 41780,
+  "TMSearchStrF": 41779,
+  "TMSelHide": 41778,
+  "TMSelReverse": 42082,
+  "TMSelShow": 41777,
+  "TMSetDestOffset": 42091,
+  "TMSetRect": 41740,
+  "TMSetSelCal": 42084,
+  "TMSetSelect": 41750,
+  "TMSetText": 41748,
+  "TMSetTextH": 41803,
+  "TMSetView": 41797,
+  "TMShow": 41775,
+  "TMStr": 41752,
+  "TMStr2": 41800,
+  "TMTextBox2": 41771,
+  "TMTextInWidth2": 41781,
+  "TMTextWidth2": 41782,
+  "TMTini": 42083,
+  "TMToScrap": 41766,
+  "TMUpDate": 41747,
+  "TMUpDate2": 41784,
+  "TMUpDate3": 41785,
+  "TMUpDateExist": 42095,
+  "TSAdjustRect": 42040,
+  "TSAnswer": 42007,
+  "TSAnswer2": 42046,
+  "TSBeginDrag": 41866,
+  "TSBeginDrag2": 42016,
+  "TSCellToStr": 42023,
+  "TSChMod": 41848,
+  "TSClose": 41832,
+  "TSCommunicate": 41823,
+  "TSCommunicateS": 41983,
+  "TSCopyH": 41834,
+  "TSCopyP": 41842,
+  "TSCreate": 41837,
+  "TSCreateISBadge": 41992,
+  "TSCreateISFile": 41919,
+  "TSCreateVoname": 41852,
+  "TSCurResGet": 42151,
+  "TSCurResGet2": 42170,
+  "TSCurResSet": 42153,
+  "TSDeleteH": 41838,
+  "TSDeleteP": 41843,
+  "TSDeleteVoname": 41851,
+  "TSDriveCheck": 41976,
+  "TSDriveCheckAll": 41975,
+  "TSDrvctrl": 41885,
+  "TSDrvctrl2": 41886,
+  "TSEmptyTrash": 41881,
+  "TSEndDrag": 41868,
+  "TSErrDialogN": 42051,
+  "TSEventAvail": 41815,
+  "TSExit": 41810,
+  "TSFiles": 41840,
+  "TSFind": 42169,
+  "TSFindOwn": 41982,
+  "TSFindTskn": 41972,
+  "TSFock": 41809,
+  "TSFockB": 41811,
+  "TSFockCM": 41995,
+  "TSFockIcon": 41814,
+  "TSFockMode": 42028,
+  "TSFockSItem": 41813,
+  "TSGetCMDS": 41994,
+  "TSGetDrag": 41865,
+  "TSGetDtopMode": 41978,
+  "TSGetEvent": 41816,
+  "TSGetGraphMode": 42033,
+  "TSGetID": 41824,
+  "TSGetMes": 42009,
+  "TSGetOpen": 41862,
+  "TSGetScrap": 41873,
+  "TSGetStartMode": 41828,
+  "TSGetTdb": 41819,
+  "TSGetWindowPos": 41822,
+  "TSHdlToRsc": 42161,
+  "TSHideDrag": 41869,
+  "TSISRecToExec": 41977,
+  "TSISRecToStr": 41915,
+  "TSInitCrtM": 41806,
+  "TSInitTsk": 41804,
+  "TSInitTsk2": 42010,
+  "TSLastResGet": 42152,
+  "TSMakeEvent": 41825,
+  "TSMaxIDGet": 42160,
+  "TSMaxIDGet2": 42168,
+  "TSMaxIDGet3": 42171,
+  "TSMkDirH": 41835,
+  "TSMkDirP": 41845,
+  "TSMoveH": 41836,
+  "TSMoveP": 41846,
+  "TSNFiles": 41841,
+  "TSOpen": 41831,
+  "TSPostEventTsk": 41818,
+  "TSPostEventTsk2": 42005,
+  "TSPostEventTsk3": 42043,
+  "TSPutDrag": 41864,
+  "TSPutScrap": 41872,
+  "TSResClose": 42146,
+  "TSResDispose": 42150,
+  "TSResFileGet": 42172,
+  "TSResIDList": 42175,
+  "TSResLinkGet": 42162,
+  "TSResLoad": 42149,
+  "TSResNew": 42144,
+  "TSResOpen": 42145,
+  "TSResRemove": 42148,
+  "TSResRouteFind": 42173,
+  "TSResRouteGet": 42164,
+  "TSResRouteLink": 42163,
+  "TSResRouteUnLink": 42167,
+  "TSResSave": 42147,
+  "TSResTypeList": 42174,
+  "TSRmDirH": 41833,
+  "TSRmDirP": 41844,
+  "TSRscAdd": 42154,
+  "TSRscDetach": 42159,
+  "TSRscGet": 42155,
+  "TSRscGet2": 42165,
+  "TSRscGet3": 42166,
+  "TSRscRelease": 42158,
+  "TSRscRemove": 42156,
+  "TSSearchFile": 41987,
+  "TSSearchFile2": 41986,
+  "TSSearchFile3": 42054,
+  "TSSearchFileND": 41857,
+  "TSSearchOpen": 41980,
+  "TSSearchTrashfile": 41880,
+  "TSSearchTrashpath": 41879,
+  "TSSearchdpb": 41883,
+  "TSSendMes": 42008,
+  "TSSetDtopMode": 41979,
+  "TSSetGraphMode": 42032,
+  "TSSetStartMode": 41829,
+  "TSSetTdb": 41820,
+  "TSShowDrag": 41870,
+  "TSTakeParam": 41962,
+  "TSTiniCrtM": 41807,
+  "TSTiniTsk": 41997,
+  "TSTrash": 41839,
+  "TSTypeRemove": 42157,
+  "TSWhatFile": 41849,
+  "TSZeroDrag": 41863,
+  "TSZeroScrap": 41871,
+  "WMActive": 41487,
+  "WMAddRect": 41496,
+  "WMAddRgn": 41497,
+  "WMCarry": 41472,
+  "WMCarry2": 41471,
+  "WMCheckBox": 41482,
+  "WMCheckCBox": 41483,
+  "WMClose": 41467,
+  "WMDispose": 41468,
+  "WMDrag": 41477,
+  "WMDragRgn": 41509,
+  "WMDrawGBox": 41484,
+  "WMFind": 41469,
+  "WMGScriptSet": 41500,
+  "WMGetDTGS": 41508,
+  "WMGrow": 41476,
+  "WMHide": 41480,
+  "WMInit": 41464,
+  "WMMove": 41474,
+  "WMOpen": 41465,
+  "WMOptionGet": 41516,
+  "WMOptionSet": 41517,
+  "WMPtInGBox": 41518,
+  "WMRefer": 41466,
+  "WMSelect": 41470,
+  "WMShine": 41473,
+  "WMShow": 41479,
+  "WMShowHide": 41481,
+  "WMSize": 41475,
+  "WMSubRect": 41498,
+  "WMSubRgn": 41499,
+  "WMTIDGet": 41505,
+  "WMTIDSet": 41504,
+  "WMTitleGet": 41503,
+  "WMTitleSet": 41502,
+  "WMUpdate": 41485,
+  "WMUpdtOver": 41486,
+  "WMZoom": 41478,
+  "WSClose": 41512,
+  "WSDelist": 41515,
+  "WSDispose": 41513,
+  "WSEnlist": 41514,
+  "WSOpen": 41511
+ }
+}

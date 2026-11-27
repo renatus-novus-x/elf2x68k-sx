@@ -1,0 +1,2874 @@
+{
+ "CMCheck": [
+  "clean",
+  "A29A.O@0+18"
+ ],
+ "CMDefDataGet": [
+  "clean",
+  "A2A6.O@0+14"
+ ],
+ "CMDefDataSet": [
+  "clean",
+  "A2A7.O@0+18"
+ ],
+ "CMDispose": [
+  "clean",
+  "A28A.O@0+10"
+ ],
+ "CMDraw": [
+  "clean",
+  "A28E.O@0+10"
+ ],
+ "CMDrawOne": [
+  "clean",
+  "A28F.O@0+10"
+ ],
+ "CMDraws": [
+  "clean",
+  "A29E.O@0+14"
+ ],
+ "CMFind": [
+  "clean",
+  "A299.O@0+24"
+ ],
+ "CMHide": [
+  "clean",
+  "A28C.O@0+10"
+ ],
+ "CMKill": [
+  "clean",
+  "A28B.O@0+10"
+ ],
+ "CMMaxGet": [
+  "clean",
+  "A295.O@0+10"
+ ],
+ "CMMaxSet": [
+  "clean",
+  "A294.O@0+16"
+ ],
+ "CMMinGet": [
+  "clean",
+  "A293.O@0+10"
+ ],
+ "CMMinSet": [
+  "clean",
+  "A292.O@0+16"
+ ],
+ "CMMove": [
+  "clean",
+  "A296.O@0+14"
+ ],
+ "CMOpen": [
+  "clean",
+  "A289.O@0+48"
+ ],
+ "CMOptionGet": [
+  "clean",
+  "A2A0.O@0+14"
+ ],
+ "CMOptionSet": [
+  "clean",
+  "A2A1.O@0+18"
+ ],
+ "CMProcGet": [
+  "nosymbol",
+  ""
+ ],
+ "CMProcSet": [
+  "nosymbol",
+  ""
+ ],
+ "CMRefer": [
+  "clean",
+  "A29B.O@0+14"
+ ],
+ "CMShine": [
+  "clean",
+  "A298.O@0+16"
+ ],
+ "CMShow": [
+  "clean",
+  "A28D.O@0+10"
+ ],
+ "CMSize": [
+  "clean",
+  "A297.O@0+14"
+ ],
+ "CMTitleGet": [
+  "clean",
+  "A29C.O@0+14"
+ ],
+ "CMTitleSet": [
+  "clean",
+  "A29F.O@0+14"
+ ],
+ "CMUserGet": [
+  "clean",
+  "A2A2.O@0+14"
+ ],
+ "CMUserSet": [
+  "clean",
+  "A2A3.O@0+18"
+ ],
+ "CMValueGet": [
+  "clean",
+  "A291.O@0+10"
+ ],
+ "CMValueSet": [
+  "clean",
+  "A290.O@0+16"
+ ],
+ "DIGet": [
+  "clean",
+  "A2CF.O@0+24"
+ ],
+ "DIHide": [
+  "clean",
+  "A2D8.O@0+16"
+ ],
+ "DISet": [
+  "clean",
+  "A2D0.O@0+26"
+ ],
+ "DIShow": [
+  "clean",
+  "A2D9.O@0+16"
+ ],
+ "DITGet": [
+  "clean",
+  "A2D1.O@0+18"
+ ],
+ "DITSelect": [
+  "clean",
+  "A2D3.O@0+22"
+ ],
+ "DITSet": [
+  "clean",
+  "A2D2.O@0+18"
+ ],
+ "DIUpdate": [
+  "clean",
+  "A2D6.O@0+14"
+ ],
+ "DMBeep": [
+  "clean",
+  "A2D7.O@0+10"
+ ],
+ "DMClose": [
+  "clean",
+  "A2C5.O@0+10"
+ ],
+ "DMControl": [
+  "clean",
+  "A2C7.O@0+10"
+ ],
+ "DMDispose": [
+  "clean",
+  "A2C6.O@0+10"
+ ],
+ "DMDraw": [
+  "clean",
+  "A2C8.O@0+10"
+ ],
+ "DMError": [
+  "implemented",
+  ""
+ ],
+ "DMFontSet": [
+  "clean",
+  "A2C2.O@0+10"
+ ],
+ "DMInit": [
+  "clean",
+  "A2C0.O@0+4"
+ ],
+ "DMOpen": [
+  "clean",
+  "A2C3.O@0+48"
+ ],
+ "DMRefer": [
+  "clean",
+  "A2C4.O@0+20"
+ ],
+ "DMWaitClose": [
+  "clean",
+  "A2F8.O@0+4"
+ ],
+ "DMWaitOpen": [
+  "clean",
+  "A2F7.O@0+4"
+ ],
+ "DMWaitWhile": [
+  "clean",
+  "A2F9.O@0+4"
+ ],
+ "EMBlinkGet": [
+  "clean",
+  "A0B1.O@0+4"
+ ],
+ "EMBlinkSet": [
+  "clean",
+  "A0B6.O@0+10"
+ ],
+ "EMClean": [
+  "clean",
+  "A0B2.O@0+16"
+ ],
+ "EMDClickGet": [
+  "clean",
+  "A0B0.O@0+4"
+ ],
+ "EMDClickSet": [
+  "clean",
+  "A0B5.O@0+10"
+ ],
+ "EMDeCross": [
+  "clean",
+  "A0B8.O@0+4"
+ ],
+ "EMEnCross": [
+  "clean",
+  "A0B7.O@0+8"
+ ],
+ "EMGet": [
+  "clean",
+  "A0A5.O@0+14"
+ ],
+ "EMInit": [
+  "clean",
+  "A0A2.O@0+4"
+ ],
+ "EMKMapGet": [
+  "clean",
+  "A0AE.O@0+10"
+ ],
+ "EMLBttn": [
+  "clean",
+  "A0A8.O@0+4"
+ ],
+ "EMLStill": [
+  "implemented",
+  ""
+ ],
+ "EMLWait": [
+  "clean",
+  "A0AC.O@0+4"
+ ],
+ "EMMSLoc": [
+  "clean",
+  "A0A7.O@0+4"
+ ],
+ "EMMaskSet": [
+  "clean",
+  "A0B3.O@0+10"
+ ],
+ "EMRBttn": [
+  "clean",
+  "A0A9.O@0+4"
+ ],
+ "EMRStill": [
+  "clean",
+  "A0AB.O@0+4"
+ ],
+ "EMRWait": [
+  "clean",
+  "A0AD.O@0+4"
+ ],
+ "EMScan": [
+  "clean",
+  "A0A6.O@0+14"
+ ],
+ "EMSet": [
+  "clean",
+  "A0A4.O@0+14"
+ ],
+ "EMSysTime": [
+  "clean",
+  "A0AF.O@0+4"
+ ],
+ "EMTini": [
+  "clean",
+  "A0A3.O@0+4"
+ ],
+ "EXAnimEnd": [
+  "clean",
+  "A074.O@0+4"
+ ],
+ "EXAnimStart": [
+  "clean",
+  "A073.O@0+18"
+ ],
+ "EXAnimTest": [
+  "clean",
+  "A075.O@0+4"
+ ],
+ "EXDeVDISPST": [
+  "clean",
+  "A069.O@0+12"
+ ],
+ "EXEnVDISPST": [
+  "clean",
+  "A068.O@0+12"
+ ],
+ "FMFontMenuSelect": [
+  "clean",
+  "A50A.O@0+10"
+ ],
+ "FMGetCacheSize": [
+  "clean",
+  "A504.O@0+4"
+ ],
+ "FMGetFontList": [
+  "clean",
+  "A502.O@0+4"
+ ],
+ "FMGetFontPolyData": [
+  "clean",
+  "A50B.O@0+10"
+ ],
+ "FMGetKerningWidth": [
+  "clean",
+  "A509.O@0+16"
+ ],
+ "FMGetSpaceWidth": [
+  "clean",
+  "A506.O@0+4"
+ ],
+ "FMGetTracking": [
+  "clean",
+  "A508.O@0+4"
+ ],
+ "FMInit": [
+  "clean",
+  "A500.O@0+4"
+ ],
+ "FMSetCacheSize": [
+  "clean",
+  "A503.O@0+10"
+ ],
+ "FMSetSpaceWidth": [
+  "clean",
+  "A505.O@0+10"
+ ],
+ "FMSetTracking": [
+  "clean",
+  "A507.O@0+10"
+ ],
+ "FMTini": [
+  "nosymbol",
+  ""
+ ],
+ "GMAPage": [
+  "clean",
+  "A149.O@0+10"
+ ],
+ "GMAddFont": [
+  "nosymbol",
+  ""
+ ],
+ "GMAdjustPt": [
+  "clean",
+  "A1D4.O@0+14"
+ ],
+ "GMAdjustRect": [
+  "clean",
+  "A159.O@0+18"
+ ],
+ "GMAndRect": [
+  "clean",
+  "A154.O@0+18"
+ ],
+ "GMAndRectRgn": [
+  "clean",
+  "A1D8.O@0+18"
+ ],
+ "GMAndRects": [
+  "clean",
+  "A150.O@0+34"
+ ],
+ "GMAndRgn": [
+  "clean",
+  "A164.O@0+18"
+ ],
+ "GMBackColor": [
+  "implemented",
+  ""
+ ],
+ "GMCalcBitmap": [
+  "clean",
+  "A1C8.O@0+10"
+ ],
+ "GMCalcFrame": [
+  "clean",
+  "A1B2.O@0+32"
+ ],
+ "GMCalcGraph": [
+  "clean",
+  "A1D1.O@0+10"
+ ],
+ "GMCalcMask": [
+  "clean",
+  "A1B1.O@0+32"
+ ],
+ "GMCalcScrnSize": [
+  "clean",
+  "A1C9.O@0+10"
+ ],
+ "GMCenterRect": [
+  "clean",
+  "A1D6.O@0+22"
+ ],
+ "GMCharKind": [
+  "clean",
+  "A1DC.O@0+10"
+ ],
+ "GMCharWidth": [
+  "clean",
+  "A194.O@0+10"
+ ],
+ "GMClipRect": [
+  "clean",
+  "A13A.O@0+10"
+ ],
+ "GMCloseGraph": [
+  "clean",
+  "A12E.O@0+10"
+ ],
+ "GMClosePoly": [
+  "clean",
+  "A19F.O@0+10"
+ ],
+ "GMCloseRgn": [
+  "clean",
+  "A15D.O@0+10"
+ ],
+ "GMCloseScript": [
+  "clean",
+  "A19A.O@0+10"
+ ],
+ "GMCopy": [
+  "clean",
+  "A17F.O@0+26"
+ ],
+ "GMCopyGraph": [
+  "clean",
+  "A133.O@0+14"
+ ],
+ "GMCopyMask": [
+  "clean",
+  "A180.O@0+24"
+ ],
+ "GMCopyRgn": [
+  "clean",
+  "A160.O@0+14"
+ ],
+ "GMCopyStdProc": [
+  "clean",
+  "A1B9.O@0+10"
+ ],
+ "GMCurFont": [
+  "clean",
+  "A1C3.O@0+4"
+ ],
+ "GMDiffRectRgn": [
+  "clean",
+  "A1DA.O@0+18"
+ ],
+ "GMDiffRgn": [
+  "clean",
+  "A166.O@0+18"
+ ],
+ "GMDiffRgnRect": [
+  "clean",
+  "A1DD.O@0+18"
+ ],
+ "GMDisposeBits": [
+  "clean",
+  "A1CB.O@0+10"
+ ],
+ "GMDisposePoly": [
+  "clean",
+  "A1A0.O@0+10"
+ ],
+ "GMDisposeRgn": [
+  "clean",
+  "A15B.O@0+10"
+ ],
+ "GMDisposeScript": [
+  "clean",
+  "A19B.O@0+10"
+ ],
+ "GMDrawBSpline": [
+  "clean",
+  "A545.O@0+14"
+ ],
+ "GMDrawBezier": [
+  "clean",
+  "A544.O@0+18"
+ ],
+ "GMDrawChar": [
+  "clean",
+  "A18F.O@0+10"
+ ],
+ "GMDrawG16": [
+  "clean",
+  "A1AD.O@0+14"
+ ],
+ "GMDrawGsOne": [
+  "clean",
+  "A1E9.O@0+10"
+ ],
+ "GMDrawScript": [
+  "clean",
+  "A19C.O@0+14"
+ ],
+ "GMDrawStr": [
+  "clean",
+  "A191.O@0+20"
+ ],
+ "GMDrawStrL": [
+  "clean",
+  "A190.O@0+10"
+ ],
+ "GMDrawStrZ": [
+  "clean",
+  "A192.O@0+10"
+ ],
+ "GMDupHImg": [
+  "clean",
+  "A186.O@0+24"
+ ],
+ "GMDupHRImg": [
+  "clean",
+  "A188.O@0+20"
+ ],
+ "GMDupVImg": [
+  "clean",
+  "A187.O@0+24"
+ ],
+ "GMDupVRImg": [
+  "clean",
+  "A189.O@0+20"
+ ],
+ "GMEmptyRect": [
+  "clean",
+  "A158.O@0+10"
+ ],
+ "GMEmptyRgn": [
+  "clean",
+  "A16B.O@0+10"
+ ],
+ "GMEqualRect": [
+  "clean",
+  "A157.O@0+14"
+ ],
+ "GMEqualRgn": [
+  "clean",
+  "A16A.O@0+14"
+ ],
+ "GMExPat": [
+  "clean",
+  "A146.O@0+12"
+ ],
+ "GMExgBitmap": [
+  "clean",
+  "A1C6.O@0+12"
+ ],
+ "GMExgGraph": [
+  "clean",
+  "A1C5.O@0+12"
+ ],
+ "GMFillArc": [
+  "clean",
+  "A179.O@0+20"
+ ],
+ "GMFillImg": [
+  "clean",
+  "A1BD.O@0+14"
+ ],
+ "GMFillNPoly": [
+  "clean",
+  "A1EC.O@0+18"
+ ],
+ "GMFillOval": [
+  "clean",
+  "A175.O@0+10"
+ ],
+ "GMFillPoly": [
+  "clean",
+  "A17D.O@0+10"
+ ],
+ "GMFillRImg": [
+  "clean",
+  "A1BC.O@0+14"
+ ],
+ "GMFillRRect": [
+  "clean",
+  "A177.O@0+14"
+ ],
+ "GMFillRect": [
+  "clean",
+  "A173.O@0+10"
+ ],
+ "GMFillRgn": [
+  "clean",
+  "A17B.O@0+10"
+ ],
+ "GMFontFace": [
+  "clean",
+  "A18C.O@0+10"
+ ],
+ "GMFontInfo": [
+  "clean",
+  "A198.O@0+4"
+ ],
+ "GMFontKind": [
+  "clean",
+  "A18B.O@0+10"
+ ],
+ "GMFontMode": [
+  "clean",
+  "A18D.O@0+10"
+ ],
+ "GMFontSize": [
+  "clean",
+  "A18E.O@0+10"
+ ],
+ "GMForeColor": [
+  "implemented",
+  ""
+ ],
+ "GMFrameArc": [
+  "clean",
+  "A178.O@0+20"
+ ],
+ "GMFrameNPoly": [
+  "clean",
+  "A1EB.O@0+18"
+ ],
+ "GMFrameOval": [
+  "clean",
+  "A174.O@0+10"
+ ],
+ "GMFramePoly": [
+  "clean",
+  "A17C.O@0+10"
+ ],
+ "GMFrameRRect": [
+  "clean",
+  "A176.O@0+14"
+ ],
+ "GMFrameRect": [
+  "clean",
+  "A172.O@0+10"
+ ],
+ "GMFrameRgn": [
+  "clean",
+  "A17A.O@0+10"
+ ],
+ "GMFreeBits": [
+  "clean",
+  "A1D0.O@0+10"
+ ],
+ "GMGetBSError": [
+  "nosymbol",
+  ""
+ ],
+ "GMGetBitmap": [
+  "clean",
+  "A1C7.O@0+10"
+ ],
+ "GMGetClip": [
+  "clean",
+  "A139.O@0+10"
+ ],
+ "GMGetFlattness": [
+  "clean",
+  "A541.O@0+4"
+ ],
+ "GMGetFontLink": [
+  "nosymbol",
+  ""
+ ],
+ "GMGetFontProcTbl": [
+  "clean",
+  "A1E7.O@0+4"
+ ],
+ "GMGetFontTable": [
+  "clean",
+  "A1B8.O@0+6"
+ ],
+ "GMGetGSDraw": [
+  "clean",
+  "A551.O@0+12"
+ ],
+ "GMGetGSGet": [
+  "clean",
+  "A553.O@0+12"
+ ],
+ "GMGetGraph": [
+  "clean",
+  "A132.O@0+6"
+ ],
+ "GMGetHProcTbl": [
+  "clean",
+  "A1E3.O@0+4"
+ ],
+ "GMGetLoc": [
+  "clean",
+  "A14A.O@0+4"
+ ],
+ "GMGetPen": [
+  "clean",
+  "A14B.O@0+10"
+ ],
+ "GMGetPixel": [
+  "clean",
+  "A1AF.O@0+14"
+ ],
+ "GMGetRgnLine": [
+  "clean",
+  "A1C1.O@0+4"
+ ],
+ "GMGetRgnProcTbl": [
+  "clean",
+  "A1E8.O@0+4"
+ ],
+ "GMGetScript": [
+  "clean",
+  "A19D.O@0+14"
+ ],
+ "GMGetScrnSize": [
+  "clean",
+  "A1C4.O@0+4"
+ ],
+ "GMGetStdProcTbl": [
+  "clean",
+  "A1E6.O@0+4"
+ ],
+ "GMGlobalToLocal": [
+  "clean",
+  "A13F.O@0+10"
+ ],
+ "GMImgToRgn": [
+  "clean",
+  "A16C.O@0+18"
+ ],
+ "GMInitBitmap": [
+  "clean",
+  "A16D.O@0+14"
+ ],
+ "GMInitGraph": [
+  "clean",
+  "A130.O@0+10"
+ ],
+ "GMInitGraphMode": [
+  "clean",
+  "A1C2.O@0+10"
+ ],
+ "GMInitPalet": [
+  "clean",
+  "A1AB.O@0+4"
+ ],
+ "GMInitPen": [
+  "clean",
+  "A140.O@0+4"
+ ],
+ "GMInitialize": [
+  "clean",
+  "A14D.O@0+4"
+ ],
+ "GMInsetRect": [
+  "clean",
+  "A153.O@0+14"
+ ],
+ "GMInsetRgn": [
+  "clean",
+  "A163.O@0+14"
+ ],
+ "GMInvertBits": [
+  "clean",
+  "A1A5.O@0+14"
+ ],
+ "GMInvertRect": [
+  "clean",
+  "A1A3.O@0+16"
+ ],
+ "GMItalicRect": [
+  "clean",
+  "A1CE.O@0+10"
+ ],
+ "GMItalicRgn": [
+  "clean",
+  "A1CF.O@0+14"
+ ],
+ "GMLine": [
+  "clean",
+  "A170.O@0+10"
+ ],
+ "GMLineRel": [
+  "clean",
+  "A171.O@0+10"
+ ],
+ "GMLocalToGlobal": [
+  "clean",
+  "A13E.O@0+10"
+ ],
+ "GMLockBits": [
+  "clean",
+  "A1CC.O@0+10"
+ ],
+ "GMMapPoly": [
+  "clean",
+  "A1A8.O@0+18"
+ ],
+ "GMMapPt": [
+  "clean",
+  "A1A6.O@0+18"
+ ],
+ "GMMapRect": [
+  "clean",
+  "A1A7.O@0+18"
+ ],
+ "GMMapRgn": [
+  "clean",
+  "A1A9.O@0+18"
+ ],
+ "GMMove": [
+  "clean",
+  "A16E.O@0+10"
+ ],
+ "GMMoveGraph": [
+  "clean",
+  "A136.O@0+10"
+ ],
+ "GMMoveRect": [
+  "clean",
+  "A151.O@0+14"
+ ],
+ "GMMoveRel": [
+  "clean",
+  "A16F.O@0+10"
+ ],
+ "GMMoveRgn": [
+  "clean",
+  "A161.O@0+14"
+ ],
+ "GMNLine": [
+  "clean",
+  "A1F3.O@0+14"
+ ],
+ "GMNLineRel": [
+  "clean",
+  "A1F2.O@0+14"
+ ],
+ "GMNPolyFlRgn": [
+  "clean",
+  "A1EE.O@0+20"
+ ],
+ "GMNPolyFrRgn": [
+  "clean",
+  "A1ED.O@0+20"
+ ],
+ "GMNewBits": [
+  "clean",
+  "A1CA.O@0+20"
+ ],
+ "GMNewRgn": [
+  "clean",
+  "A15A.O@0+6"
+ ],
+ "GMNullRect": [
+  "clean",
+  "A14E.O@0+10"
+ ],
+ "GMNullRgn": [
+  "clean",
+  "A15E.O@0+10"
+ ],
+ "GMOpenGraph": [
+  "clean",
+  "A12D.O@0+14"
+ ],
+ "GMOpenPoly": [
+  "clean",
+  "A19E.O@0+4"
+ ],
+ "GMOpenRgn": [
+  "clean",
+  "A15C.O@0+4"
+ ],
+ "GMOpenScript": [
+  "clean",
+  "A199.O@0+10"
+ ],
+ "GMOrRect": [
+  "clean",
+  "A155.O@0+18"
+ ],
+ "GMOrRectRgn": [
+  "clean",
+  "A1D9.O@0+18"
+ ],
+ "GMOrRgn": [
+  "clean",
+  "A165.O@0+18"
+ ],
+ "GMPackImage": [
+  "clean",
+  "A1D2.O@0+18"
+ ],
+ "GMPaintRgn": [
+  "clean",
+  "A1BF.O@0+18"
+ ],
+ "GMPenHide": [
+  "clean",
+  "A142.O@0+4"
+ ],
+ "GMPenMode": [
+  "clean",
+  "A144.O@0+10"
+ ],
+ "GMPenPat": [
+  "clean",
+  "A145.O@0+12"
+ ],
+ "GMPenShow": [
+  "clean",
+  "A141.O@0+4"
+ ],
+ "GMPenSize": [
+  "clean",
+  "A143.O@0+10"
+ ],
+ "GMPlotImg": [
+  "clean",
+  "A182.O@0+20"
+ ],
+ "GMPtInImg": [
+  "clean",
+  "A1EA.O@0+20"
+ ],
+ "GMPtInNPoly": [
+  "clean",
+  "A1EF.O@0+18"
+ ],
+ "GMPtInRect": [
+  "clean",
+  "A156.O@0+14"
+ ],
+ "GMPtInRgn": [
+  "clean",
+  "A168.O@0+14"
+ ],
+ "GMPtOnBSpline": [
+  "clean",
+  "A549.O@0+18"
+ ],
+ "GMPtOnBezier": [
+  "clean",
+  "A548.O@0+20"
+ ],
+ "GMPtOnNPoly": [
+  "clean",
+  "A1F0.O@0+18"
+ ],
+ "GMPutImg": [
+  "clean",
+  "A1D5.O@0+14"
+ ],
+ "GMPutRImg": [
+  "clean",
+  "A183.O@0+14"
+ ],
+ "GMRecordPoly": [
+  "clean",
+  "A1F4.O@0+10"
+ ],
+ "GMRecordScript": [
+  "clean",
+  "A1F1.O@0+18"
+ ],
+ "GMRectInRgn": [
+  "clean",
+  "A169.O@0+14"
+ ],
+ "GMRectRgn": [
+  "clean",
+  "A15F.O@0+14"
+ ],
+ "GMRemoveFont": [
+  "nosymbol",
+  ""
+ ],
+ "GMScalePt": [
+  "clean",
+  "A1AA.O@0+18"
+ ],
+ "GMScrewRect": [
+  "clean",
+  "A1D7.O@0+10"
+ ],
+ "GMScroll": [
+  "clean",
+  "A17E.O@0+18"
+ ],
+ "GMSetBSError": [
+  "nosymbol",
+  ""
+ ],
+ "GMSetBitmap": [
+  "clean",
+  "A13D.O@0+10"
+ ],
+ "GMSetClip": [
+  "clean",
+  "A138.O@0+10"
+ ],
+ "GMSetFlattness": [
+  "clean",
+  "A540.O@0+10"
+ ],
+ "GMSetGSDraw": [
+  "clean",
+  "A550.O@0+16"
+ ],
+ "GMSetGSGet": [
+  "clean",
+  "A552.O@0+16"
+ ],
+ "GMSetGraph": [
+  "implemented",
+  ""
+ ],
+ "GMSetGraphSize": [
+  "clean",
+  "A13C.O@0+10"
+ ],
+ "GMSetHome": [
+  "clean",
+  "A13B.O@0+10"
+ ],
+ "GMSetPen": [
+  "clean",
+  "A14C.O@0+10"
+ ],
+ "GMSetRgnLine": [
+  "clean",
+  "A1C0.O@0+10"
+ ],
+ "GMShadowRect": [
+  "clean",
+  "A1A2.O@0+10"
+ ],
+ "GMShadowStrZ": [
+  "clean",
+  "A1A1.O@0+14"
+ ],
+ "GMSizeRect": [
+  "clean",
+  "A14F.O@0+14"
+ ],
+ "GMSlideGraph": [
+  "clean",
+  "A137.O@0+10"
+ ],
+ "GMSlideRect": [
+  "implemented",
+  ""
+ ],
+ "GMSlideRgn": [
+  "clean",
+  "A162.O@0+14"
+ ],
+ "GMSlidedRgn": [
+  "clean",
+  "A1BE.O@0+18"
+ ],
+ "GMSplitBSpline": [
+  "clean",
+  "A547.O@0+20"
+ ],
+ "GMSplitBezier": [
+  "clean",
+  "A546.O@0+22"
+ ],
+ "GMStrLWidth": [
+  "clean",
+  "A195.O@0+10"
+ ],
+ "GMStrLength": [
+  "clean",
+  "A197.O@0+20"
+ ],
+ "GMStrWidth": [
+  "clean",
+  "A196.O@0+20"
+ ],
+ "GMStrZWidth": [
+  "clean",
+  "A1BA.O@0+10"
+ ],
+ "GMTransImg": [
+  "clean",
+  "A1BB.O@0+20"
+ ],
+ "GMUnlockBits": [
+  "clean",
+  "A1CD.O@0+10"
+ ],
+ "GMUnpackImage": [
+  "clean",
+  "A1D3.O@0+18"
+ ],
+ "GMXorRectRgn": [
+  "clean",
+  "A1DB.O@0+18"
+ ],
+ "GMXorRgn": [
+  "clean",
+  "A167.O@0+18"
+ ],
+ "KBCurKbrGet": [
+  "clean",
+  "A08F.O@0+4"
+ ],
+ "KBEmpty": [
+  "clean",
+  "A08C.O@0+12"
+ ],
+ "KBFlagGet": [
+  "clean",
+  "A092.O@0+12"
+ ],
+ "KBFlagSet": [
+  "clean",
+  "A093.O@0+14"
+ ],
+ "KBGet": [
+  "clean",
+  "A08B.O@0+12"
+ ],
+ "KBInit": [
+  "clean",
+  "A08D.O@0+14"
+ ],
+ "KBMapGet": [
+  "clean",
+  "A086.O@0+12"
+ ],
+ "KBOldOnGet": [
+  "clean",
+  "A090.O@0+12"
+ ],
+ "KBOldOnSet": [
+  "clean",
+  "A091.O@0+14"
+ ],
+ "KBScan": [
+  "clean",
+  "A08A.O@0+12"
+ ],
+ "KBShiftGet": [
+  "clean",
+  "A087.O@0+12"
+ ],
+ "KBShiftSet": [
+  "clean",
+  "A088.O@0+14"
+ ],
+ "KBSimulate": [
+  "clean",
+  "A089.O@0+14"
+ ],
+ "KBTini": [
+  "clean",
+  "A08E.O@0+12"
+ ],
+ "KMAscJobSet": [
+  "clean",
+  "A09C.O@0+14"
+ ],
+ "KMCurKmrGet": [
+  "clean",
+  "A0A1.O@0+4"
+ ],
+ "KMEmpty": [
+  "clean",
+  "A09A.O@0+12"
+ ],
+ "KMInit": [
+  "clean",
+  "A09F.O@0+12"
+ ],
+ "KMPost": [
+  "clean",
+  "A09B.O@0+18"
+ ],
+ "KMSimulate": [
+  "clean",
+  "A09D.O@0+14"
+ ],
+ "KMTask": [
+  "clean",
+  "A09E.O@0+12"
+ ],
+ "KMTini": [
+  "clean",
+  "A0A0.O@0+12"
+ ],
+ "MMBlockMstGet": [
+  "clean",
+  "A00F.O@0+14"
+ ],
+ "MMBlockUsrFlagGet": [
+  "nosymbol",
+  ""
+ ],
+ "MMBlockUsrFlagSet": [
+  "nosymbol",
+  ""
+ ],
+ "MMBlockUsrWordGet": [
+  "nosymbol",
+  ""
+ ],
+ "MMBlockUsrWordSet": [
+  "nosymbol",
+  ""
+ ],
+ "MMChCompact": [
+  "clean",
+  "A022.O@0+12"
+ ],
+ "MMChCompactGet": [
+  "clean",
+  "A02B.O@0+4"
+ ],
+ "MMChCompactSet": [
+  "clean",
+  "A02C.O@0+12"
+ ],
+ "MMChFreeSize": [
+  "clean",
+  "A026.O@0+4"
+ ],
+ "MMChGet": [
+  "clean",
+  "A01C.O@0+4"
+ ],
+ "MMChGrowHeapGet": [
+  "clean",
+  "A027.O@0+4"
+ ],
+ "MMChGrowHeapSet": [
+  "clean",
+  "A028.O@0+12"
+ ],
+ "MMChHdlNew": [
+  "placeholder",
+  "A021.O@0+30"
+ ],
+ "MMChHiReserve": [
+  "clean",
+  "A051.O@0+12"
+ ],
+ "MMChMelt": [
+  "clean",
+  "A024.O@0+12"
+ ],
+ "MMChMstMore": [
+  "placeholder",
+  "A01F.O@0+22"
+ ],
+ "MMChMstNew": [
+  "placeholder",
+  "A020.O@0+22"
+ ],
+ "MMChPtrNew": [
+  "placeholder",
+  "A01E.O@0+30"
+ ],
+ "MMChPurge": [
+  "clean",
+  "A023.O@0+12"
+ ],
+ "MMChPurgeGet": [
+  "clean",
+  "A029.O@0+4"
+ ],
+ "MMChPurgeSet": [
+  "clean",
+  "A02A.O@0+12"
+ ],
+ "MMChReserve": [
+  "clean",
+  "A025.O@0+12"
+ ],
+ "MMChSet": [
+  "clean",
+  "A01D.O@0+12"
+ ],
+ "MMChUsrFlagGet": [
+  "nosymbol",
+  ""
+ ],
+ "MMChUsrFlagSet": [
+  "nosymbol",
+  ""
+ ],
+ "MMChUsrWordGet": [
+  "nosymbol",
+  ""
+ ],
+ "MMChUsrWordSet": [
+  "nosymbol",
+  ""
+ ],
+ "MMCompactMem": [
+  "nosymbol",
+  ""
+ ],
+ "MMDisposeHandle": [
+  "nosymbol",
+  ""
+ ],
+ "MMDisposePtr": [
+  "nosymbol",
+  ""
+ ],
+ "MMGetCurrentHeap": [
+  "nosymbol",
+  ""
+ ],
+ "MMGetHandleSize": [
+  "nosymbol",
+  ""
+ ],
+ "MMGetPtrSize": [
+  "nosymbol",
+  ""
+ ],
+ "MMHLock": [
+  "nosymbol",
+  ""
+ ],
+ "MMHUnlock": [
+  "nosymbol",
+  ""
+ ],
+ "MMHdlBlock": [
+  "clean",
+  "A04F.O@0+12"
+ ],
+ "MMHdlDel": [
+  "placeholder",
+  "A047.O@0+36"
+ ],
+ "MMHdlDispose": [
+  "clean",
+  "A038.O@0+12"
+ ],
+ "MMHdlEmpty": [
+  "placeholder",
+  "A03B.O@0+30"
+ ],
+ "MMHdlHeap": [
+  "clean",
+  "A037.O@0+12"
+ ],
+ "MMHdlIns": [
+  "placeholder",
+  "A046.O@0+36"
+ ],
+ "MMHdlLock": [
+  "clean",
+  "A040.O@0+12"
+ ],
+ "MMHdlMoveHi": [
+  "clean",
+  "A03D.O@0+12"
+ ],
+ "MMHdlMstGet": [
+  "clean",
+  "A050.O@0+14"
+ ],
+ "MMHdlNew": [
+  "placeholder",
+  "A036.O@0+32"
+ ],
+ "MMHdlNoPurge": [
+  "clean",
+  "A043.O@0+12"
+ ],
+ "MMHdlNoResource": [
+  "nosymbol",
+  ""
+ ],
+ "MMHdlPropGet": [
+  "clean",
+  "A03E.O@0+12"
+ ],
+ "MMHdlPropSet": [
+  "clean",
+  "A03F.O@0+14"
+ ],
+ "MMHdlPurge": [
+  "clean",
+  "A042.O@0+12"
+ ],
+ "MMHdlRealloc": [
+  "placeholder",
+  "A03C.O@0+32"
+ ],
+ "MMHdlResource": [
+  "nosymbol",
+  ""
+ ],
+ "MMHdlSizeGet": [
+  "clean",
+  "A039.O@0+12"
+ ],
+ "MMHdlSizeSet": [
+  "placeholder",
+  "A03A.O@0+32"
+ ],
+ "MMHdlUnlock": [
+  "clean",
+  "A041.O@0+12"
+ ],
+ "MMHeapInit": [
+  "placeholder",
+  "A00E.O@0+40"
+ ],
+ "MMInitHeap": [
+  "nosymbol",
+  ""
+ ],
+ "MMMemAmiTPeach": [
+  "nosymbol",
+  ""
+ ],
+ "MMMemCompact": [
+  "clean",
+  "A010.O@0+14"
+ ],
+ "MMMemErrorGet": [
+  "clean",
+  "A018.O@0+4"
+ ],
+ "MMMemErrorSet": [
+  "clean",
+  "A019.O@0+12"
+ ],
+ "MMMemHiReserve": [
+  "clean",
+  "A04D.O@0+14"
+ ],
+ "MMMemMelt": [
+  "clean",
+  "A012.O@0+14"
+ ],
+ "MMMemPurge": [
+  "clean",
+  "A011.O@0+14"
+ ],
+ "MMMemReserve": [
+  "clean",
+  "A013.O@0+14"
+ ],
+ "MMMemSizeComp": [
+  "clean",
+  "A015.O@0+12"
+ ],
+ "MMMemSizeFree": [
+  "clean",
+  "A014.O@0+12"
+ ],
+ "MMMemSizeMelt": [
+  "clean",
+  "A017.O@0+12"
+ ],
+ "MMMemSizePurg": [
+  "clean",
+  "A016.O@0+12"
+ ],
+ "MMMstAllocate": [
+  "placeholder",
+  "A034.O@0+30"
+ ],
+ "MMMstBind": [
+  "placeholder",
+  "A035.O@0+30"
+ ],
+ "MMNewHandle": [
+  "nosymbol",
+  ""
+ ],
+ "MMNewPtr": [
+  "nosymbol",
+  ""
+ ],
+ "MMPtrBlock": [
+  "clean",
+  "A04E.O@0+12"
+ ],
+ "MMPtrDispose": [
+  "clean",
+  "A02F.O@0+12"
+ ],
+ "MMPtrHeap": [
+  "clean",
+  "A02E.O@0+12"
+ ],
+ "MMPtrNew": [
+  "placeholder",
+  "A02D.O@0+32"
+ ],
+ "MMPtrPropGet": [
+  "clean",
+  "A032.O@0+12"
+ ],
+ "MMPtrPropSet": [
+  "clean",
+  "A033.O@0+14"
+ ],
+ "MMPtrSizeGet": [
+  "clean",
+  "A030.O@0+12"
+ ],
+ "MMPtrSizeSet": [
+  "placeholder",
+  "A031.O@0+32"
+ ],
+ "MMSetCurrentHeap": [
+  "nosymbol",
+  ""
+ ],
+ "MMSetHandleSize": [
+  "nosymbol",
+  ""
+ ],
+ "MMSetPtrSize": [
+  "nosymbol",
+  ""
+ ],
+ "MNConvert": [
+  "clean",
+  "A269.O@0+22"
+ ],
+ "MNInit": [
+  "clean",
+  "A266.O@0+4"
+ ],
+ "MNRefer": [
+  "clean",
+  "A267.O@0+12"
+ ],
+ "MNSelect": [
+  "clean",
+  "A268.O@0+14"
+ ],
+ "MNSelect2": [
+  "broken",
+  "A26A.O@0+8"
+ ],
+ "MSBoundGet": [
+  "nosymbol",
+  ""
+ ],
+ "MSBoundSet": [
+  "nosymbol",
+  ""
+ ],
+ "MSGetCurMsr": [
+  "clean",
+  "A070.O@0+4"
+ ],
+ "MSHideCsr": [
+  "clean",
+  "A06C.O@0+4"
+ ],
+ "MSInitCsr": [
+  "clean",
+  "A06A.O@0+4"
+ ],
+ "MSMove": [
+  "nosymbol",
+  ""
+ ],
+ "MSMultiGet": [
+  "clean",
+  "A071.O@0+4"
+ ],
+ "MSMultiSet": [
+  "clean",
+  "A072.O@0+12"
+ ],
+ "MSObscureCsr": [
+  "clean",
+  "A06E.O@0+4"
+ ],
+ "MSSetCsr": [
+  "clean",
+  "A06D.O@0+12"
+ ],
+ "MSShieldCsr": [
+  "clean",
+  "A06F.O@0+14"
+ ],
+ "MSShowCsr": [
+  "clean",
+  "A06B.O@0+4"
+ ],
+ "PMAction": [
+  "clean",
+  "A4EF.O@0+10"
+ ],
+ "PMCancelPage": [
+  "clean",
+  "A4EE.O@0+4"
+ ],
+ "PMClose": [
+  "clean",
+  "A4E3.O@0+4"
+ ],
+ "PMCloseImage": [
+  "clean",
+  "A4F0.O@0+10"
+ ],
+ "PMDrawString": [
+  "clean",
+  "A4F1.O@0+20"
+ ],
+ "PMDrvrCtrl": [
+  "clean",
+  "A4F4.O@0+20"
+ ],
+ "PMDrvrHdl": [
+  "clean",
+  "A4F6.O@0+10"
+ ],
+ "PMDrvrID": [
+  "clean",
+  "A4F5.O@0+4"
+ ],
+ "PMDrvrInfo": [
+  "clean",
+  "A4FB.O@0+14"
+ ],
+ "PMDrvrVer": [
+  "clean",
+  "A4F3.O@0+4"
+ ],
+ "PMEnvCopy": [
+  "clean",
+  "A4E9.O@0+14"
+ ],
+ "PMImageDialog": [
+  "clean",
+  "A4E6.O@0+10"
+ ],
+ "PMInit": [
+  "clean",
+  "A4E0.O@0+4"
+ ],
+ "PMJobCopy": [
+  "clean",
+  "A4EA.O@0+14"
+ ],
+ "PMMaxRect": [
+  "clean",
+  "A4F7.O@0+18"
+ ],
+ "PMOpen": [
+  "clean",
+  "A4E2.O@0+10"
+ ],
+ "PMOpenImage": [
+  "clean",
+  "A4EB.O@0+12"
+ ],
+ "PMPrintPage": [
+  "clean",
+  "A4ED.O@0+8"
+ ],
+ "PMProcPrint": [
+  "clean",
+  "A4FA.O@0+14"
+ ],
+ "PMReady": [
+  "clean",
+  "A4F9.O@0+4"
+ ],
+ "PMRecordPage": [
+  "clean",
+  "A4EC.O@0+10"
+ ],
+ "PMSaveEnv": [
+  "clean",
+  "A4F8.O@0+10"
+ ],
+ "PMSetDefault": [
+  "clean",
+  "A4E4.O@0+10"
+ ],
+ "PMStrDialog": [
+  "clean",
+  "A4E7.O@0+10"
+ ],
+ "PMTini": [
+  "clean",
+  "A4E1.O@0+4"
+ ],
+ "PMValidate": [
+  "clean",
+  "A4E5.O@0+10"
+ ],
+ "PMVer": [
+  "clean",
+  "A4F2.O@0+4"
+ ],
+ "RMCurResGet": [
+  "clean",
+  "A0EA.O@0+4"
+ ],
+ "RMCurResSet": [
+  "clean",
+  "A0E4.O@0+12"
+ ],
+ "RMHdlToRsc": [
+  "clean",
+  "A0E9.O@0+10"
+ ],
+ "RMInit": [
+  "clean",
+  "A0D9.O@0+4"
+ ],
+ "RMLastResGet": [
+  "clean",
+  "A0EB.O@0+4"
+ ],
+ "RMMaxIDGet": [
+  "clean",
+  "A0E7.O@0+12"
+ ],
+ "RMResClose": [
+  "placeholder",
+  "A0E2.O@0+24"
+ ],
+ "RMResDispose": [
+  "placeholder",
+  "A0DF.O@0+16"
+ ],
+ "RMResIDList": [
+  "clean",
+  "A0EF.O@0+20"
+ ],
+ "RMResLinkGet": [
+  "clean",
+  "A0ED.O@0+12"
+ ],
+ "RMResLoad": [
+  "placeholder",
+  "A0EC.O@0+16"
+ ],
+ "RMResNew": [
+  "placeholder",
+  "A0DB.O@0+20"
+ ],
+ "RMResOpen": [
+  "placeholder",
+  "A0E0.O@0+28"
+ ],
+ "RMResRemove": [
+  "placeholder",
+  "A0E3.O@0+16"
+ ],
+ "RMResSave": [
+  "placeholder",
+  "A0E8.O@0+24"
+ ],
+ "RMResTypeList": [
+  "clean",
+  "A0EE.O@0+18"
+ ],
+ "RMRscAdd": [
+  "broken",
+  "A0DC.O@0+0"
+ ],
+ "RMRscDetach": [
+  "placeholder",
+  "A0E6.O@0+24"
+ ],
+ "RMRscGet": [
+  "broken",
+  "A0E1.O@0+0"
+ ],
+ "RMRscRelease": [
+  "placeholder",
+  "A0E5.O@0+24"
+ ],
+ "RMRscRemove": [
+  "broken",
+  "A0DD.O@0+0"
+ ],
+ "RMTini": [
+  "clean",
+  "A0DA.O@0+4"
+ ],
+ "RMTypeRemove": [
+  "placeholder",
+  "A0DE.O@0+24"
+ ],
+ "SXCallCtrlM": [
+  "clean",
+  "A3A3.O@0+34"
+ ],
+ "SXCallWindM": [
+  "implemented",
+  ""
+ ],
+ "SXCallWindM2": [
+  "clean",
+  "A41F.O@0+18"
+ ],
+ "SXFileConnPath": [
+  "clean",
+  "A3CC.O@0+14"
+ ],
+ "SXFileInPath": [
+  "clean",
+  "A3CD.O@0+14"
+ ],
+ "SXFixDiv": [
+  "clean",
+  "A1B7.O@0+16"
+ ],
+ "SXFixMul": [
+  "clean",
+  "A1B6.O@0+14"
+ ],
+ "SXFixRound": [
+  "clean",
+  "A1B4.O@0+10"
+ ],
+ "SXFnamecmp": [
+  "clean",
+  "A3D0.O@0+24"
+ ],
+ "SXGetDispRect": [
+  "clean",
+  "A432.O@0+10"
+ ],
+ "SXGetVector": [
+  "clean",
+  "A422.O@0+10"
+ ],
+ "SXInvalScBar": [
+  "clean",
+  "A3AA.O@0+10"
+ ],
+ "SXLockFSX": [
+  "clean",
+  "A42A.O@0+4"
+ ],
+ "SXLongMul": [
+  "clean",
+  "A1B3.O@0+18"
+ ],
+ "SXSRAMCheck": [
+  "clean",
+  "A437.O@0+4"
+ ],
+ "SXSRAMReset": [
+  "clean",
+  "A436.O@0+4"
+ ],
+ "SXSRAMVer": [
+  "clean",
+  "A435.O@0+4"
+ ],
+ "SXSearchFname": [
+  "clean",
+  "A3D4.O@0+22"
+ ],
+ "SXSetVector": [
+  "clean",
+  "A423.O@0+14"
+ ],
+ "SXStoLower": [
+  "nosymbol",
+  ""
+ ],
+ "SXStoUpper": [
+  "nosymbol",
+  ""
+ ],
+ "SXStoUpper2": [
+  "nosymbol",
+  ""
+ ],
+ "SXStrCmp": [
+  "clean",
+  "A406.O@0+20"
+ ],
+ "SXUnlockFSX": [
+  "clean",
+  "A42B.O@0+4"
+ ],
+ "SXValidScBar": [
+  "clean",
+  "A3AB.O@0+10"
+ ],
+ "SXVer": [
+  "implemented",
+  ""
+ ],
+ "TMActivate2": [
+  "clean",
+  "A465.O@0+10"
+ ],
+ "TMCacheFlush": [
+  "clean",
+  "A32E.O@0+10"
+ ],
+ "TMCacheOFF": [
+  "clean",
+  "A32D.O@0+10"
+ ],
+ "TMCacheON": [
+  "clean",
+  "A32C.O@0+14"
+ ],
+ "TMCalCOLine": [
+  "clean",
+  "A33A.O@0+18"
+ ],
+ "TMCalLine": [
+  "clean",
+  "A33C.O@0+22"
+ ],
+ "TMCalPoint2": [
+  "clean",
+  "A468.O@0+18"
+ ],
+ "TMCalSelPoint": [
+  "clean",
+  "A343.O@0+10"
+ ],
+ "TMCalText": [
+  "clean",
+  "A319.O@0+10"
+ ],
+ "TMCaret": [
+  "clean",
+  "A311.O@0+16"
+ ],
+ "TMChangeText": [
+  "clean",
+  "A30D.O@0+18"
+ ],
+ "TMCheckSel": [
+  "clean",
+  "A467.O@0+20"
+ ],
+ "TMClick": [
+  "clean",
+  "A31B.O@0+20"
+ ],
+ "TMCopy": [
+  "clean",
+  "A321.O@0+10"
+ ],
+ "TMCut": [
+  "clean",
+  "A320.O@0+10"
+ ],
+ "TMDeactivate2": [
+  "clean",
+  "A466.O@0+10"
+ ],
+ "TMDelete": [
+  "clean",
+  "A323.O@0+10"
+ ],
+ "TMDispose": [
+  "clean",
+  "A312.O@0+10"
+ ],
+ "TMDrawText2": [
+  "clean",
+  "A337.O@0+30"
+ ],
+ "TMEvent": [
+  "clean",
+  "A31C.O@0+14"
+ ],
+ "TMEventW": [
+  "clean",
+  "A46E.O@0+14"
+ ],
+ "TMFromScrap": [
+  "clean",
+  "A325.O@0+4"
+ ],
+ "TMGetDestOffset": [
+  "clean",
+  "A46C.O@0+14"
+ ],
+ "TMGetScrapLen": [
+  "clean",
+  "A328.O@0+4"
+ ],
+ "TMGetSelect": [
+  "clean",
+  "A46D.O@0+14"
+ ],
+ "TMGetText": [
+  "clean",
+  "A315.O@0+18"
+ ],
+ "TMHide": [
+  "clean",
+  "A330.O@0+10"
+ ],
+ "TMISZen": [
+  "clean",
+  "A46A.O@0+14"
+ ],
+ "TMIdle": [
+  "clean",
+  "A30E.O@0+10"
+ ],
+ "TMInit": [
+  "clean",
+  "A30A.O@0+4"
+ ],
+ "TMInsert": [
+  "clean",
+  "A324.O@0+18"
+ ],
+ "TMKey": [
+  "clean",
+  "A317.O@0+16"
+ ],
+ "TMKeyToAsk": [
+  "clean",
+  "A349.O@0+14"
+ ],
+ "TMLeftSel": [
+  "clean",
+  "A33D.O@0+10"
+ ],
+ "TMNew2": [
+  "clean",
+  "A401.O@0+30"
+ ],
+ "TMNextCode": [
+  "clean",
+  "A34A.O@0+20"
+ ],
+ "TMNextCodeIn": [
+  "clean",
+  "A460.O@0+16"
+ ],
+ "TMOffsetSel": [
+  "clean",
+  "A340.O@0+20"
+ ],
+ "TMOpen": [
+  "clean",
+  "A366.O@0+38"
+ ],
+ "TMPaste": [
+  "clean",
+  "A322.O@0+10"
+ ],
+ "TMPinScroll": [
+  "clean",
+  "A31A.O@0+10"
+ ],
+ "TMPointScroll": [
+  "clean",
+  "A347.O@0+18"
+ ],
+ "TMPointSel": [
+  "clean",
+  "A33F.O@0+22"
+ ],
+ "TMPointToLine": [
+  "clean",
+  "A341.O@0+20"
+ ],
+ "TMRightSel": [
+  "clean",
+  "A33E.O@0+10"
+ ],
+ "TMScrapHandle": [
+  "clean",
+  "A327.O@0+16"
+ ],
+ "TMScroll": [
+  "clean",
+  "A346.O@0+18"
+ ],
+ "TMSearchStrB": [
+  "clean",
+  "A334.O@0+36"
+ ],
+ "TMSearchStrF": [
+  "clean",
+  "A333.O@0+36"
+ ],
+ "TMSelHide": [
+  "clean",
+  "A332.O@0+10"
+ ],
+ "TMSelReverse": [
+  "clean",
+  "A462.O@0+18"
+ ],
+ "TMSelShow": [
+  "clean",
+  "A331.O@0+10"
+ ],
+ "TMSetDestOffset": [
+  "clean",
+  "A46B.O@0+18"
+ ],
+ "TMSetRect": [
+  "clean",
+  "A30C.O@0+18"
+ ],
+ "TMSetSelCal": [
+  "clean",
+  "A464.O@0+20"
+ ],
+ "TMSetSelect": [
+  "clean",
+  "A316.O@0+20"
+ ],
+ "TMSetText": [
+  "clean",
+  "A314.O@0+18"
+ ],
+ "TMSetTextH": [
+  "clean",
+  "A34B.O@0+18"
+ ],
+ "TMSetView": [
+  "clean",
+  "A345.O@0+14"
+ ],
+ "TMShow": [
+  "clean",
+  "A32F.O@0+10"
+ ],
+ "TMStr": [
+  "clean",
+  "A318.O@0+18"
+ ],
+ "TMStr2": [
+  "clean",
+  "A348.O@0+20"
+ ],
+ "TMTextBox2": [
+  "clean",
+  "A32B.O@0+26"
+ ],
+ "TMTextInWidth2": [
+  "clean",
+  "A335.O@0+38"
+ ],
+ "TMTextWidth2": [
+  "clean",
+  "A336.O@0+26"
+ ],
+ "TMTini": [
+  "clean",
+  "A463.O@0+4"
+ ],
+ "TMToScrap": [
+  "clean",
+  "A326.O@0+4"
+ ],
+ "TMUpDate": [
+  "clean",
+  "A313.O@0+14"
+ ],
+ "TMUpDate2": [
+  "clean",
+  "A338.O@0+14"
+ ],
+ "TMUpDate3": [
+  "clean",
+  "A339.O@0+14"
+ ],
+ "TMUpDateExist": [
+  "clean",
+  "A46F.O@0+16"
+ ],
+ "TSAdjustRect": [
+  "clean",
+  "A438.O@0+20"
+ ],
+ "TSAnswer": [
+  "clean",
+  "A417.O@0+10"
+ ],
+ "TSAnswer2": [
+  "clean",
+  "A43E.O@0+40"
+ ],
+ "TSBeginDrag": [
+  "clean",
+  "A38A.O@0+10"
+ ],
+ "TSBeginDrag2": [
+  "clean",
+  "A420.O@0+18"
+ ],
+ "TSCellToStr": [
+  "clean",
+  "A427.O@0+30"
+ ],
+ "TSChMod": [
+  "clean",
+  "A378.O@0+16"
+ ],
+ "TSClose": [
+  "clean",
+  "A368.O@0+10"
+ ],
+ "TSCommunicate": [
+  "implemented",
+  ""
+ ],
+ "TSCommunicateS": [
+  "abort",
+  "_TSSENDMES.O@88+32"
+ ],
+ "TSCopyH": [
+  "clean",
+  "A36A.O@0+14"
+ ],
+ "TSCopyP": [
+  "clean",
+  "A372.O@0+14"
+ ],
+ "TSCreate": [
+  "clean",
+  "A36D.O@0+16"
+ ],
+ "TSCreateISBadge": [
+  "clean",
+  "A408.O@0+20"
+ ],
+ "TSCreateISFile": [
+  "clean",
+  "A3BF.O@0+14"
+ ],
+ "TSCreateVoname": [
+  "clean",
+  "A37C.O@0+10"
+ ],
+ "TSCurResGet": [
+  "clean",
+  "A4A7.O@0+4"
+ ],
+ "TSCurResGet2": [
+  "clean",
+  "A4BA.O@0+10"
+ ],
+ "TSCurResSet": [
+  "clean",
+  "A4A9.O@0+14"
+ ],
+ "TSDeleteH": [
+  "clean",
+  "A36E.O@0+10"
+ ],
+ "TSDeleteP": [
+  "clean",
+  "A373.O@0+10"
+ ],
+ "TSDeleteVoname": [
+  "clean",
+  "A37B.O@0+10"
+ ],
+ "TSDriveCheck": [
+  "clean",
+  "A3F8.O@0+10"
+ ],
+ "TSDriveCheckAll": [
+  "clean",
+  "A3F7.O@0+10"
+ ],
+ "TSDrvctrl": [
+  "clean",
+  "A39D.O@0+16"
+ ],
+ "TSDrvctrl2": [
+  "clean",
+  "A39E.O@0+20"
+ ],
+ "TSEmptyTrash": [
+  "clean",
+  "A399.O@0+4"
+ ],
+ "TSEndDrag": [
+  "clean",
+  "A38C.O@0+10"
+ ],
+ "TSErrDialogN": [
+  "implemented",
+  ""
+ ],
+ "TSEventAvail": [
+  "implemented",
+  ""
+ ],
+ "TSExit": [
+  "nosymbol",
+  ""
+ ],
+ "TSFiles": [
+  "clean",
+  "A370.O@0+20"
+ ],
+ "TSFind": [
+  "clean",
+  "A4B9.O@0+18"
+ ],
+ "TSFindOwn": [
+  "clean",
+  "A3FE.O@0+4"
+ ],
+ "TSFindTskn": [
+  "clean",
+  "A3F4.O@0+16"
+ ],
+ "TSFock": [
+  "clean",
+  "A351.O@0+34"
+ ],
+ "TSFockB": [
+  "clean",
+  "A353.O@0+30"
+ ],
+ "TSFockCM": [
+  "clean",
+  "A40B.O@0+30"
+ ],
+ "TSFockIcon": [
+  "clean",
+  "A356.O@0+30"
+ ],
+ "TSFockMode": [
+  "clean",
+  "A42C.O@0+26"
+ ],
+ "TSFockSItem": [
+  "clean",
+  "A355.O@0+10"
+ ],
+ "TSGetCMDS": [
+  "clean",
+  "A40A.O@0+14"
+ ],
+ "TSGetDrag": [
+  "clean",
+  "A389.O@0+16"
+ ],
+ "TSGetDtopMode": [
+  "clean",
+  "A3FA.O@0+4"
+ ],
+ "TSGetEvent": [
+  "clean",
+  "A358.O@0+14"
+ ],
+ "TSGetGraphMode": [
+  "clean",
+  "A431.O@0+16"
+ ],
+ "TSGetID": [
+  "implemented",
+  ""
+ ],
+ "TSGetMes": [
+  "clean",
+  "A419.O@0+16"
+ ],
+ "TSGetOpen": [
+  "clean",
+  "A386.O@0+16"
+ ],
+ "TSGetScrap": [
+  "clean",
+  "A391.O@0+16"
+ ],
+ "TSGetStartMode": [
+  "clean",
+  "A364.O@0+4"
+ ],
+ "TSGetTdb": [
+  "implemented",
+  ""
+ ],
+ "TSGetWindowPos": [
+  "implemented",
+  ""
+ ],
+ "TSHdlToRsc": [
+  "clean",
+  "A4B1.O@0+12"
+ ],
+ "TSHideDrag": [
+  "clean",
+  "A38D.O@0+4"
+ ],
+ "TSISRecToExec": [
+  "clean",
+  "A3F9.O@0+18"
+ ],
+ "TSISRecToStr": [
+  "clean",
+  "A3BB.O@0+14"
+ ],
+ "TSInitCrtM": [
+  "clean",
+  "A34E.O@0+4"
+ ],
+ "TSInitTsk": [
+  "clean",
+  "A34C.O@0+46"
+ ],
+ "TSInitTsk2": [
+  "clean",
+  "A41A.O@0+48"
+ ],
+ "TSLastResGet": [
+  "clean",
+  "A4A8.O@0+4"
+ ],
+ "TSMakeEvent": [
+  "clean",
+  "A361.O@0+34"
+ ],
+ "TSMaxIDGet": [
+  "clean",
+  "A4B0.O@0+10"
+ ],
+ "TSMaxIDGet2": [
+  "clean",
+  "A4B8.O@0+14"
+ ],
+ "TSMaxIDGet3": [
+  "clean",
+  "A4BB.O@0+10"
+ ],
+ "TSMkDirH": [
+  "clean",
+  "A36B.O@0+10"
+ ],
+ "TSMkDirP": [
+  "clean",
+  "A375.O@0+10"
+ ],
+ "TSMoveH": [
+  "clean",
+  "A36C.O@0+14"
+ ],
+ "TSMoveP": [
+  "clean",
+  "A376.O@0+14"
+ ],
+ "TSNFiles": [
+  "clean",
+  "A371.O@0+20"
+ ],
+ "TSOpen": [
+  "clean",
+  "A367.O@0+16"
+ ],
+ "TSPostEventTsk": [
+  "clean",
+  "A35A.O@0+32"
+ ],
+ "TSPostEventTsk2": [
+  "clean",
+  "A415.O@0+36"
+ ],
+ "TSPostEventTsk3": [
+  "clean",
+  "A43B.O@0+40"
+ ],
+ "TSPutDrag": [
+  "clean",
+  "A388.O@0+14"
+ ],
+ "TSPutScrap": [
+  "clean",
+  "A390.O@0+14"
+ ],
+ "TSResClose": [
+  "clean",
+  "A4A2.O@0+10"
+ ],
+ "TSResDispose": [
+  "clean",
+  "A4A6.O@0+4"
+ ],
+ "TSResFileGet": [
+  "clean",
+  "A4BC.O@0+14"
+ ],
+ "TSResIDList": [
+  "clean",
+  "A4BF.O@0+20"
+ ],
+ "TSResLinkGet": [
+  "clean",
+  "A4B2.O@0+10"
+ ],
+ "TSResLoad": [
+  "clean",
+  "A4A5.O@0+4"
+ ],
+ "TSResNew": [
+  "clean",
+  "A4A0.O@0+6"
+ ],
+ "TSResOpen": [
+  "clean",
+  "A4A1.O@0+12"
+ ],
+ "TSResRemove": [
+  "clean",
+  "A4A4.O@0+4"
+ ],
+ "TSResRouteFind": [
+  "clean",
+  "A4BD.O@0+20"
+ ],
+ "TSResRouteGet": [
+  "clean",
+  "A4B4.O@0+10"
+ ],
+ "TSResRouteLink": [
+  "clean",
+  "A4B3.O@0+14"
+ ],
+ "TSResRouteUnLink": [
+  "clean",
+  "A4B7.O@0+4"
+ ],
+ "TSResSave": [
+  "clean",
+  "A4A3.O@0+10"
+ ],
+ "TSResTypeList": [
+  "clean",
+  "A4BE.O@0+18"
+ ],
+ "TSRmDirH": [
+  "clean",
+  "A369.O@0+10"
+ ],
+ "TSRmDirP": [
+  "clean",
+  "A374.O@0+10"
+ ],
+ "TSRscAdd": [
+  "clean",
+  "A4AA.O@0+24"
+ ],
+ "TSRscDetach": [
+  "clean",
+  "A4AF.O@0+10"
+ ],
+ "TSRscGet": [
+  "clean",
+  "A4AB.O@0+18"
+ ],
+ "TSRscGet2": [
+  "clean",
+  "A4B5.O@0+22"
+ ],
+ "TSRscGet3": [
+  "clean",
+  "A4B6.O@0+18"
+ ],
+ "TSRscRelease": [
+  "clean",
+  "A4AE.O@0+10"
+ ],
+ "TSRscRemove": [
+  "clean",
+  "A4AC.O@0+16"
+ ],
+ "TSSearchFile": [
+  "clean",
+  "A403.O@0+18"
+ ],
+ "TSSearchFile2": [
+  "clean",
+  "A402.O@0+30"
+ ],
+ "TSSearchFile3": [
+  "clean",
+  "A446.O@0+30"
+ ],
+ "TSSearchFileND": [
+  "clean",
+  "A381.O@0+18"
+ ],
+ "TSSearchOpen": [
+  "clean",
+  "A3FC.O@0+32"
+ ],
+ "TSSearchTrashfile": [
+  "clean",
+  "A398.O@0+10"
+ ],
+ "TSSearchTrashpath": [
+  "clean",
+  "A397.O@0+10"
+ ],
+ "TSSearchdpb": [
+  "clean",
+  "A39B.O@0+16"
+ ],
+ "TSSendMes": [
+  "implemented",
+  ""
+ ],
+ "TSSetDtopMode": [
+  "clean",
+  "A3FB.O@0+10"
+ ],
+ "TSSetGraphMode": [
+  "clean",
+  "A430.O@0+16"
+ ],
+ "TSSetStartMode": [
+  "clean",
+  "A365.O@0+10"
+ ],
+ "TSSetTdb": [
+  "clean",
+  "A35C.O@0+16"
+ ],
+ "TSShowDrag": [
+  "clean",
+  "A38E.O@0+4"
+ ],
+ "TSTakeParam": [
+  "implemented",
+  ""
+ ],
+ "TSTiniCrtM": [
+  "clean",
+  "A34F.O@0+10"
+ ],
+ "TSTiniTsk": [
+  "clean",
+  "A40D.O@0+4"
+ ],
+ "TSTrash": [
+  "clean",
+  "A36F.O@0+14"
+ ],
+ "TSTypeRemove": [
+  "clean",
+  "A4AD.O@0+10"
+ ],
+ "TSWhatFile": [
+  "clean",
+  "A379.O@0+14"
+ ],
+ "TSZeroDrag": [
+  "clean",
+  "A387.O@0+4"
+ ],
+ "TSZeroScrap": [
+  "clean",
+  "A38F.O@0+4"
+ ],
+ "WMActive": [
+  "clean",
+  "A20F.O@0+6"
+ ],
+ "WMAddRect": [
+  "clean",
+  "A218.O@0+10"
+ ],
+ "WMAddRgn": [
+  "clean",
+  "A219.O@0+10"
+ ],
+ "WMCarry": [
+  "clean",
+  "A200.O@0+14"
+ ],
+ "WMCarry2": [
+  "clean",
+  "A1FF.O@0+18"
+ ],
+ "WMCheckBox": [
+  "clean",
+  "A20A.O@0+20"
+ ],
+ "WMCheckCBox": [
+  "clean",
+  "A20B.O@0+14"
+ ],
+ "WMClose": [
+  "clean",
+  "A1FB.O@0+10"
+ ],
+ "WMDispose": [
+  "implemented",
+  ""
+ ],
+ "WMDrag": [
+  "clean",
+  "A205.O@0+18"
+ ],
+ "WMDragRgn": [
+  "clean",
+  "A225.O@0+26"
+ ],
+ "WMDrawGBox": [
+  "clean",
+  "A20C.O@0+10"
+ ],
+ "WMFind": [
+  "implemented",
+  ""
+ ],
+ "WMGScriptSet": [
+  "clean",
+  "A21C.O@0+10"
+ ],
+ "WMGetDTGS": [
+  "clean",
+  "A224.O@0+4"
+ ],
+ "WMGrow": [
+  "clean",
+  "A204.O@0+18"
+ ],
+ "WMHide": [
+  "clean",
+  "A208.O@0+10"
+ ],
+ "WMInit": [
+  "clean",
+  "A1F8.O@0+4"
+ ],
+ "WMMove": [
+  "clean",
+  "A202.O@0+20"
+ ],
+ "WMOpen": [
+  "implemented",
+  ""
+ ],
+ "WMOptionGet": [
+  "clean",
+  "A22C.O@0+10"
+ ],
+ "WMOptionSet": [
+  "clean",
+  "A22D.O@0+18"
+ ],
+ "WMPtInGBox": [
+  "clean",
+  "A22E.O@0+10"
+ ],
+ "WMRefer": [
+  "clean",
+  "A1FA.O@0+20"
+ ],
+ "WMSelect": [
+  "implemented",
+  ""
+ ],
+ "WMShine": [
+  "clean",
+  "A201.O@0+16"
+ ],
+ "WMShow": [
+  "implemented",
+  ""
+ ],
+ "WMShowHide": [
+  "clean",
+  "A209.O@0+16"
+ ],
+ "WMSize": [
+  "clean",
+  "A203.O@0+20"
+ ],
+ "WMSubRect": [
+  "clean",
+  "A21A.O@0+10"
+ ],
+ "WMSubRgn": [
+  "clean",
+  "A21B.O@0+10"
+ ],
+ "WMTIDGet": [
+  "clean",
+  "A221.O@0+4"
+ ],
+ "WMTIDSet": [
+  "clean",
+  "A220.O@0+10"
+ ],
+ "WMTitleGet": [
+  "clean",
+  "A21F.O@0+14"
+ ],
+ "WMTitleSet": [
+  "clean",
+  "A21E.O@0+14"
+ ],
+ "WMUpdate": [
+  "implemented",
+  ""
+ ],
+ "WMUpdtOver": [
+  "implemented",
+  ""
+ ],
+ "WMZoom": [
+  "clean",
+  "A206.O@0+20"
+ ],
+ "WSClose": [
+  "clean",
+  "A228.O@0+14"
+ ],
+ "WSDelist": [
+  "clean",
+  "A22B.O@0+14"
+ ],
+ "WSDispose": [
+  "clean",
+  "A229.O@0+14"
+ ],
+ "WSEnlist": [
+  "clean",
+  "A22A.O@0+14"
+ ],
+ "WSOpen": [
+  "clean",
+  "A227.O@0+24"
+ ]
+}
