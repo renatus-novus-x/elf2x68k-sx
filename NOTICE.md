@@ -50,7 +50,11 @@ repository.
   `sxabort.c`, `Makefile`, `fixsize.py`, `x68k-sx.ld`
 - `tools/` (resource tools and C-library/debug test programs),
   `tests/` (startup verification programs)
-- `samples/compat/` (XC compatibility shims), `samples/build_sample.sh`,
+- `samples/compat/` (XC compatibility shims; the music3 functions in
+  `sxcompat.c` are real implementations that drive the resident
+  OPMDRV3.X through IOCS $F0, replicating the XC library wrappers as
+  measured from the original binaries — see `docs/MUSIC-NOTES.md`),
+  `samples/build_sample.sh`,
   `samples/*.py` (inventory/survey/verification/disk-image tools)
 - `docs/*.md` (research notes), this file and the READMEs
 

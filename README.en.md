@@ -60,8 +60,11 @@ build script pad the image automatically (`fixsize.py`).
 - Launching elf2x68k binaries directly from DOS (FSX resident + COMMAND.X
   shell) currently fails during task adoption; launch from SX instead.
   This affects elf2x68k binaries in general, not only SX applications.
-- The alarm-clock sample uses stub shims for the commercial music3
-  library, so it displays the clock but plays no sound.
+- The alarm-clock sample's music3 linkage is fully implemented (all
+  13 functions drive the resident OPMDRV3.X through IOCS $F0). Sound
+  output is recording-verified at DOS level; only the actual alarm
+  sounding inside the SX context is unverified
+  (see `docs/MUSIC-NOTES.md`).
 
 ## Documentation
 
@@ -73,6 +76,7 @@ Detailed research notes (in Japanese) live in `docs/`:
 - `CLIB-NOTES.md` — C library behaviour in the SX task context
 - `DEBUG-NOTES.md` — debugger options (official SDB.X vs. ix68k MCP)
 - `BOOK-NOTES.md` — the two published SX-WINDOW books used as references
+- `MUSIC-NOTES.md` — the music3 library / OPMDRV3.X interface specification
 
 ## License and provenance
 

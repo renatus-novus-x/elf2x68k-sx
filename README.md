@@ -60,8 +60,10 @@ Makefile とサンプルビルドスクリプトは `fixsize.py` で自動調整
 - DOS から直接起動する経路 (FSX 常駐 + COMMAND.X シェル) では、
   elf2x68k 製バイナリ全般がタスク化で落下します。SX から起動して
   ください。SX アプリに限らない elf2x68k 全般の既存問題です。
-- 目覚まし時計サンプルは商用 music3 ライブラリをスタブで吸収して
-  いるため、時計は表示されますが音は出ません。
+- 目覚まし時計サンプルの music3 連携は全 13 関数を実装済みです
+  (常駐 OPMDRV3.X へ IOCS $F0 経由)。DOS レベルでは発音を録音で
+  確認済みですが、SX 文脈で実際にアラームが鳴る場面は未検証です
+  (詳細は `docs/MUSIC-NOTES.md`)。
 
 ## ドキュメント
 
@@ -73,6 +75,7 @@ Makefile とサンプルビルドスクリプトは `fixsize.py` で自動調整
 - `CLIB-NOTES.md` — SX タスク文脈での C ライブラリの挙動
 - `DEBUG-NOTES.md` — デバッガの検討 (純正 SDB.X と ix68k MCP)
 - `BOOK-NOTES.md` — 参照した SX-WINDOW 書籍 2 冊の調査
+- `MUSIC-NOTES.md` — music3 ライブラリと OPMDRV3.X のインターフェース仕様
 
 ## ライセンスと由来
 
