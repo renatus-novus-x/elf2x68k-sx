@@ -1,6 +1,6 @@
-# elf2x68k-sx
+[English](README.en.md) | [日本語](README.md)
 
-[日本語版 README](README.md)
+# elf2x68k-sx
 
 An SX-WINDOW development kit for the [elf2x68k](https://github.com/yunkya2/elf2x68k)
 cross toolchain. Build GUI applications for SX-WINDOW (Sharp's window system

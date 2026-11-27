@@ -1,6 +1,6 @@
-# elf2x68k-sx
+[English](README.en.md) | [日本語](README.md)
 
-[English README](README.en.md)
+# elf2x68k-sx
 
 [elf2x68k](https://github.com/yunkya2/elf2x68k) クロスツールチェーン用の
 SX-WINDOW 開発環境です。X68000 のウィンドウシステム SX-WINDOW
