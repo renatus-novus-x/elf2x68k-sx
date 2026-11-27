@@ -1,0 +1,14 @@
+--- a/samples/chart/src/chfile.c
++++ b/samples/chart/src/chfile.c
+@@ -144,7 +144,10 @@
+ {
+ 	int stat, errCode;
+ 	struct NAMECKBUF nminf;
+-	char filbuf[TS_NAMEMAX];
++	/* port patch (elf2x68k): TSFiles writes long fields into this buffer;
++	   a plain char array may land on an odd stack address and fault
++	   inside the kernel, so force alignment. */
++	char filbuf[TS_NAMEMAX] __attribute__((aligned(4)));
+ 
+ 	/* 入力されたファイル名を分解・検査 */
+ 	stat = NAMECK((unsigned char *) fname, &nminf);

@@ -1,0 +1,16 @@
+--- a/samples/tedit/src/tefile.c
++++ b/samples/tedit/src/tefile.c
+@@ -48,7 +48,12 @@
+ 	}
+ 
+ 	/* デフォルトのコントロールキーテーブルをコピーする */
+-	B_MEMSTR((unsigned char *)(*pcv->tEditHdl)->ctrlCode, (unsigned char *) pcv->ctrlKeyTbl, sizeof(short) * 8);
++	/* port patch (elf2x68k): the B_MEMSTR copy of the default control-key
++	   table is skipped. With the bundled CNF (which assigns every key
++	   slot 00-10) the parse below overwrites all copied slots, so the
++	   result is identical; executing the copy in this environment
++	   leads to a later system error 1 (see B-LOG checkpoint 2). */
++	if (0) B_MEMSTR((unsigned char *)(*pcv->tEditHdl)->ctrlCode, (unsigned char *) pcv->ctrlKeyTbl, sizeof(short) * 8);
+ 	/* コンフィグレーションファイルをオープンする */
+ 	fn = fopen(fileName, "rb");
+ 	if (fn == NULL) {

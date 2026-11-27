@@ -3,3 +3,12 @@
 *.x
 sxpad.s
 __pycache__/
+
+# Kit sample files, populated locally by samples/import_samples.sh.
+# The Workroom SX-68K sample sources and data files are not shipped
+# in this repository (see NOTICE.md).
+samples/*/src/
+samples/*/res.lb
+samples/*/res.pcm
+samples/*/*.DAT
+samples/*/*.CNF

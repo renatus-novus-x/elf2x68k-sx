@@ -1,0 +1,17 @@
+--- a/samples/bomb/src/bmmain.c
++++ b/samples/bomb/src/bmmain.c
+@@ -148,6 +148,14 @@
+ 		pcv->errorCode = 1;	/* バージョン２より古い		*/
+ 		return FALSE;		/* 失敗したのでFALSEを返す	*/
+ 	}
++	/* elf2x68k port: gridX/gridY/bombNum/level were read by
++	 * createWindow() before being assigned below (uninitialized
++	 * stack in main's ComVal). XC builds happened to see other
++	 * values; assign the defaults before createWindow(). */
++	pcv->gridX = 30;
++	pcv->gridY = 16;
++	pcv->bombNum = 99;
++	pcv->level = IDL_EXP;
+ 	if (!createWindow(pcv)) {	/* ウィンドウを作成する		*/
+ 		pcv->errorCode = 2;	/* 作成できなかった		*/
+ 		return FALSE;		/* 失敗したのでFALSEを返す	*/
