@@ -13,6 +13,8 @@ code and SX call wrappers — no native X68000 build tools required.
   `__MAINR.O`: Xcmdhead module header, task adoption via the (undocumented)
   $A41E call, heap/stack allocated through the SX Memory Manager, and
   argc/argv/environ construction, atexit and exit-time stdio flush.
+  Binaries can also be launched directly from a DOS shell; when the
+  kernel is not found they print an error and exit, like the original.
 - **651 SX call wrappers**: 23 hand-written (`sxglue.s`) plus 628 generated
   from a measured extraction of the original SXLIB.L wrapper code and
   **byte-verified** against it. The generated archive (`libsxglue.a`)
@@ -30,6 +32,9 @@ code and SX call wrappers — no native X68000 build tools required.
 ## Requirements
 
 - The elf2x68k cross toolchain (`m68k-xelf-gcc` etc.) on your `PATH`.
+  Host-side builds are verified on Ubuntu 24.04 LTS and on
+  Ubuntu 24.04 under WSL2 (the skeleton, all kit samples, and the
+  book samples build there).
 - Building the samples or applications additionally requires fetching
   `SXLIB.L` once for the wrapper generation: curl, and python3 with
   the lhafile module for the LZH extraction. The skeleton `make`
@@ -43,11 +48,14 @@ code and SX call wrappers — no native X68000 build tools required.
 The standard-window skeleton:
 
 ```sh
-make            # produces skeleton.x (15,668 bytes)
+make            # produces skeleton.x (15,772 bytes)
 ```
 
 This build is reproducible: a clean checkout produces a `skeleton.x`
-with md5 `2e0b321fa484ccf37ff4302cfeae8eb3`.
+with md5 `0518a2a4b18c7f8618b00566944d2778`.
+That value was verified with elf2x68k's GCC 13.5.0; a different GCC
+version generates different code and the md5 will not match (measured
+with GCC 13.4.0 under WSL).
 
 Generating the SX call wrappers (needed to build samples and
 applications):
@@ -72,10 +80,6 @@ applied by the import):
 samples/import_samples.sh /path/to/workroom-sx68k   # extracted kit tree
 samples/build_sample.sh eventwr   # produces samples/eventwr/eventwr.x
 ```
-
-The image size matters: the SX kernel rejects a task image whose
-(text+data+bss) % 8 == 4 during task adoption. The Makefile and the sample
-build script pad the image automatically (`fixsize.py`).
 
 ## Samples
 
@@ -160,12 +164,14 @@ resolution, see the [gallery](docs/GALLERY.md).
 
 ## Known limitations (measured, see docs/)
 
-- `system()` / spawn-family calls crash the whole SX session — do not use.
-- `clock()` always returns -1 in an SX task.
+- `system()` (with a command string) and the spawn family always fail
+  in SX because the child process is never executed (the same is true
+  in the original XC environment; they do not crash). `system(NULL)`
+  returns -1 with the libx68k fix in place.
+- `clock()` works inside an SX task when libx68k carries the `times()`
+  implementation (an approximation: per-process CPU time cannot be
+  measured, so elapsed time is used). Stock elf2x68k returns -1.
 - Environment variables are the SX task environment (essentially `path`).
-- Launching elf2x68k binaries directly from DOS (FSX resident + COMMAND.X
-  shell) currently fails during task adoption; launch from SX instead.
-  This affects elf2x68k binaries in general, not only SX applications.
 - The alarm-clock sample's music3 linkage is fully implemented (all
   13 functions drive the resident OPMDRV3.X through IOCS $F0). Sound
   output is recording-verified at DOS level, and the actual alarm
