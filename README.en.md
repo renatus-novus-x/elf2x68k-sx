@@ -1,8 +1,8 @@
+![elf2x68k-sx banner with overlapping SX-WINDOW-style windows](docs/social-preview.png)
+
 [English](README.en.md) | [日本語](README.md)
 
 # elf2x68k-sx
-
-![elf2x68k-sx banner with overlapping SX-WINDOW-style windows](docs/social-preview.png)
 
 An SX-WINDOW development kit for the [elf2x68k](https://github.com/yunkya2/elf2x68k)
 cross toolchain. Build GUI applications for SX-WINDOW (Sharp's window system
