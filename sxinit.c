@@ -5,6 +5,13 @@
  * __crt1_startup that cannot run in SX task context (crt1 bus-errors
  * there; see SXSTART-NOTES.md):
  *
+ *   - __ontime recorded from IOCS _ONTIME as the very first step,
+ *     exactly as __crt1_startup does before main: libx68k's times()
+ *     (and thus clock()) then measures from task start, matching
+ *     XC's startclock semantics.  Without this, times() falls back
+ *     to the first call as its start point.  __ontime is read by
+ *     times.c only (poll.c / sleep.c call _iocs_ontime() directly),
+ *     so recording it here changes nothing else.
  *   - __at_exit_init() + atexit(__FINI_SECTION__) + __INIT_SECTION__()
  *     (same order as crt1; __dosinit() is a no-op on Human68k 3.02 and
  *     is deliberately skipped -- it only hooks DOS vectors on DOS <= 2)
@@ -23,6 +30,10 @@
  */
 #include <stdlib.h>
 #include <string.h>
+#include <x68k/iocs.h>		/* struct iocs_time, _iocs_ontime() */
+
+/* from libx68k crt1.c: startup-time _ONTIME snapshot, read by times() */
+extern struct iocs_time __ontime;
 
 /* from sxglue.s */
 struct Task;
@@ -139,6 +150,9 @@ static int build_argv(void)
 void __sx_init0(void)
 {
 	int argc, ret;
+
+	/* task-start snapshot for times()/clock(), mirroring crt1 */
+	__ontime = _iocs_ontime();
 
 	TSGetTdb((struct Task *)sx_tdb, -1);
 	build_environ();

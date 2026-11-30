@@ -16,9 +16,17 @@
 |     arguments), A3 = task environment area (long size + strings).
 |     A0/A1 do NOT point at a DOS MCB / SXLIB globals for this
 |     layout (A1+20 dereference bus-errors), so they are not used.
-|   - Adoption success depends on the total image size:
-|     (text+data+bss) % 8 == 4 makes the kernel die during startup
-|     (bare desktop).  The Makefile pads .bss to keep it % 8 == 0.
+|   - Adoption does NOT depend on the total image size.  The B3-era
+|     rule "(text+data+bss) % 8 == 4 dies at adoption" was an
+|     artifact of this environment: x68k-sx.ld set __end with a
+|     symbol assignment "_end = ALIGN(0x8)", which does not extend
+|     the .bss section, so __end pointed 4 bytes past the loaded
+|     image exactly when the image end was % 8 == 4, and the BSS
+|     clear below wrote past the image into kernel memory.  The
+|     linker script now sets __end to the exact image end, and
+|     % 8 == 4 images run fine (verified 2026-11-28; see
+|     SXSTART-NOTES.md section 7.2, revised).  Genuine __MAINR
+|     builds (native XC / elf2x68k XC library) were never affected.
 |
 | Flow:
 |   [Xcmdhead 32B]["OBJR" header at entry-0x20.  EMPIRICAL: ShEV
@@ -76,8 +84,13 @@
 Xcmdhead:
 	.ascii	"OBJR"
 	.long	0
-	.long	0xa2
-	.long	0x478
+	.long	__sx_task_entry - Xcmdhead	| start address offset:
+	| offset from Xcmdhead to the task-side entry (the code after
+	| $A41E and its error block).  The genuine value 0xa2 is __MAINR's
+	| own layout constant (Xcmdhead at entry-0x20, task code at
+	| entry+0x82); copying it verbatim made SX start our task in the
+	| middle of the DOS dance (at the LOADEXEC argument pushes).
+	.long	0x478				| work size
 	.space	16, 0
 
 	.globl	_start
@@ -137,7 +150,24 @@ _start_1:
 	pea	buf
 	pea	buf
 	.word	0xa41e			| TSInitTsk family: adopt as task
+	| ==== console instance, adoption refused ====
+	| $A41E returns here in the DOS (console) context when no SX
+	| session is running (measured return value D0=$78, FSX resident
+	| but session-less): print the error and exit, exactly like
+	| __MAINR's __main, whose fall-through after $A41E is this same
+	| error block.  A task never falls through into this block: SX
+	| starts tasks at __sx_task_entry (the Xcmdhead start offset
+	| above), past the block -- again as in __main's layout.
+	pea	buf
+	.short	0xff09			| DOS _PRINT
+	addq.l	#4, %sp
+	pea	err_suffix
+	.short	0xff09			| DOS _PRINT
+	addq.l	#4, %sp
+	.short	0xff00			| DOS _EXIT
 	| ==== task instance (fresh image; kernel-set registers) ====
+	.globl	__sx_task_entry
+__sx_task_entry:
 	| ---- capture task-context command line / environment
 	move.l	%a2, __sx_task_cmdline
 	move.l	%a3, __sx_task_env
