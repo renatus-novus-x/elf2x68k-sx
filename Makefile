@@ -5,19 +5,16 @@ LDFLAGS = -nostartfiles -Wl,-T,x68k-sx.ld
 TARGET = skeleton.x
 OBJS = sxstart.o sxinit.o skeleton.o sxglue.o sxabort.o
 all: $(TARGET)
-# B3: the SX kernel dies during task adoption when the total image
-# size (text+data+bss in the .X header) is % 8 == 4.  Link, let
-# fixsize.py compute the .bss pad that brings the total to % 8 == 0,
-# and relink with it if needed (deterministic -> reproducible).
-$(TARGET): $(OBJS) fixsize.py
+# History: B3 measured "(text+data+bss) % 8 == 4 dies at adoption"
+# and this Makefile used fixsize.py to pad .bss to % 8 == 0.  The
+# rule was an artifact (2026-11-28): x68k-sx.ld's symbol-assignment
+# "_end = ALIGN(0x8)" left __end 4 bytes past the image end in
+# exactly the % 8 == 4 case, and sxstart's BSS clear overran into
+# kernel memory.  The linker script now sets __end to the exact
+# image end, so no size adjustment is needed (or wanted).
+# fixsize.py remains in the tree as a header-inspection utility.
+$(TARGET): $(OBJS)
 	$(CC) $(LDFLAGS) -o $@ $(OBJS)
-	@pad=$$(python3 fixsize.py $@); \
-	if [ "$$pad" != "0" ]; then \
-		printf '\t.bss\n\t.align\t4\n__sx_sizepad:\n\t.space\t%s\n' "$$pad" > sxpad.s; \
-		$(CC) $(CFLAGS) -c -o sxpad.o sxpad.s; \
-		$(CC) $(LDFLAGS) -o $@ $(OBJS) sxpad.o; \
-		python3 fixsize.py $@; \
-	fi
 %.o: %.c
 	$(CC) $(CFLAGS) -c -o $@ $<
 %.o: %.s

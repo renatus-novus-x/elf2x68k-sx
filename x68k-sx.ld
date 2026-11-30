@@ -71,7 +71,18 @@ SECTIONS
     *(.bss .bss.*)
     *(COMMON)
     *(.stack .stack.*)
-    _end =  ALIGN (0x8);
+    /* __end must be the EXACT end of the loaded image.  Do NOT write
+       "_end = ALIGN(0x8)" here: a symbol assignment does not advance
+       the location counter, so the .bss section (and the bss size in
+       the .X header) keeps the unaligned end while __end points up to
+       4 bytes past the image.  sxstart.s clears BSS over
+       [_edata, __end); with the overshoot, that clear writes past the
+       task image into adjacent kernel memory and startup dies
+       (the former "(text+data+bss) % 8 == 4" deaths -- the overshoot
+       occurs exactly when the natural image end is % 8 == 4, which
+       was the only nonzero residue reachable with 4-aligned
+       sections).  See SXSTART-NOTES.md section 7.2 (revised). */
+    _end = .;
     __end = _end;
     PROVIDE(end = .);
   }
