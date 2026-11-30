@@ -34,9 +34,10 @@ code and SX call wrappers — no native X68000 build tools required.
 ## Requirements
 
 - The elf2x68k cross toolchain (`m68k-xelf-gcc` etc.) on your `PATH`.
-  Host-side builds are verified on Ubuntu 24.04 LTS and on
-  Ubuntu 24.04 under WSL2 (the skeleton, all kit samples, and the
-  book samples build there).
+  Host-side builds are verified on Ubuntu 24.04 LTS, on
+  Ubuntu 24.04 under WSL2, and on macOS Sonoma (Intel Mac mini,
+  via the upstream Homebrew tap `brew install yunkya2/tap/elf2x68k`)
+  (the skeleton, all kit samples, and the book samples build there).
 - Building the samples or applications additionally requires fetching
   `SXLIB.L` once for the wrapper generation: curl, and python3 with
   the lhafile module for the LZH extraction. The skeleton `make`
@@ -57,7 +58,9 @@ This build is reproducible: a clean checkout produces a `skeleton.x`
 with md5 `0518a2a4b18c7f8618b00566944d2778`.
 That value was verified with elf2x68k's GCC 13.5.0; a different GCC
 version generates different code and the md5 will not match (measured
-with GCC 13.4.0 under WSL).
+with GCC 13.4.0 under WSL). The Homebrew build on macOS, although the
+same GCC version, also produced a different md5 due to toolchain
+composition differences (the size matches).
 
 Generating the SX call wrappers (needed to build samples and
 applications):
