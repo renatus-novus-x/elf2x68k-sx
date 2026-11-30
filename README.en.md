@@ -2,6 +2,8 @@
 
 # elf2x68k-sx
 
+![elf2x68k-sx banner with overlapping SX-WINDOW-style windows](docs/social-preview.png)
+
 An SX-WINDOW development kit for the [elf2x68k](https://github.com/yunkya2/elf2x68k)
 cross toolchain. Build GUI applications for SX-WINDOW (Sharp's window system
 for the X68000, running on Human68k) from a modern host, with a custom startup

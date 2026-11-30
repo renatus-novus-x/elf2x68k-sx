@@ -2,6 +2,8 @@
 
 # elf2x68k-sx
 
+![SX-WINDOW 風のウィンドウを重ねた elf2x68k-sx のバナー](docs/social-preview.png)
+
 [elf2x68k](https://github.com/yunkya2/elf2x68k) クロスツールチェーン用の
 SX-WINDOW 開発環境です。X68000 のウィンドウシステム SX-WINDOW
 (Human68k 上で動作) 向けの GUI アプリケーションを、自作の起動コードと
