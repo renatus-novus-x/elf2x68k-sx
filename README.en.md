@@ -15,8 +15,9 @@ code and SX call wrappers — no native X68000 build tools required.
   argc/argv/environ construction, atexit and exit-time stdio flush.
 - **651 SX call wrappers**: 23 hand-written (`sxglue.s`) plus 628 generated
   from a measured extraction of the original SXLIB.L wrapper code and
-  **byte-verified** against it (`libsxglue.a`, sources in
-  `samples/glue_parts/`).
+  **byte-verified** against it. The generated archive (`libsxglue.a`)
+  is not stored in this repository; it is generated from SXLIB.L at
+  build time (see *Build* below).
 - **Resource creation** without the official resource linker: an SX
   application writes its own `.LB` file through the Resource Manager
   (`tools/resmake.c`, consumer example `tools/respic.c`).
@@ -29,6 +30,10 @@ code and SX call wrappers — no native X68000 build tools required.
 ## Requirements
 
 - The elf2x68k cross toolchain (`m68k-xelf-gcc` etc.) on your `PATH`.
+- Building the samples or applications additionally requires fetching
+  `SXLIB.L` once for the wrapper generation: curl, and python3 with
+  the lhafile module for the LZH extraction. The skeleton `make`
+  does not need it.
 - To run the built applications: SX-WINDOW ver3.1 on an X68000 or an
   emulator. This repository does not contain SX-WINDOW itself or any part
   of the original development kit binaries (see *License and provenance*).
@@ -43,6 +48,20 @@ make            # produces skeleton.x (15,668 bytes)
 
 This build is reproducible: a clean checkout produces a `skeleton.x`
 with md5 `2e0b321fa484ccf37ff4302cfeae8eb3`.
+
+Generating the SX call wrappers (needed to build samples and
+applications):
+
+```sh
+samples/build_glue.sh   # fetches SXLIB.L and generates libsxglue.a
+```
+
+`SXLIB.L` is fetched from the Workroom SX-68K development kit
+archive (`SXWORK1.LZH`) publicly distributed by X68000 LIBRARY and
+verified by SHA-256. Neither the fetched kit files nor the
+generated archive are stored in this repository.
+`samples/build_sample.sh` runs this step automatically when the
+archive is missing.
 
 Kit samples (the sources are not included in this repository; first
 import them from your own extracted copy of Workroom SX-68K. This

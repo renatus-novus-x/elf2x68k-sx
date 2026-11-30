@@ -1,12 +1,14 @@
 #!/bin/bash
 # usage: build_sample.sh <sample-key>
-# Builds b/samples/<key>/src/*.c into b/samples/<key>/<key>.x using the
-# b/ SX environment (sxstart.s + sxinit.c + sxglue.s + libsxglue.a +
-# sxabort.c), generalizing b/build_app.sh to multiple app sources and
-# the extended glue. Size pad brute force identical to build_app.sh.
+# Builds samples/<key>/src/*.c into samples/<key>/<key>.x using this
+# repository's SX environment (sxstart.s + sxinit.c + sxglue.s +
+# libsxglue.a + sxabort.c). libsxglue.a is generated from SXLIB.L at
+# build time (samples/build_glue.sh) and is not stored in the
+# repository; it is generated here automatically if missing.
 set -e
 KEY=$1
 cd "$(dirname "$0")/.."
+[ -f libsxglue.a ] || samples/build_glue.sh
 CC=m68k-xelf-gcc
 CFLAGS="-Wall -O2 -g -finput-charset=cp932 -fexec-charset=cp932 -D_VARLEN=0 -Iinclude -I. -Isamples/compat -include samples/compat/compat.h -Wno-unused"
 SAMP=samples/$KEY

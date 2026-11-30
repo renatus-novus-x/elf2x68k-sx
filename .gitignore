@@ -12,3 +12,12 @@ samples/*/res.lb
 samples/*/res.pcm
 samples/*/*.DAT
 samples/*/*.CNF
+
+# SXLIB.L and everything generated from it are fetched / built
+# locally (samples/fetch_sxlib.sh, samples/build_glue.sh). The kit
+# binaries and their derivatives are not stored in this repository
+# (see NOTICE.md).
+/libsxglue.a
+/.sxkit/
+samples/glue_parts/*.s
+sxglue2.s

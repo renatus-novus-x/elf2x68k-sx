@@ -47,9 +47,15 @@ repository.
   (container format and extraction method: docs/SXCALL-NOTES.md §10;
   generators: `samples/sxlib.py`, `samples/gen_glue.py`,
   `samples/gen_archive.py`). Every generated wrapper was assembled and
-  byte-compared against the original. Regenerating them requires the
-  original `SXLIB.L`, which is not included; the generated sources and
-  the prebuilt archive are both shipped so that this is not necessary.
+  byte-compared against the original. **These files are not shipped in
+  this repository.** They are generated at build time:
+  `samples/fetch_sxlib.sh` downloads the kit's application disk
+  (`SXWORK1.LZH`) from the public X68000 LIBRARY archive
+  (http://retropc.net/x68000/software/sharp/workroom_sx68k/),
+  verifies its SHA-256 checksum (pinned in the script), and extracts
+  `SXLIB.L` into `.sxkit/`; `samples/build_glue.sh` then runs the
+  generators. The downloaded kit files and everything generated from
+  them are covered by `.gitignore`.
 
 ## Files original to this project
 
