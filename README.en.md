@@ -38,10 +38,11 @@ code and SX call wrappers — no native X68000 build tools required.
   Ubuntu 24.04 under WSL2, and on macOS Sonoma (Intel Mac mini,
   via the upstream Homebrew tap `brew install yunkya2/tap/elf2x68k`)
   (the skeleton, all kit samples, and the book samples build there).
-- Building the samples or applications additionally requires fetching
-  `SXLIB.L` once for the wrapper generation: curl, and python3 with
-  the lhafile module for the LZH extraction. The skeleton `make`
-  does not need it.
+- Building anything requires fetching the kit's skeleton and
+  headers once (`samples/fetch_sources.sh`: curl, patch, and
+  python3 with the lhafile module for the LZH extraction).
+  Building the samples or applications additionally requires
+  fetching `SXLIB.L` for the wrapper generation.
 - To run the built applications: SX-WINDOW ver3.1 on an X68000 or an
   emulator. This repository does not contain SX-WINDOW itself or any part
   of the original development kit binaries (see *License and provenance*).
@@ -51,8 +52,14 @@ code and SX call wrappers — no native X68000 build tools required.
 The standard-window skeleton:
 
 ```sh
+samples/fetch_sources.sh   # fetch the kit skeleton and headers (first time only)
 make            # produces skeleton.x (15,772 bytes)
 ```
+
+Like `SXLIB.L`, the skeleton and headers are fetched from the kit
+archives (`SXWORK1.LZH` / `SXWORK2.LZH`) publicly distributed by
+X68000 LIBRARY and verified by SHA-256; they are not stored in
+this repository.
 
 This build is reproducible: a clean checkout produces a `skeleton.x`
 with md5 `0518a2a4b18c7f8618b00566944d2778`.
