@@ -1,0 +1,91 @@
+name: toolchain-macos
+
+# One-time (per pinned elf2x68k version) builder of the macOS CI
+# toolchain. Builds elf2x68k from source on a macOS runner and
+# publishes the toolchain tree as an asset of the dedicated release
+# tagged "toolchain-macos-<version>", which ci/setup_toolchain.sh
+# downloads when the CI runs on macOS (the upstream elf2x68k
+# releases have no macOS binary, and the Homebrew build compiles
+# the whole toolchain from source). Manual only: re-run this
+# whenever the elf2x68k version pinned in ci/setup_toolchain.sh
+# changes, then update the SHA-256 recorded there.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  ELF2X68K_VERSION: "20261024"
+  TOOLCHAIN_TARBALL: elf2x68k-Darwin-arm64-20261024.tar.bz2
+  TOOLCHAIN_TAG: toolchain-macos-20261024
+
+jobs:
+  build:
+    runs-on: macos-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install build prerequisites
+        run: |
+          brew install wget texinfo make coreutils
+          echo "$(brew --prefix make)/libexec/gnubin" >> "$GITHUB_PATH"
+          echo "$(brew --prefix coreutils)/libexec/gnubin" >> "$GITHUB_PATH"
+          echo "$(brew --prefix texinfo)/bin" >> "$GITHUB_PATH"
+      - name: Clone elf2x68k
+        run: |
+          git clone --branch "$ELF2X68K_VERSION" \
+            https://github.com/yunkya2/elf2x68k.git "$HOME/elf2x68k-src"
+          git -C "$HOME/elf2x68k-src" rev-parse HEAD
+      - name: Build the toolchain into $HOME/m68k-xelf
+        run: |
+          cd "$HOME/elf2x68k-src"
+          INSTALL_DIR="$HOME/m68k-xelf" make all
+      - name: Smoke test the toolchain
+        run: |
+          export PATH="$HOME/m68k-xelf/bin:$PATH"
+          m68k-xelf-gcc --version
+          cd "$RUNNER_TEMP"
+          printf 'int main(void) { return 0; }\n' > hello.c
+          m68k-xelf-gcc hello.c -o hello.x
+          ls -l hello.x
+      - name: Package the toolchain tree
+        run: |
+          cd "$HOME"
+          tar -cjf "$TOOLCHAIN_TARBALL" m68k-xelf
+          shasum -a 256 "$TOOLCHAIN_TARBALL" \
+            | tee "$TOOLCHAIN_TARBALL.sha256"
+          ls -lh "$TOOLCHAIN_TARBALL"
+          cat "$TOOLCHAIN_TARBALL.sha256" >> "$GITHUB_STEP_SUMMARY"
+      - name: Publish (or refresh) the toolchain release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd "$HOME"
+          if gh release view "$TOOLCHAIN_TAG" \
+               --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload "$TOOLCHAIN_TAG" \
+              "$TOOLCHAIN_TARBALL" "$TOOLCHAIN_TARBALL.sha256" \
+              "$GITHUB_WORKSPACE/ci/macos-toolchain-SOURCES.md" \
+              --clobber --repo "$GITHUB_REPOSITORY"
+          else
+            gh release create "$TOOLCHAIN_TAG" \
+              --repo "$GITHUB_REPOSITORY" --prerelease \
+              --title "macOS CI toolchain (elf2x68k $ELF2X68K_VERSION)" \
+              --notes-file "$GITHUB_WORKSPACE/ci/macos-toolchain-SOURCES.md" \
+              "$TOOLCHAIN_TARBALL" "$TOOLCHAIN_TARBALL.sha256" \
+              "$GITHUB_WORKSPACE/ci/macos-toolchain-SOURCES.md"
+          fi
+          gh release view "$TOOLCHAIN_TAG" --repo "$GITHUB_REPOSITORY" \
+            --json tagName,url,assets \
+            --jq '{tag: .tagName, url: .url, assets: [.assets[].name]}'
+      - name: Keep the tarball as a workflow artifact (backup)
+        if: always()
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: macos-toolchain
+          path: |
+            ~/elf2x68k-Darwin-arm64-20261024.tar.bz2
+            ~/elf2x68k-Darwin-arm64-20261024.tar.bz2.sha256
+          if-no-files-found: warn
