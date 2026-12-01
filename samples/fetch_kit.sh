@@ -15,12 +15,17 @@
 # File names inside the archives are CP932 bytes; they are written
 # to disk as-is (the import script locates samples by their .C file
 # sets and decodes names itself), mirroring a locally extracted kit.
+# On macOS, whose filesystem requires UTF-8 file names, the names
+# are decoded from CP932 to UTF-8 instead; the import script does
+# not depend on how the Japanese names were decoded.
 #
 # Requirements: curl, sha256sum, python3 with the lhafile module.
 set -e
 SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
 REPO_ROOT=$(dirname -- "$SCRIPT_DIR")
 DEST=${1:-$REPO_ROOT/.sxkit/kit}
+NAME_MODE=raw
+[ "$(uname -s)" = "Darwin" ] && NAME_MODE=utf8
 BASE=http://retropc.net/x68000/software/sharp/workroom_sx68k
 mkdir -p "$DEST/.archives"
 for n in 1 2 3; do
@@ -36,7 +41,7 @@ for n in 1 2 3; do
   fi
   echo "$SHA256  $ARC" | sha256sum -c -
   mkdir -p "$DEST/work$n"
-  ${PYTHON:-python3} - "$DEST" "$ARC" "work$n" <<'EOF'
+  ${PYTHON:-python3} - "$DEST" "$ARC" "work$n" "$NAME_MODE" <<'EOF'
 import os
 import sys
 
@@ -45,16 +50,29 @@ try:
 except ImportError:
     sys.exit('lhafile is required to extract the LZH archives '
              '(pip install lhafile)')
-dest, arc, sub = (os.fsencode(sys.argv[1]), sys.argv[2],
-                  os.fsencode(sys.argv[3]))
+utf8 = len(sys.argv) > 4 and sys.argv[4] == 'utf8'
+if utf8:
+    dest, sub = sys.argv[1], sys.argv[3]
+else:
+    dest, sub = os.fsencode(sys.argv[1]), os.fsencode(sys.argv[3])
+arc = sys.argv[2]
 lf = lhafile.LhaFile(arc)
 for name in lf.namelist():
     # lhafile decodes the CP932 name bytes as latin-1; encoding back
-    # recovers the original bytes, which are used as the on-disk
-    # name unchanged.
+    # recovers the original bytes. In raw mode they are used as the
+    # on-disk name unchanged; in utf8 mode (macOS) they are decoded
+    # from CP932 to a str, which the filesystem accepts.
     raw = name.encode('latin-1')
-    parts = [p for p in raw.replace(b'\\', b'/').split(b'/')
-             if p and p not in (b'.', b'..')]
+    if utf8:
+        # Decode before splitting: a CP932 trail byte can be 0x5C
+        # ('\'), so splitting the raw bytes first would corrupt
+        # characters such as the one ending the figure sample's
+        # directory name.
+        parts = [p for p in raw.decode('cp932').replace('\\', '/')
+                 .split('/') if p and p not in ('.', '..')]
+    else:
+        parts = [p for p in raw.replace(b'\\', b'/').split(b'/')
+                 if p and p not in (b'.', b'..')]
     if not parts:
         continue
     out = os.path.join(dest, sub, *parts)
@@ -64,7 +82,7 @@ for name in lf.namelist():
     os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(out, 'wb') as f:
         f.write(lf.read(name))
-print('extracted %s -> %s' % (arc, os.path.join(dest, sub).decode()))
+print('extracted %s -> %s' % (arc, os.path.join(sys.argv[1], sys.argv[3])))
 EOF
 done
 echo "kit tree ready: $DEST (work1, work2, work3)"
