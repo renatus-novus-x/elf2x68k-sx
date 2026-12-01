@@ -68,7 +68,8 @@ repository.
   OPMDRV3.X through IOCS $F0, replicating the XC library wrappers as
   measured from the original binaries — see `docs/MUSIC-NOTES.md`),
   `samples/build_sample.sh`, `samples/import_samples.sh`,
-  `samples/*.py` (inventory/survey/verification/disk-image tools)
+  `samples/*.py` (SXLIB extraction/generation/verification,
+  disk-image and resource tools)
 - `docs/*.md` (research notes), this file and the READMEs
 
 ## Copyright
