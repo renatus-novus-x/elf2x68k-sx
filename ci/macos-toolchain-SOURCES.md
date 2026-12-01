@@ -1,12 +1,16 @@
-# macOS CI toolchain (elf2x68k 20261024, arm64)
+# macOS CI toolchain (elf2x68k 20261024)
 
-This release is **not** a release of elf2x68k-sx itself. It holds a
-prebuilt macOS (Apple Silicon, arm64) build of the
+This release is **not** a release of elf2x68k-sx itself. It holds
+prebuilt macOS builds of the
 [elf2x68k](https://github.com/yunkya2/elf2x68k) cross toolchain,
-built from source on a GitHub Actions macOS runner by
-`.github/workflows/toolchain-macos.yml` in this repository, solely so
-that the macOS CI of this repository can install the toolchain in
-minutes instead of building it from source on every run. The
+for Apple Silicon (arm64) and for Intel (x86_64), built from source
+with the same procedure: the arm64 build on a GitHub Actions macOS
+runner by `.github/workflows/toolchain-macos.yml` in this
+repository, the x86_64 build on an Intel Mac mini (macOS Sonoma
+14.8.7) on 2026-12-02. They exist so that the macOS CI of this
+repository can install the toolchain in minutes instead of building
+it from source on every run, and so that the same prebuilt
+toolchain can be installed directly on either kind of Mac. The
 official elf2x68k releases ship Linux and MINGW64 binaries only; for
 interactive use on macOS, the upstream Homebrew tap
 (`brew install yunkya2/tap/elf2x68k`) remains the supported route.
@@ -17,8 +21,10 @@ interactive use on macOS, the upstream Homebrew tap
   `91f902a17b1c85b0a439dcd533bb530916bb548e`
   (https://github.com/yunkya2/elf2x68k/tree/20261024), built with its
   own build scripts (`make all`) into the prefix `$HOME/m68k-xelf`
-  on the runner. The tarball contains the resulting `m68k-xelf`
-  tree, mirroring the layout of the upstream release tarballs.
+  on the build machine. Each tarball contains the resulting
+  `m68k-xelf` tree, mirroring the layout of the upstream release
+  tarballs; the two archives differ only in the host architecture
+  of the binaries inside.
 - This archive contains **no XC libraries and no SX-WINDOW kit
   material**. The XC environment is prepared at CI time by the
   toolchain's own `install-xclib.sh`, exactly as with the upstream

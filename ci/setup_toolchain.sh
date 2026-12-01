@@ -12,18 +12,24 @@
 #
 # On macOS the upstream elf2x68k releases have no binary to
 # download, so a toolchain prebuilt in this repository is used
-# instead (the release tagged toolchain-macos-<version>, built by
-# .github/workflows/toolchain-macos.yml; see
-# ci/macos-toolchain-SOURCES.md for its provenance and licenses).
+# instead (the release tagged toolchain-macos-<version>; the arm64
+# build comes from .github/workflows/toolchain-macos.yml, the
+# x86_64 build from the same procedure run on an Intel Mac; see
+# ci/macos-toolchain-SOURCES.md for provenance and licenses).
 set -e
 WORK=$1
 [ -n "$WORK" ] || { echo "usage: $0 <work-dir>" >&2; exit 2; }
 mkdir -p "$WORK"
 ELF2X68K_VERSION=20261024
 if [ "$(uname -s)" = "Darwin" ]; then
-  TARBALL=elf2x68k-Darwin-arm64-$ELF2X68K_VERSION.tar.bz2
+  if [ "$(uname -m)" = "x86_64" ]; then
+    TARBALL=elf2x68k-Darwin-x86_64-$ELF2X68K_VERSION.tar.bz2
+    SHA256=d8343283fba725fe83344cac93790862f2542a0838d77ca6bb810696e2ea5ccf
+  else
+    TARBALL=elf2x68k-Darwin-arm64-$ELF2X68K_VERSION.tar.bz2
+    SHA256=cd5f93aa8402d6dc81103d69032402d5528de30fd2be8ccffa3cf209ed9b2116
+  fi
   URL=https://github.com/renatus-novus-x/elf2x68k-sx/releases/download/toolchain-macos-$ELF2X68K_VERSION/$TARBALL
-  SHA256=cd5f93aa8402d6dc81103d69032402d5528de30fd2be8ccffa3cf209ed9b2116
 else
   TARBALL=elf2x68k-Linux-$ELF2X68K_VERSION.tar.bz2
   URL=https://github.com/yunkya2/elf2x68k/releases/download/$ELF2X68K_VERSION/$TARBALL

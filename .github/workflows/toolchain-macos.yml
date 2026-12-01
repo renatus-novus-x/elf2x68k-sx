@@ -9,6 +9,14 @@ name: toolchain-macos
 # the whole toolchain from source). Manual only: re-run this
 # whenever the elf2x68k version pinned in ci/setup_toolchain.sh
 # changes, then update the SHA-256 recorded there.
+#
+# This workflow builds the arm64 asset (the CI runners are Apple
+# Silicon). The same release also carries an x86_64 asset, built
+# with the identical procedure on an Intel Mac (GitHub's free
+# runners no longer include Intel macOS); when the pinned version
+# changes, that build has to be redone on an Intel Mac as well and
+# its SHA-256 in ci/setup_toolchain.sh updated too. See
+# ci/macos-toolchain-SOURCES.md.
 on:
   workflow_dispatch:
 
