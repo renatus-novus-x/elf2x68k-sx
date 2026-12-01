@@ -1,0 +1,36 @@
+name: wsl
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Install WSL with Ubuntu-24.04
+        uses: Ubuntu/WSL/.github/actions/wsl-install@main
+        with:
+          distro: Ubuntu-24.04
+      - name: Check out the repository into WSL
+        uses: Ubuntu/WSL/.github/actions/wsl-checkout@main
+        with:
+          distro: Ubuntu-24.04
+          working-dir: '~/elf2x68k-sx'
+      - name: Install packages in WSL
+        uses: Ubuntu/WSL/.github/actions/wsl-bash@main
+        with:
+          distro: Ubuntu-24.04
+          working-dir: '~/elf2x68k-sx'
+          exec: |
+            export DEBIAN_FRONTEND=noninteractive
+            apt-get update
+            apt-get install -y wget curl bzip2 patch python3-pip make gcc python3
+      - name: Build the skeleton and all kit samples (Newlib and XC)
+        uses: Ubuntu/WSL/.github/actions/wsl-bash@main
+        with:
+          distro: Ubuntu-24.04
+          working-dir: '~/elf2x68k-sx'
+          exec: ci/build_all.sh ~/sxci
