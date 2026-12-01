@@ -40,8 +40,8 @@ X68000 ネイティブのビルドツールは不要です。
   ホスト側のビルドは Ubuntu 24.04 LTS、WSL2 上の Ubuntu 24.04、
   macOS Sonoma (Intel Mac mini、上流の Homebrew tap
   `brew install yunkya2/tap/elf2x68k`) で動作確認しています
-  (スケルトン、キットサンプル全件、書籍サンプル全件が
-  ビルドできます)。
+  (スケルトン、キットサンプル全件、『SX-WINDOW ver.3.1
+  開発キット』付属 FD の書籍サンプル全5件がビルドできます)。
 - ビルドには、初回のみ、キットのスケルトンとヘッダの取得が必要です
   (`samples/fetch_sources.sh`。curl、patch と、LZH 展開のための
   python3 + lhafile モジュールを使います)。サンプルやアプリの

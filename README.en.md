@@ -41,7 +41,9 @@ code and SX call wrappers — no native X68000 build tools required.
   Host-side builds are verified on Ubuntu 24.04 LTS, on
   Ubuntu 24.04 under WSL2, and on macOS Sonoma (Intel Mac mini,
   via the upstream Homebrew tap `brew install yunkya2/tap/elf2x68k`)
-  (the skeleton, all kit samples, and the book samples build there).
+  (the skeleton, all kit samples, and all five book samples from
+  the floppy disk bundled with the book *SX-WINDOW ver.3.1
+  Development Kit* build there).
 - Building anything requires fetching the kit's skeleton and
   headers once (`samples/fetch_sources.sh`: curl, patch, and
   python3 with the lhafile module for the LZH extraction).
