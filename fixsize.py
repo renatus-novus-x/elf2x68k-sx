@@ -1,15 +1,23 @@
 #!/usr/bin/env python3
-"""Check the SX adoption size rule on a linked .X file (B3).
+"""Inspect the header sizes of a linked .X file.
 
-The SX kernel dies during $A41E task adoption when the total image
-size (text+data+bss from the .X header) is % 8 == 4.  Verified
-builds use % 8 == 0, so this script drives the size to % 8 == 0:
+Reads the .X header, prints text/data/bss, their total and
+total % 8 as diagnostics on stderr, and prints on stdout only
+the .bss pad size that would bring the total to % 8 == 0
+(exit 0 when that pad is 0, 1 otherwise).
 
-  - if total % 8 == 0: print "0", exit 0 (nothing to do)
-  - else: print the .bss pad size that makes it % 8 == 0, exit 1
-
-Diagnostics go to stderr; stdout carries only the pad size so the
-Makefile can consume it.
+History: this was the driver of the Makefile's former size
+auto-adjustment, against a supposed SX adoption size rule
+("the SX kernel dies during $A41E task adoption when the total
+image size is % 8 == 4").  The rule turned out to be an
+artifact of our own linker script: x68k-sx.ld set __end with
+the symbol assignment "_end = ALIGN(0x8)", which does not
+advance the location counter, so __end pointed 4 bytes past
+the image end exactly when the total was % 8 == 4, and
+sxstart's BSS clear overran into kernel memory.  The linker
+script now sets "_end = .;", the auto-adjustment is gone, and
+this script remains only as a header-inspection utility
+(SXSTART-NOTES.md sec. 7.2).
 """
 import struct
 import sys
