@@ -42,6 +42,10 @@ X68000 ネイティブのビルドツールは不要です。
   `brew install yunkya2/tap/elf2x68k`) で動作確認しています
   (スケルトン、キットサンプル全件、『SX-WINDOW ver.3.1
   開発キット』付属 FD の書籍サンプル全5件がビルドできます)。
+  既定のビルド経路 (XC ライブラリ) には、ツールチェーンのコピーへ
+  上流の `install-xclib.sh` を適用した XC 環境が別途必要です
+  (「ビルド経路の使い分け」参照)。Newlib 経路は素のツールチェーンで
+  ビルドできます。
 - ビルドには、初回のみ、キットのスケルトンとヘッダの取得が必要です
   (`samples/fetch_sources.sh`。curl、patch と、LZH 展開のための
   python3 + lhafile モジュールを使います)。サンプルやアプリの
@@ -53,26 +57,35 @@ X68000 ネイティブのビルドツールは不要です。
 
 ## ビルド
 
-標準ウィンドウのスケルトン:
+標準ウィンドウのスケルトン (既定の XC ライブラリ経路):
 
 ```sh
 samples/fetch_sources.sh   # キットのスケルトンとヘッダを取得 (初回のみ)
-make            # skeleton.x (15,772 バイト) が生成される
+./build.sh          # skeleton-xc.x (7,816 バイト) が生成される
 ```
+
+`./build.sh` は既定の経路への薄い入口で、実体は
+`samples/build_skeleton_xc.sh` です。Newlib 経路は
+`./build.sh newlib` (実体はトップレベルの Makefile) で、
+`skeleton.x` (15,772 バイト) が生成されます。どちらの経路を
+いつ使うかは「ビルド経路の使い分け」を参照してください。
 
 スケルトンとヘッダも `SXLIB.L` と同様に、X68000 LIBRARY で
 無償公開されているキットのアーカイブ (`SXWORK1.LZH` /
 `SXWORK2.LZH`) から SHA-256 で照合して取得し、リポジトリには
 含めません。
 
-このビルドは再現性があり、クリーンなチェックアウトから生成した
-`skeleton.x` の md5 は `0518a2a4b18c7f8618b00566944d2778` です。
-ただしこの値は elf2x68k の GCC 13.5.0 での確認値で、GCC の版数が
+どちらのビルドも再現性があります。クリーンなチェックアウトから
+生成した `skeleton-xc.x` の md5 は `8fbd710c06bf14f1ce6e22c14c3eb7d6`
+(Ubuntu、WSL、macOS の CI で一致を確認)、`skeleton.x` の md5 は
+`0518a2a4b18c7f8618b00566944d2778` です。
+ただしこれらの値は elf2x68k の GCC 13.5.0 での確認値で、GCC の版数が
 違うと生成コードが変わり md5 は一致しません (WSL の GCC 13.4.0 で
 実測)。macOS の Homebrew 版では版数が同じでもツールチェインの
-構成差で md5 は一致しませんでした (サイズは一致)。
+構成差で `skeleton.x` の md5 は一致しませんでした (サイズは一致)。
 
-SX コールラッパの生成 (サンプルやアプリのビルドに必要です):
+SX コールラッパの生成 (Newlib 経路でサンプルやアプリをビルド
+するために必要です。XC ライブラリ経路では不要です):
 
 ```sh
 samples/build_glue.sh   # SXLIB.L を取得し libsxglue.a を生成
@@ -103,8 +116,31 @@ samples/build_sxglue2.sh   # sxglue2.s を生成しバイト一致を検証
 
 ```sh
 samples/import_samples.sh   # キットを取得して取り込む
-samples/build_sample.sh eventwr   # samples/eventwr/eventwr.x が生成される
+samples/build_sample_xc.sh eventwr   # 既定の経路。samples/eventwr/eventwr-xc.x が生成される
+samples/build_sample.sh eventwr      # Newlib 経路。samples/eventwr/eventwr.x が生成される
 ```
+
+## ビルド経路の使い分け
+
+本リポジトリには、elf2x68k を使う 2 経路と純正環境の、
+計 3 つのビルド経路があります。目的によって使い分けてください。
+
+- **環境2: elf2x68k + XC ライブラリ (既定)** — 成果物のビルドには
+  この経路を使います。純正 XC の C ライブラリでリンクするため
+  挙動が純正に近く、生成物も最小です。入口は `./build.sh` と
+  `samples/build_sample_xc.sh` です。
+- **環境3: 純正 XC** — X68000 実機またはエミュレータの中で
+  純正開発環境 (XC 2.1) でビルドする経路です。挙動の真値の
+  確認にはこの経路を使います (この経路のスクリプトは本リポジトリ
+  には含まれません)。
+- **環境1: elf2x68k + Newlib / libx68k** — C ライブラリ内部に
+  手を入れる仕事にはこの経路を使います。libx68k や Newlib の
+  不具合を直したり挙動を変えたりできるのは、この経路だけです。
+  入口は `make` (`./build.sh newlib`) と `samples/build_sample.sh`
+  です。
+
+キットサンプル全 34 件と書籍サンプル全 5 件では、環境1と環境2の
+生成物の画面表示が一致することを確認しています。
 
 ## サンプル
 
@@ -191,10 +227,12 @@ SX-WINDOW ver3.1 上で起動した画面です (ウィンドウ部分のみ切�
 
 - `system()` (文字列) と spawn 系は、SX では子プロセスが実行されない
   ため常時失敗します (純正 XC 環境でも同じ性質です。落下はしません)。
-  `system(NULL)` は libx68k 側の修正により -1 を返すようになりました。
-- `clock()` は、libx68k に `times()` を実装した環境では SX タスク内
-  でも動作します (CPU 時間の内訳は測れないため、経過時間で代用する
-  近似です)。標準の elf2x68k では -1 を返します。
+  `system(NULL)` はどちらの経路でも -1 を返します (環境1では
+  libx68k 側の修正によるものです)。
+- 環境1の `clock()` は、libx68k に `times()` を実装した環境では
+  SX タスク内でも動作します (CPU 時間の内訳は測れないため、
+  経過時間で代用する近似です)。標準の elf2x68k の libx68k では
+  -1 を返します。環境2の `clock()` は純正 XC の実装です。
 - 環境変数は SX のタスク環境 (実質 `path` のみ) が前提です。
 - 目覚まし時計サンプルの music3 連携は全 13 関数を実装済みです
   (常駐 OPMDRV3.X へ IOCS $F0 経由)。DOS レベルでは発音を録音で

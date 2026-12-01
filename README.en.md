@@ -44,6 +44,10 @@ code and SX call wrappers — no native X68000 build tools required.
   (the skeleton, all kit samples, and all five book samples from
   the floppy disk bundled with the book *SX-WINDOW ver.3.1
   Development Kit* build there).
+  The default build route (the XC libraries) additionally needs an
+  XC environment: a copy of the toolchain with upstream's
+  `install-xclib.sh` applied (see *Choosing a build route*). The
+  Newlib route builds with the stock toolchain.
 - Building anything requires fetching the kit's skeleton and
   headers once (`samples/fetch_sources.sh`: curl, patch, and
   python3 with the lhafile module for the LZH extraction).
@@ -55,28 +59,37 @@ code and SX call wrappers — no native X68000 build tools required.
 
 ## Build
 
-The standard-window skeleton:
+The standard-window skeleton (the default XC-library route):
 
 ```sh
 samples/fetch_sources.sh   # fetch the kit skeleton and headers (first time only)
-make            # produces skeleton.x (15,772 bytes)
+./build.sh          # produces skeleton-xc.x (7,816 bytes)
 ```
+
+`./build.sh` is a thin wrapper for the default route; the actual
+build is `samples/build_skeleton_xc.sh`. The Newlib route is
+`./build.sh newlib` (the top-level Makefile), which produces
+`skeleton.x` (15,772 bytes). See *Choosing a build route* for
+which route to use when.
 
 Like `SXLIB.L`, the skeleton and headers are fetched from the kit
 archives (`SXWORK1.LZH` / `SXWORK2.LZH`) publicly distributed by
 X68000 LIBRARY and verified by SHA-256; they are not stored in
 this repository.
 
-This build is reproducible: a clean checkout produces a `skeleton.x`
-with md5 `0518a2a4b18c7f8618b00566944d2778`.
-That value was verified with elf2x68k's GCC 13.5.0; a different GCC
+Both builds are reproducible: a clean checkout produces a
+`skeleton-xc.x` with md5 `8fbd710c06bf14f1ce6e22c14c3eb7d6`
+(verified identical in the Ubuntu, WSL, and macOS CI) and a
+`skeleton.x` with md5 `0518a2a4b18c7f8618b00566944d2778`.
+Those values were verified with elf2x68k's GCC 13.5.0; a different GCC
 version generates different code and the md5 will not match (measured
 with GCC 13.4.0 under WSL). The Homebrew build on macOS, although the
-same GCC version, also produced a different md5 due to toolchain
-composition differences (the size matches).
+same GCC version, also produced a different md5 for `skeleton.x` due
+to toolchain composition differences (the size matches).
 
 Generating the SX call wrappers (needed to build samples and
-applications):
+applications on the Newlib route; not needed on the XC-library
+route):
 
 ```sh
 samples/build_glue.sh   # fetches SXLIB.L and generates libsxglue.a
@@ -109,8 +122,32 @@ instead. This project's porting patches ship as diffs in
 
 ```sh
 samples/import_samples.sh   # fetch the kit and import the samples
-samples/build_sample.sh eventwr   # produces samples/eventwr/eventwr.x
+samples/build_sample_xc.sh eventwr   # the default route; produces samples/eventwr/eventwr-xc.x
+samples/build_sample.sh eventwr      # the Newlib route; produces samples/eventwr/eventwr.x
 ```
+
+## Choosing a build route
+
+This repository has three build routes: two using elf2x68k, and
+the original environment. Pick by purpose.
+
+- **Route 2: elf2x68k + XC libraries (default)** — use this route
+  for deliverables. It links against the original XC C library, so
+  behavior stays close to the original and the output is the
+  smallest. Entry points: `./build.sh` and
+  `samples/build_sample_xc.sh`.
+- **Route 3: original XC** — building with the original
+  development environment (XC 2.1) on an X68000 or an emulator.
+  Use this route to check ground truth (no scripts for it are
+  included in this repository).
+- **Route 1: elf2x68k + Newlib / libx68k** — use this route for
+  work inside the C library. It is the only route where libx68k
+  or Newlib bugs can be fixed or their behavior changed. Entry
+  points: `make` (`./build.sh newlib`) and
+  `samples/build_sample.sh`.
+
+For all 34 kit samples and all five book samples, the route 1 and
+route 2 outputs were verified to display identical screens.
 
 ## Samples
 
@@ -198,10 +235,12 @@ resolution, see the [gallery](docs/GALLERY.md).
 - `system()` (with a command string) and the spawn family always fail
   in SX because the child process is never executed (the same is true
   in the original XC environment; they do not crash). `system(NULL)`
-  returns -1 with the libx68k fix in place.
-- `clock()` works inside an SX task when libx68k carries the `times()`
-  implementation (an approximation: per-process CPU time cannot be
-  measured, so elapsed time is used). Stock elf2x68k returns -1.
+  returns -1 on both routes (on route 1, thanks to the libx68k fix).
+- On route 1, `clock()` works inside an SX task when libx68k
+  carries the `times()` implementation (an approximation:
+  per-process CPU time cannot be measured, so elapsed time is
+  used). Stock elf2x68k's libx68k returns -1. Route 2 uses the
+  original XC implementation of `clock()`.
 - Environment variables are the SX task environment (essentially `path`).
 - The alarm-clock sample's music3 linkage is fully implemented (all
   13 functions drive the resident OPMDRV3.X through IOCS $F0). Sound
