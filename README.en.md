@@ -2,6 +2,7 @@
 
 [![ubuntu](https://github.com/renatus-novus-x/elf2x68k-sx/actions/workflows/ubuntu.yml/badge.svg)](https://github.com/renatus-novus-x/elf2x68k-sx/actions/workflows/ubuntu.yml)
 [![wsl](https://github.com/renatus-novus-x/elf2x68k-sx/actions/workflows/wsl.yml/badge.svg)](https://github.com/renatus-novus-x/elf2x68k-sx/actions/workflows/wsl.yml)
+[![macos](https://github.com/renatus-novus-x/elf2x68k-sx/actions/workflows/macos.yml/badge.svg)](https://github.com/renatus-novus-x/elf2x68k-sx/actions/workflows/macos.yml)
 
 ![elf2x68k-sx banner with overlapping SX-WINDOW-style windows](docs/social-preview.png)
 
