@@ -1,6 +1,9 @@
-![SX-WINDOW 風のウィンドウを重ねた elf2x68k-sx のバナー](docs/social-preview.png)
-
 [English](README.en.md) | [日本語](README.md)
+
+[![ubuntu](https://github.com/renatus-novus-x/elf2x68k-sx/actions/workflows/ubuntu.yml/badge.svg)](https://github.com/renatus-novus-x/elf2x68k-sx/actions/workflows/ubuntu.yml)
+[![wsl](https://github.com/renatus-novus-x/elf2x68k-sx/actions/workflows/wsl.yml/badge.svg)](https://github.com/renatus-novus-x/elf2x68k-sx/actions/workflows/wsl.yml)
+
+![SX-WINDOW 風のウィンドウを重ねた elf2x68k-sx のバナー](docs/social-preview.png)
 
 # elf2x68k-sx
 

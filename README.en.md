@@ -1,6 +1,9 @@
-![elf2x68k-sx banner with overlapping SX-WINDOW-style windows](docs/social-preview.png)
-
 [English](README.en.md) | [日本語](README.md)
+
+[![ubuntu](https://github.com/renatus-novus-x/elf2x68k-sx/actions/workflows/ubuntu.yml/badge.svg)](https://github.com/renatus-novus-x/elf2x68k-sx/actions/workflows/ubuntu.yml)
+[![wsl](https://github.com/renatus-novus-x/elf2x68k-sx/actions/workflows/wsl.yml/badge.svg)](https://github.com/renatus-novus-x/elf2x68k-sx/actions/workflows/wsl.yml)
+
+![elf2x68k-sx banner with overlapping SX-WINDOW-style windows](docs/social-preview.png)
 
 # elf2x68k-sx
 
