@@ -83,13 +83,15 @@ samples/build_glue.sh   # SXLIB.L を取得し libsxglue.a を生成
 含めません。`samples/build_sample.sh` は、未生成なら自動で
 この手順を実行します。
 
-キットのサンプル (ソースは本リポジトリに含まれません。先に、各自で
-入手した Workroom SX-68K の展開済みツリーから取り込んでください。
+キットのサンプル (ソースは本リポジトリに含まれません。取り込み
+スクリプトが X68000 LIBRARY から Workroom SX-68K のアーカイブを
+取得し、SHA-256 を照合して取り込みます。展開済みのキットを
+お持ちの場合は、そのツリーを引数で指定することもできます。
 本プロジェクトの移植パッチは `samples/patches/` の差分として同梱され、
 取り込み時に自動で適用されます):
 
 ```sh
-samples/import_samples.sh /path/to/workroom-sx68k   # キットの展開先
+samples/import_samples.sh   # キットを取得して取り込む
 samples/build_sample.sh eventwr   # samples/eventwr/eventwr.x が生成される
 ```
 

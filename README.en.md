@@ -86,13 +86,15 @@ generated archive are stored in this repository.
 `samples/build_sample.sh` runs this step automatically when the
 archive is missing.
 
-Kit samples (the sources are not included in this repository; first
-import them from your own extracted copy of Workroom SX-68K. This
-project's porting patches ship as diffs in `samples/patches/` and are
-applied by the import):
+Kit samples (the sources are not included in this repository; the
+import script downloads the Workroom SX-68K archives from X68000
+LIBRARY, verifies them by SHA-256, and imports from them. If you
+already have an extracted kit tree, you can pass it as an argument
+instead. This project's porting patches ship as diffs in
+`samples/patches/` and are applied by the import):
 
 ```sh
-samples/import_samples.sh /path/to/workroom-sx68k   # extracted kit tree
+samples/import_samples.sh   # fetch the kit and import the samples
 samples/build_sample.sh eventwr   # produces samples/eventwr/eventwr.x
 ```
 
