@@ -34,7 +34,9 @@ jobs:
           echo "$(brew --prefix texinfo)/bin" >> "$GITHUB_PATH"
       - name: Clone elf2x68k
         run: |
-          git clone --branch "$ELF2X68K_VERSION" \
+          # --recurse-submodules is required: bas2c/ and unlha/ are
+          # submodules, and install.sh copies files out of them.
+          git clone --branch "$ELF2X68K_VERSION" --recurse-submodules \
             https://github.com/yunkya2/elf2x68k.git "$HOME/elf2x68k-src"
           git -C "$HOME/elf2x68k-src" rev-parse HEAD
       - name: Build the toolchain into $HOME/m68k-xelf
