@@ -3,12 +3,19 @@
 # Workroom SX-68K development kit.
 #
 # The kit's sample sources are NOT shipped in this repository. This
-# script copies them out of a kit tree you obtained yourself, applies
-# the small porting patches kept in samples/patches/, and places the
-# run-time data files. Afterwards each sample builds as usual:
+# script copies them out of a kit tree, applies the small porting
+# patches kept in samples/patches/, and places the run-time data
+# files. Afterwards each sample builds as usual:
+#
+#   samples/import_samples.sh
+#   samples/build_sample.sh eventwr
+#
+# With no argument, the kit archives are downloaded from X68000
+# LIBRARY and extracted into .sxkit/kit first (see
+# samples/fetch_kit.sh; the archives are verified by SHA-256).
+# With an argument, that path is used as the kit tree instead:
 #
 #   samples/import_samples.sh /path/to/extracted-kit
-#   samples/build_sample.sh eventwr
 #
 # <kit-dir> is the root of the extracted Workroom SX-68K distribution
 # (the tree that contains the work2/ and work3/ folders) as published
@@ -27,11 +34,19 @@
 set -eu
 SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
 REPO_ROOT=$(dirname -- "$SCRIPT_DIR")
-if [ $# -ne 1 ]; then
-    echo "usage: $0 <extracted-kit-dir>" >&2
+if [ $# -gt 1 ]; then
+    echo "usage: $0 [<extracted-kit-dir>]" >&2
     exit 2
 fi
-exec python3 - "$REPO_ROOT" "$1" <<'PYEOF'
+if [ $# -eq 1 ]; then
+    KIT_DIR=$1
+else
+    KIT_DIR=$REPO_ROOT/.sxkit/kit
+    if [ ! -d "$KIT_DIR/work2" ] || [ ! -d "$KIT_DIR/work3" ]; then
+        "$SCRIPT_DIR/fetch_kit.sh" "$KIT_DIR"
+    fi
+fi
+exec python3 - "$REPO_ROOT" "$KIT_DIR" <<'PYEOF'
 import os, subprocess, sys
 
 repo_root, kit_root = sys.argv[1], sys.argv[2]
@@ -147,6 +162,12 @@ if errors:
 patch_dir = os.path.join(repo_root, 'samples', 'patches')
 for name in sorted(os.listdir(patch_dir)):
     if not name.endswith('.patch'):
+        continue
+    if name == 'skeleton.patch':
+        # Not an import target: skeleton.c is placed by
+        # samples/fetch_sources.sh with this patch already applied
+        # (and verified by SHA-256). GNU patch in --batch mode would
+        # reverse-apply it here and silently undo the change.
         continue
     path = os.path.join(patch_dir, name)
     def run_patch(extra):
