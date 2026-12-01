@@ -84,6 +84,16 @@ samples/build_glue.sh   # SXLIB.L を取得し libsxglue.a を生成
 含めません。`samples/build_sample.sh` は、未生成なら自動で
 この手順を実行します。
 
+ラッパには、読める形の単一ファイル形式 (`sxglue2.s`) も生成
+できます。各ラッパの引数の渡し方とコール番号が注釈付きで読める
+ため、学習や監査に使えます。生成と検証は次の1コマンドで、
+生成物はリポジトリに含めません。経緯と範囲の詳細は
+[docs/SXGLUE2.md](docs/SXGLUE2.md) を参照してください。
+
+```sh
+samples/build_sxglue2.sh   # sxglue2.s を生成しバイト一致を検証
+```
+
 キットのサンプル (ソースは本リポジトリに含まれません。取り込み
 スクリプトが X68000 LIBRARY から Workroom SX-68K のアーカイブを
 取得し、SHA-256 を照合して取り込みます。展開済みのキットを

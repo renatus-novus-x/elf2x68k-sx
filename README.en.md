@@ -87,6 +87,17 @@ generated archive are stored in this repository.
 `samples/build_sample.sh` runs this step automatically when the
 archive is missing.
 
+The wrappers can also be generated in a readable single-file form
+(`sxglue2.s`), where each wrapper's argument passing and call
+number can be read with annotations, for study and auditing.
+Generation and verification take one command, and the generated
+file is not stored in this repository either. See
+[docs/SXGLUE2.md](docs/SXGLUE2.md) for the background and scope.
+
+```sh
+samples/build_sxglue2.sh   # generates sxglue2.s and verifies it byte for byte
+```
+
 Kit samples (the sources are not included in this repository; the
 import script downloads the Workroom SX-68K archives from X68000
 LIBRARY, verifies them by SHA-256, and imports from them. If you
