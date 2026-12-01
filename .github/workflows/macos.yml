@@ -1,0 +1,28 @@
+name: macos
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install GNU tools
+        # The build scripts assume GNU make (the top-level Makefile
+        # uses .DEFAULT_GOAL), sha256sum/md5sum, and wget (used by
+        # the toolchain's install-xclib.sh). macOS ships none of
+        # these in GNU form, so take them from Homebrew and put the
+        # coreutils/make gnubin directories first in PATH.
+        run: |
+          brew install coreutils make wget
+          echo "$(brew --prefix coreutils)/libexec/gnubin" >> "$GITHUB_PATH"
+          echo "$(brew --prefix make)/libexec/gnubin" >> "$GITHUB_PATH"
+      - name: Build the skeleton and all kit samples (Newlib and XC)
+        # The toolchain itself is the prebuilt macOS build published
+        # in this repository's toolchain-macos-* release;
+        # ci/setup_toolchain.sh downloads and verifies it.
+        run: ci/build_all.sh "$RUNNER_TEMP/sxci"
