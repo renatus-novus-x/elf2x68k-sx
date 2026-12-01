@@ -21,10 +21,15 @@
 # files (e.g. you edited skeleton.c), it refuses to overwrite them;
 # remove the files and re-run to regenerate.
 #
-# Requirements: curl, sha256sum, patch, python3 with the lhafile
-# module (pip install lhafile) for the LZH extraction.
+# Requirements: curl, sha256sum (or shasum, on macOS), patch,
+# python3 with the lhafile module (pip install lhafile) for the
+# LZH extraction.
 set -e
 cd "$(dirname "$0")/.."
+# macOS does not ship sha256sum; fall back to shasum there (the
+# same pattern as ci/setup_toolchain.sh).
+SHA256SUM=sha256sum
+command -v sha256sum >/dev/null 2>&1 || SHA256SUM="shasum -a 256"
 KIT=.sxkit
 BASE=http://retropc.net/x68000/software/sharp/workroom_sx68k
 WORK1_SHA256=db872cb5addaefe66d1e9dac695aed0ab26001e36d3a04ba8b566a2e4303069d
@@ -54,7 +59,7 @@ c84376acb52655462d72beb5da1145e72477b4d26d2843b5fd6a8cb5158e1e2e  include/sxgrap
 EOF
 }
 
-if placed_sha256 | sha256sum -c - >/dev/null 2>&1; then
+if placed_sha256 | $SHA256SUM -c - >/dev/null 2>&1; then
   echo "kit sources already fetched and verified (skeleton.c, skeleton.h, include/)"
   exit 0
 fi
@@ -75,12 +80,12 @@ if [ ! -f $KIT/SXWORK1.LZH ]; then
   echo "Downloading $BASE/SXWORK1.LZH"
   curl -fL -o $KIT/SXWORK1.LZH "$BASE/SXWORK1.LZH"
 fi
-echo "$WORK1_SHA256  $KIT/SXWORK1.LZH" | sha256sum -c -
+echo "$WORK1_SHA256  $KIT/SXWORK1.LZH" | $SHA256SUM -c -
 if [ ! -f $KIT/SXWORK2.LZH ]; then
   echo "Downloading $BASE/SXWORK2.LZH"
   curl -fL -o $KIT/SXWORK2.LZH "$BASE/SXWORK2.LZH"
 fi
-echo "$WORK2_SHA256  $KIT/SXWORK2.LZH" | sha256sum -c -
+echo "$WORK2_SHA256  $KIT/SXWORK2.LZH" | $SHA256SUM -c -
 
 ${PYTHON:-python3} - "$KIT" <<'EOF'
 import hashlib
@@ -151,5 +156,5 @@ extract(lf2, ['SKELETON.C', 'SKELETON.H'], lambda b: b.lower())
 EOF
 
 patch --batch -p1 < samples/patches/skeleton.patch
-placed_sha256 | sha256sum -c -
+placed_sha256 | $SHA256SUM -c -
 echo "kit sources ready: skeleton.c, skeleton.h, include/ (14 headers)"

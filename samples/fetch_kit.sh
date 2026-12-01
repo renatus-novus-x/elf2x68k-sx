@@ -19,8 +19,13 @@
 # are decoded from CP932 to UTF-8 instead; the import script does
 # not depend on how the Japanese names were decoded.
 #
-# Requirements: curl, sha256sum, python3 with the lhafile module.
+# Requirements: curl, sha256sum (or shasum, on macOS), python3 with
+# the lhafile module.
 set -e
+# macOS does not ship sha256sum; fall back to shasum there (the
+# same pattern as ci/setup_toolchain.sh).
+SHA256SUM=sha256sum
+command -v sha256sum >/dev/null 2>&1 || SHA256SUM="shasum -a 256"
 SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
 REPO_ROOT=$(dirname -- "$SCRIPT_DIR")
 DEST=${1:-$REPO_ROOT/.sxkit/kit}
@@ -39,7 +44,7 @@ for n in 1 2 3; do
     echo "Downloading $BASE/SXWORK$n.LZH"
     curl -fL -o "$ARC" "$BASE/SXWORK$n.LZH"
   fi
-  echo "$SHA256  $ARC" | sha256sum -c -
+  echo "$SHA256  $ARC" | $SHA256SUM -c -
   mkdir -p "$DEST/work$n"
   ${PYTHON:-python3} - "$DEST" "$ARC" "work$n" "$NAME_MODE" <<'EOF'
 import os
