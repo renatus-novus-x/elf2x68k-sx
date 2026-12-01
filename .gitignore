@@ -21,3 +21,10 @@ samples/*/*.CNF
 /.sxkit/
 samples/glue_parts/*.s
 sxglue2.s
+
+# The kit's skeleton sources and C headers are fetched locally by
+# samples/fetch_sources.sh and converted in place. They are not
+# stored in this repository (see NOTICE.md).
+/skeleton.c
+/skeleton.h
+/include/

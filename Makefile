@@ -4,6 +4,15 @@ CFLAGS = -Wall -O2 -g -finput-charset=cp932 -fexec-charset=cp932 -D_VARLEN=0 -Ii
 LDFLAGS = -nostartfiles -Wl,-T,x68k-sx.ld
 TARGET = skeleton.x
 OBJS = sxstart.o sxinit.o skeleton.o sxglue.o sxabort.o
+# The kit's skeleton sources and headers (skeleton.c, skeleton.h,
+# include/) are fetched from the kit archive, not shipped in this
+# repository. Fail early with a clear message when they are missing.
+$(OBJS): | check-kit-sources
+check-kit-sources:
+	@test -f skeleton.c -a -f skeleton.h -a -f include/window.h || { \
+	  echo "error: skeleton.c, skeleton.h and include/ have not been fetched yet." >&2; \
+	  echo "Run this first:  samples/fetch_sources.sh" >&2; exit 1; }
+.PHONY: check-kit-sources
 all: $(TARGET)
 # History: B3 measured "(text+data+bss) % 8 == 4 dies at adoption"
 # and this Makefile used fixsize.py to pad .bss to % 8 == 0.  The

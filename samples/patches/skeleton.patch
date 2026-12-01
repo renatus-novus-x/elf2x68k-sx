@@ -1,0 +1,11 @@
+--- a/skeleton.c
++++ b/skeleton.c
+@@ -20,7 +20,7 @@
+ #include <task.h>		/* タスクマンを利用するときに必要	*/
+ #include "skeleton.h"		/* このプログラム固有のヘッダファイル	*/
+ 
+-char _sxkernelcomm[] = SXKERNEL;	/* カーネル起動コマンド		*/
++char _sxkernelcomm[] __attribute__((section(".data.sxkernel"))) = SXKERNEL;	/* カーネル起動コマンド		*/
+ 
+ /******************************************************************************
+  *	main():		メイン関数

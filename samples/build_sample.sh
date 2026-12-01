@@ -8,6 +8,11 @@
 set -e
 KEY=$1
 cd "$(dirname "$0")/.."
+[ -f skeleton.c ] && [ -f include/window.h ] || {
+  echo "error: the kit sources (skeleton.c, include/) have not been fetched;" >&2
+  echo "run samples/fetch_sources.sh first" >&2
+  exit 1
+}
 [ -f libsxglue.a ] || samples/build_glue.sh
 CC=m68k-xelf-gcc
 CFLAGS="-Wall -O2 -g -finput-charset=cp932 -fexec-charset=cp932 -D_VARLEN=0 -Iinclude -I. -Isamples/compat -include samples/compat/compat.h -Wno-unused"
