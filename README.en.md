@@ -32,8 +32,8 @@ code and SX call wrappers — no native X68000 build tools required.
 - **All 34 samples from the official Workroom SX-68K development kit**
   build with this environment; every one was run-verified on an
   emulator (pix68k, SX-WINDOW ver3.1). The sample sources themselves
-  are not shipped — you import them from your own copy of the kit
-  (see *Build* below).
+  are not shipped; the kit is downloaded automatically when you
+  import them (see *Build* below).
 
 ## Requirements
 
