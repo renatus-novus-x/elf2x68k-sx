@@ -18,7 +18,7 @@ code and SX call wrappers — no native X68000 build tools required.
   `__MAINR.O`: Xcmdhead module header, task adoption via the (undocumented)
   $A41E call, heap/stack allocated through the SX Memory Manager, and
   argc/argv/environ construction, atexit and exit-time stdio flush.
-  Binaries can also be launched directly from a DOS shell; when the
+  Binaries can also be launched directly from Human68k; when the
   kernel is not found they print an error and exit, like the original.
 - **651 SX call wrappers**: 23 hand-written (`sxglue.s`) plus 628 generated
   from a measured extraction of the original SXLIB.L wrapper code and
