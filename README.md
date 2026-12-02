@@ -14,133 +14,93 @@ SX-WINDOW 開発環境です。X68000 のウィンドウシステム SX-WINDOW
 SX コールラッパを使って、現代のホスト環境からビルドできます。
 X68000 ネイティブのビルドツールは不要です。
 
-## 内容
+## SX-WINDOW と、このリポジトリでできること
 
-- **SX 専用起動コード** (`sxstart.s` + `sxinit.c`): 純正の `__MAINR.O` を
-  置き換えるもの。Xcmdhead モジュールヘッダ、未掲載コール $A41E による
-  タスク化、SX メモリマネージャ経由のヒープ/スタック確保、argc/argv/
-  environ の構築、atexit と終了時の標準出力フラッシュまで備えます。
-  Human68k からの直接起動にも対応し、カーネルが見つからない場合は
-  エラーを表示して終了します。
-- **SX コールラッパ 651 関数**: 手書きの 23 関数 (`sxglue.s`) と、純正
-  SXLIB.L のラッパコードを実測抽出して機械生成し、**原本とバイト単位で
-  一致を検証した** 628 関数。生成物 (`libsxglue.a`) はリポジトリに
-  含めず、ビルド時に SXLIB.L から生成します (下記「ビルド」参照)。
-- **リソース作成手順**: 純正のリソースリンカを使わず、SX アプリ自身が
-  リソースマネージャ経由で `.LB` ファイルを書く方式 (`tools/resmake.c`、
-  利用側の例 `tools/respic.c`)。
-- **純正開発キット Workroom SX-68K のサンプル全 34 件** が本環境で
-  ビルドできます (全件エミュレータ (pix68k、SX-WINDOW ver3.1) で
-  起動確認済み)。サンプルソース自体は収録しません。キットは
-  取り込み時に自動でダウンロードされます (下記「ビルド」参照)。
+SX-WINDOW は、X68000 の OS である Human68k の上で動作する
+ウィンドウシステムです。ウィンドウ、メニュー、ダイアログといった
+部品を使い、マウス操作にイベントで応答する GUI アプリケーションが
+作れます。
 
-## 必要なもの
+このリポジトリは、その SX-WINDOW 向けアプリケーションを、
+Ubuntu / WSL2 / macOS のホスト上でクロスビルドするための開発環境です。
+純正の開発キットが前提にしていた起動コード (`__MAINR.O`) の置き換えと、
+651 個の SX コールラッパ、純正開発キット Workroom SX-68K の
+サンプル全 34 件のビルド手順を含みます。ビルドしたアプリケーションは
+X68000 実機またはエミュレータ上の SX-WINDOW ver3.1 で動作します。
 
-- elf2x68k クロスツールチェーン (`m68k-xelf-gcc` 等) が `PATH` にあること。
-  ホスト側のビルドは Ubuntu 24.04 LTS、WSL2 上の Ubuntu 24.04、
-  macOS Sonoma (Intel Mac mini、上流の Homebrew tap
-  `brew install yunkya2/tap/elf2x68k`) で動作確認しています
-  (スケルトン、キットサンプル全件、『SX-WINDOW ver.3.1
-  開発キット』付属 FD の書籍サンプル全5件がビルドできます)。
-  既定のビルド経路 (XC ライブラリ) には、ツールチェーンのコピーへ
-  上流の `install-xclib.sh` を適用した XC 環境が別途必要です
-  (「ビルド経路の使い分け」参照)。Newlib 経路は素のツールチェーンで
-  ビルドできます。
-- ビルドには、初回のみ、キットのスケルトンとヘッダの取得が必要です
-  (`samples/fetch_sources.sh`。curl、patch と、LZH 展開のための
-  python3 + lhafile モジュールを使います)。サンプルやアプリの
-  ビルドには、追加で SX コールラッパ生成のための `SXLIB.L` 取得が
-  必要です。
-- 実行側には X68000 実機またはエミュレータ上の SX-WINDOW ver3.1 が
-  必要です。本リポジトリには SX-WINDOW 本体や純正開発キットの
-  バイナリは含みません (「ライセンスと由来」参照)。
+## クイックスタート
 
-## ビルド
+### 1. ツールチェーンを用意する
 
-標準ウィンドウのスケルトン (既定の XC ライブラリ経路):
+リポジトリ内のセットアップスクリプトが、版数を固定した
+elf2x68k ツールチェーン (Newlib 環境と XC 環境の 2 つ) を
+ダウンロードし、SHA-256 で照合して展開します
+(Ubuntu、WSL2、macOS 対応)。
+
+```sh
+git clone https://github.com/renatus-novus-x/elf2x68k-sx.git
+cd elf2x68k-sx
+ci/setup_toolchain.sh ~/elf2x68k-sx-toolchain
+export PATH=~/elf2x68k-sx-toolchain/m68k-xelf-xc/bin:$PATH
+python3 -m pip install lhafile   # 取得スクリプト用。入っていない場合のみ
+```
+
+既定のビルド経路 (XC ライブラリ) を使うため、XC 環境側の `bin` を
+`PATH` の先頭に置きます。経路の考え方は「ビルド経路の使い分け」を
+参照してください。
+
+### 2. スケルトンをビルドする
 
 ```sh
 samples/fetch_sources.sh   # キットのスケルトンとヘッダを取得 (初回のみ)
-./build.sh          # skeleton-xc.x (7,816 バイト) が生成される
+./build.sh                 # skeleton-xc.x (7,816 バイト) が生成される
 ```
 
-`./build.sh` は既定の経路への薄い入口で、実体は
-`samples/build_skeleton_xc.sh` です。Newlib 経路は
-`./build.sh newlib` (実体はトップレベルの Makefile) で、
-`skeleton.x` (16,200 バイト) が生成されます。どちらの経路を
-いつ使うかは「ビルド経路の使い分け」を参照してください。
+スケルトンは標準ウィンドウを開く最小の SX アプリケーションで、
+自分のアプリケーションの土台になります。
 
-スケルトンとヘッダも `SXLIB.L` と同様に、X68000 LIBRARY で
-無償公開されているキットのアーカイブ (`SXWORK1.LZH` /
-`SXWORK2.LZH`) から SHA-256 で照合して取得し、リポジトリには
-含めません。
+### 3. SX-WINDOW 上で実行する
 
-どちらのビルドも再現性があります。クリーンなチェックアウトから
-生成した `skeleton-xc.x` の md5 は `8fbd710c06bf14f1ce6e22c14c3eb7d6`
-(Ubuntu、WSL、macOS の CI で一致を確認)、`skeleton.x` の md5 は
-`0518a2a4b18c7f8618b00566944d2778` です。
-ただしこれらの値は elf2x68k の GCC 13.5.0 での確認値で、GCC の版数が
-違うと生成コードが変わり md5 は一致しません (WSL の GCC 13.4.0 で
-実測)。macOS の Homebrew 版では版数が同じでもツールチェインの
-構成差で `skeleton.x` の md5 は一致しませんでした (サイズは一致)。
+実行側には SX-WINDOW ver3.1 が必要です。X68000 LIBRARY で
+[SX-WINDOW ver3.1 が無償配布](http://www.retropc.net/x68000/software/sharp/sxwindow/)
+されています (イメージ一式 `SXWIN311.LZH` 〜 `SXWIN316.LZH`)。
+ダウンロードしたイメージをエミュレータにセットするか、実機用の
+フロッピーディスクに書き込んで SX-WINDOW を起動してください。
 
-SX コールラッパの生成 (Newlib 経路でサンプルやアプリをビルド
-するために必要です。XC ライブラリ経路では不要です):
+ビルドした `skeleton-xc.x` を SX-WINDOW のディスクにコピーすれば、
+ファイラからダブルクリックで起動できます。Human68k の
+コマンドラインから直接実行することもでき、その場合は
+SX カーネルが自動で起動してウィンドウが開きます
+(カーネルが見つからない場合はエラーを表示して終了します)。
+
+## 自分のアプリケーションを作る
+
+- 起点は `skeleton.c` です。ウィンドウの生成、イベントループ、
+  終了処理といった SX アプリケーションの基本構造が一通り入って
+  いるので、これをコピーして書き換えるのが早道です。
+- SX コール (ウィンドウや描画などの機能呼び出し) は `include/` の
+  ヘッダで宣言されています。呼び出し方はキットのサンプルが
+  実例になります。
+- やりたいこと別に、最初に読むとよいサンプルは次のとおりです。
+
+| やりたいこと | サンプル |
+|---|---|
+| ウィンドウとイベントの基本 | eventwr |
+| 文字と図形の描画 | textwr、figure |
+| ボタンなどのコントロール | buttun、radio、check、pcontrol |
+| ダイアログとメニュー | dialog、mitem |
+| ファイル操作 | fileop |
+| 文字入力と編集 | inpout、tedit |
+| 画像の表示と編集 | gimage、spaint |
+
+キットのサンプルをビルドするには、先に取り込みが必要です
+(ソースは本リポジトリに含まれず、取り込み時に自動で
+ダウンロードされます)。
 
 ```sh
-samples/build_glue.sh   # SXLIB.L を取得し libsxglue.a を生成
+samples/import_samples.sh              # キットを取得して取り込む
+samples/build_sample_xc.sh eventwr     # samples/eventwr/eventwr-xc.x が生成される
 ```
-
-`SXLIB.L` は、X68000 LIBRARY で無償公開されている Workroom SX-68K
-開発キットのアーカイブ (`SXWORK1.LZH`) から取得し、SHA-256 で
-照合します。取得したキットのファイルと生成物はリポジトリに
-含めません。`samples/build_sample.sh` は、未生成なら自動で
-この手順を実行します。
-
-ラッパには、読める形の単一ファイル形式 (`sxglue2.s`) も生成
-できます。各ラッパの引数の渡し方とコール番号が注釈付きで読める
-ため、学習や監査に使えます。生成と検証は次の1コマンドで、
-生成物はリポジトリに含めません。経緯と範囲の詳細は
-[docs/SXGLUE2.md](docs/SXGLUE2.md) を参照してください。
-
-```sh
-samples/build_sxglue2.sh   # sxglue2.s を生成しバイト一致を検証
-```
-
-キットのサンプル (ソースは本リポジトリに含まれません。取り込み
-スクリプトが X68000 LIBRARY から Workroom SX-68K のアーカイブを
-取得し、SHA-256 を照合して取り込みます。展開済みのキットを
-お持ちの場合は、そのツリーを引数で指定することもできます。
-本プロジェクトの移植パッチは `samples/patches/` の差分として同梱され、
-取り込み時に自動で適用されます):
-
-```sh
-samples/import_samples.sh   # キットを取得して取り込む
-samples/build_sample_xc.sh eventwr   # 既定の経路。samples/eventwr/eventwr-xc.x が生成される
-samples/build_sample.sh eventwr      # Newlib 経路。samples/eventwr/eventwr.x が生成される
-```
-
-## ビルド経路の使い分け
-
-本リポジトリには、elf2x68k を使う 2 経路と純正環境の、
-計 3 つのビルド経路があります。目的によって使い分けてください。
-
-- **環境2: elf2x68k + XC ライブラリ (既定)** — 成果物のビルドには
-  この経路を使います。純正 XC の C ライブラリでリンクするため
-  挙動が純正に近く、生成物も最小です。入口は `./build.sh` と
-  `samples/build_sample_xc.sh` です。
-- **環境3: 純正 XC** — X68000 実機またはエミュレータの中で
-  純正開発環境 (XC 2.1) でビルドする経路です。挙動の真値の
-  確認にはこの経路を使います (この経路のスクリプトは本リポジトリ
-  には含まれません)。
-- **環境1: elf2x68k + Newlib / libx68k** — C ライブラリ内部に
-  手を入れる仕事にはこの経路を使います。libx68k や Newlib の
-  不具合を直したり挙動を変えたりできるのは、この経路だけです。
-  入口は `make` (`./build.sh newlib`) と `samples/build_sample.sh`
-  です。
-
-キットサンプル全 34 件と書籍サンプル全 5 件では、環境1と環境2の
-生成物の画面表示が一致することを確認しています。
 
 ## サンプル
 
@@ -222,6 +182,105 @@ SX-WINDOW ver3.1 上で起動した画面です (ウィンドウ部分のみ切�
 <td align="center" valign="top"><img src="docs/screenshots/seditf.png" width="240"><br>簡易エディタ(福袋) (seditf)</td>
 </tr>
 </table>
+
+## ビルド経路の使い分け
+
+本リポジトリには、elf2x68k を使う 2 経路と純正環境の、
+計 3 つのビルド経路があります。目的によって使い分けてください。
+
+- **環境2: elf2x68k + XC ライブラリ (既定)** — 成果物のビルドには
+  この経路を使います。純正 XC の C ライブラリでリンクするため
+  挙動が純正に近く、生成物も最小です。入口は `./build.sh` と
+  `samples/build_sample_xc.sh` です。
+- **環境3: 純正 XC** — X68000 実機またはエミュレータの中で
+  純正開発環境 (XC 2.1) でビルドする経路です。挙動の真値の
+  確認にはこの経路を使います (この経路のスクリプトは本リポジトリ
+  には含まれません)。
+- **環境1: elf2x68k + Newlib / libx68k** — C ライブラリ内部に
+  手を入れる仕事にはこの経路を使います。libx68k や Newlib の
+  不具合を直したり挙動を変えたりできるのは、この経路だけです。
+  入口は `make` (`./build.sh newlib`) と `samples/build_sample.sh`
+  です。
+
+キットサンプル全 34 件と書籍サンプル全 5 件では、環境1と環境2の
+生成物の画面表示が一致することを確認しています。
+
+## ビルドの詳細と再現性
+
+### 収録物とその作り方
+
+- **SX 専用起動コード** (`sxstart.s` + `sxinit.c`): 純正の `__MAINR.O` を
+  置き換えるもの。Xcmdhead モジュールヘッダ、未掲載コール $A41E による
+  タスク化、SX メモリマネージャ経由のヒープ/スタック確保、argc/argv/
+  environ の構築、atexit と終了時の標準出力フラッシュまで備えます。
+- **SX コールラッパ 651 関数**: 手書きの 23 関数 (`sxglue.s`) と、純正
+  SXLIB.L のラッパコードを実測抽出して機械生成し、**原本とバイト単位で
+  一致を検証した** 628 関数。生成物 (`libsxglue.a`) はリポジトリに
+  含めず、ビルド時に SXLIB.L から生成します。
+- **リソース作成手順**: 純正のリソースリンカを使わず、SX アプリ自身が
+  リソースマネージャ経由で `.LB` ファイルを書く方式 (`tools/resmake.c`、
+  利用側の例 `tools/respic.c`)。
+- **純正開発キット Workroom SX-68K のサンプル全 34 件** が本環境で
+  ビルドできます (全件エミュレータ (pix68k、SX-WINDOW ver3.1) で
+  起動確認済み)。サンプルソース自体は収録しません。
+
+### 取得と生成の仕組み
+
+スケルトンとヘッダ、`SXLIB.L` は、X68000 LIBRARY で無償公開されて
+いるキットのアーカイブ (`SXWORK1.LZH` / `SXWORK2.LZH`) から
+SHA-256 で照合して取得し、リポジトリには含めません。取得には
+curl、patch と、LZH 展開のための python3 + lhafile モジュールが
+必要です。
+
+SX コールラッパの生成 (Newlib 経路でサンプルやアプリをビルド
+するために必要です。XC ライブラリ経路では不要です):
+
+```sh
+samples/build_glue.sh   # SXLIB.L を取得し libsxglue.a を生成
+```
+
+`samples/build_sample.sh` は、未生成なら自動でこの手順を実行します。
+
+ラッパには、読める形の単一ファイル形式 (`sxglue2.s`) も生成
+できます。各ラッパの引数の渡し方とコール番号が注釈付きで読める
+ため、学習や監査に使えます。生成物はリポジトリに含めません。
+経緯と範囲の詳細は [docs/SXGLUE2.md](docs/SXGLUE2.md) を参照してください。
+
+```sh
+samples/build_sxglue2.sh   # sxglue2.s を生成しバイト一致を検証
+```
+
+キットのサンプルの取り込みでは、展開済みのキットをお持ちの場合は
+そのツリーを引数で指定することもできます。本プロジェクトの
+移植パッチは `samples/patches/` の差分として同梱され、取り込み時に
+自動で適用されます (パッチの内容は、元のサンプルが潜在的に持って
+いた不具合の修正です)。
+
+```sh
+samples/build_sample.sh eventwr   # Newlib 経路。samples/eventwr/eventwr.x が生成される
+```
+
+Newlib 経路のスケルトンは `./build.sh newlib` (実体はトップレベルの
+Makefile) でビルドし、`skeleton.x` (16,200 バイト) が生成されます。
+
+### 再現性
+
+どちらのビルドも再現性があります。クリーンなチェックアウトから
+生成した `skeleton-xc.x` の md5 は `8fbd710c06bf14f1ce6e22c14c3eb7d6`
+(Ubuntu、WSL、macOS の CI で一致を確認)、`skeleton.x` の md5 は
+`2d8f0a74cd1d150361a24611f7ff662b` です。
+ただしこれらの値は elf2x68k の GCC 13.5.0 での確認値で、GCC の版数が
+違うと生成コードが変わり md5 は一致しません (WSL の GCC 13.4.0 で
+実測)。macOS の Homebrew 版では版数が同じでもツールチェインの
+構成差で `skeleton.x` の md5 は一致しませんでした (サイズは一致)。
+
+ホスト側のビルドは Ubuntu 24.04 LTS、WSL2 上の Ubuntu 24.04、
+macOS Sonoma (Intel Mac mini) で動作確認しています (スケルトン、
+キットサンプル全件、『SX-WINDOW ver.3.1 開発キット』付属 FD の
+書籍サンプル全5件がビルドできます)。macOS では上流の Homebrew tap
+(`brew install yunkya2/tap/elf2x68k`) のツールチェーンでも
+ビルドできますが、XC 環境の用意と版数の固定は
+`ci/setup_toolchain.sh` の利用が確実です。
 
 ## 既知の制限 (実測、詳細は docs/)
 

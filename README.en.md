@@ -13,141 +13,92 @@ cross toolchain. Build GUI applications for SX-WINDOW (Sharp's window system
 for the X68000, running on Human68k) from a modern host, with a custom startup
 code and SX call wrappers — no native X68000 build tools required.
 
-## What you get
+## SX-WINDOW, and what this repository does
 
-- **SX startup code** (`sxstart.s` + `sxinit.c`) that replaces the official
-  `__MAINR.O`: Xcmdhead module header, task adoption via the (undocumented)
-  $A41E call, heap/stack allocated through the SX Memory Manager, and
-  argc/argv/environ construction, atexit and exit-time stdio flush.
-  Binaries can also be launched directly from Human68k; when the
-  kernel is not found they print an error and exit, like the original.
-- **651 SX call wrappers**: 23 hand-written (`sxglue.s`) plus 628 generated
-  from a measured extraction of the original SXLIB.L wrapper code and
-  **byte-verified** against it. The generated archive (`libsxglue.a`)
-  is not stored in this repository; it is generated from SXLIB.L at
-  build time (see *Build* below).
-- **Resource creation** without the official resource linker: an SX
-  application writes its own `.LB` file through the Resource Manager
-  (`tools/resmake.c`, consumer example `tools/respic.c`).
-- **All 34 samples from the official Workroom SX-68K development kit**
-  build with this environment; every one was run-verified on an
-  emulator (pix68k, SX-WINDOW ver3.1). The sample sources themselves
-  are not shipped; the kit is downloaded automatically when you
-  import them (see *Build* below).
+SX-WINDOW is a window system that runs on Human68k, the X68000's
+operating system. With its windows, menus and dialogs you can build
+GUI applications that respond to mouse input through events.
 
-## Requirements
+This repository is a development environment for cross-building
+SX-WINDOW applications from an Ubuntu, WSL2 or macOS host. It
+provides a replacement for the startup code (`__MAINR.O`) the
+original development kit required, 651 SX call wrappers, and build
+procedures for all 34 samples of the official Workroom SX-68K
+development kit. The applications you build run on SX-WINDOW ver3.1
+on a real X68000 or an emulator.
 
-- The elf2x68k cross toolchain (`m68k-xelf-gcc` etc.) on your `PATH`.
-  Host-side builds are verified on Ubuntu 24.04 LTS, on
-  Ubuntu 24.04 under WSL2, and on macOS Sonoma (Intel Mac mini,
-  via the upstream Homebrew tap `brew install yunkya2/tap/elf2x68k`)
-  (the skeleton, all kit samples, and all five book samples from
-  the floppy disk bundled with the book *SX-WINDOW ver.3.1
-  Development Kit* build there).
-  The default build route (the XC libraries) additionally needs an
-  XC environment: a copy of the toolchain with upstream's
-  `install-xclib.sh` applied (see *Choosing a build route*). The
-  Newlib route builds with the stock toolchain.
-- Building anything requires fetching the kit's skeleton and
-  headers once (`samples/fetch_sources.sh`: curl, patch, and
-  python3 with the lhafile module for the LZH extraction).
-  Building the samples or applications additionally requires
-  fetching `SXLIB.L` for the wrapper generation.
-- To run the built applications: SX-WINDOW ver3.1 on an X68000 or an
-  emulator. This repository does not contain SX-WINDOW itself or any part
-  of the original development kit binaries (see *License and provenance*).
+## Quick start
 
-## Build
+### 1. Set up the toolchain
 
-The standard-window skeleton (the default XC-library route):
+A setup script in this repository downloads a version-pinned
+elf2x68k toolchain (two environments: Newlib and XC), verifies it
+by SHA-256, and unpacks it (Ubuntu, WSL2 and macOS):
+
+```sh
+git clone https://github.com/renatus-novus-x/elf2x68k-sx.git
+cd elf2x68k-sx
+ci/setup_toolchain.sh ~/elf2x68k-sx-toolchain
+export PATH=~/elf2x68k-sx-toolchain/m68k-xelf-xc/bin:$PATH
+python3 -m pip install lhafile   # for the fetch scripts; only if missing
+```
+
+The XC environment's `bin` goes first on `PATH` because the
+default build route uses the XC libraries; see *Choosing a build
+route* for the reasoning.
+
+### 2. Build the skeleton
 
 ```sh
 samples/fetch_sources.sh   # fetch the kit skeleton and headers (first time only)
-./build.sh          # produces skeleton-xc.x (7,816 bytes)
+./build.sh                 # produces skeleton-xc.x (7,816 bytes)
 ```
 
-`./build.sh` is a thin wrapper for the default route; the actual
-build is `samples/build_skeleton_xc.sh`. The Newlib route is
-`./build.sh newlib` (the top-level Makefile), which produces
-`skeleton.x` (16,200 bytes). See *Choosing a build route* for
-which route to use when.
+The skeleton is the smallest SX application that opens a standard
+window, and the starting point for your own applications.
 
-Like `SXLIB.L`, the skeleton and headers are fetched from the kit
-archives (`SXWORK1.LZH` / `SXWORK2.LZH`) publicly distributed by
-X68000 LIBRARY and verified by SHA-256; they are not stored in
-this repository.
+### 3. Run it on SX-WINDOW
 
-Both builds are reproducible: a clean checkout produces a
-`skeleton-xc.x` with md5 `8fbd710c06bf14f1ce6e22c14c3eb7d6`
-(verified identical in the Ubuntu, WSL, and macOS CI) and a
-`skeleton.x` with md5 `0518a2a4b18c7f8618b00566944d2778`.
-Those values were verified with elf2x68k's GCC 13.5.0; a different GCC
-version generates different code and the md5 will not match (measured
-with GCC 13.4.0 under WSL). The Homebrew build on macOS, although the
-same GCC version, also produced a different md5 for `skeleton.x` due
-to toolchain composition differences (the size matches).
+You need SX-WINDOW ver3.1 to run it. SX-WINDOW ver3.1 is
+[distributed free of charge by X68000 LIBRARY](http://www.retropc.net/x68000/software/sharp/sxwindow/)
+(the image set `SXWIN311.LZH` to `SXWIN316.LZH`). Set the
+downloaded images in your emulator, or write them to real
+floppy disks, and start SX-WINDOW.
 
-Generating the SX call wrappers (needed to build samples and
-applications on the Newlib route; not needed on the XC-library
-route):
+Copy the built `skeleton-xc.x` onto an SX-WINDOW disk and launch
+it by double-clicking it in the filer. You can also run it
+directly from the Human68k command line; in that case the SX
+kernel starts automatically and the window opens (if the kernel
+is not found, the program prints an error and exits).
+
+## Writing your own application
+
+- Start from `skeleton.c`. It contains the basic structure of an
+  SX application — window creation, the event loop, and shutdown —
+  so copying it and editing is the fastest way in.
+- The SX calls (the functions for windows, drawing and so on) are
+  declared in the headers under `include/`; the kit samples are
+  the worked examples of how to call them.
+- Which sample to read first, by what you want to do:
+
+| Goal | Samples |
+|---|---|
+| Windows and events, the basics | eventwr |
+| Drawing text and figures | textwr, figure |
+| Buttons and other controls | buttun, radio, check, pcontrol |
+| Dialogs and menus | dialog, mitem |
+| File operations | fileop |
+| Text input and editing | inpout, tedit |
+| Displaying and editing images | gimage, spaint |
+
+To build the kit samples, import them first (the sources are not
+included in this repository; they are downloaded automatically
+at import time):
 
 ```sh
-samples/build_glue.sh   # fetches SXLIB.L and generates libsxglue.a
+samples/import_samples.sh              # fetch the kit and import the samples
+samples/build_sample_xc.sh eventwr     # produces samples/eventwr/eventwr-xc.x
 ```
-
-`SXLIB.L` is fetched from the Workroom SX-68K development kit
-archive (`SXWORK1.LZH`) publicly distributed by X68000 LIBRARY and
-verified by SHA-256. Neither the fetched kit files nor the
-generated archive are stored in this repository.
-`samples/build_sample.sh` runs this step automatically when the
-archive is missing.
-
-The wrappers can also be generated in a readable single-file form
-(`sxglue2.s`), where each wrapper's argument passing and call
-number can be read with annotations, for study and auditing.
-Generation and verification take one command, and the generated
-file is not stored in this repository either. See
-[docs/SXGLUE2.md](docs/SXGLUE2.md) for the background and scope.
-
-```sh
-samples/build_sxglue2.sh   # generates sxglue2.s and verifies it byte for byte
-```
-
-Kit samples (the sources are not included in this repository; the
-import script downloads the Workroom SX-68K archives from X68000
-LIBRARY, verifies them by SHA-256, and imports from them. If you
-already have an extracted kit tree, you can pass it as an argument
-instead. This project's porting patches ship as diffs in
-`samples/patches/` and are applied by the import):
-
-```sh
-samples/import_samples.sh   # fetch the kit and import the samples
-samples/build_sample_xc.sh eventwr   # the default route; produces samples/eventwr/eventwr-xc.x
-samples/build_sample.sh eventwr      # the Newlib route; produces samples/eventwr/eventwr.x
-```
-
-## Choosing a build route
-
-This repository has three build routes: two using elf2x68k, and
-the original environment. Pick by purpose.
-
-- **Route 2: elf2x68k + XC libraries (default)** — use this route
-  for deliverables. It links against the original XC C library, so
-  behavior stays close to the original and the output is the
-  smallest. Entry points: `./build.sh` and
-  `samples/build_sample_xc.sh`.
-- **Route 3: original XC** — building with the original
-  development environment (XC 2.1) on an X68000 or an emulator.
-  Use this route to check ground truth (no scripts for it are
-  included in this repository).
-- **Route 1: elf2x68k + Newlib / libx68k** — use this route for
-  work inside the C library. It is the only route where libx68k
-  or Newlib bugs can be fixed or their behavior changed. Entry
-  points: `make` (`./build.sh newlib`) and
-  `samples/build_sample.sh`.
-
-For all 34 kit samples and all five book samples, the route 1 and
-route 2 outputs were verified to display identical screens.
 
 ## Samples
 
@@ -229,6 +180,116 @@ resolution, see the [gallery](docs/GALLERY.md).
 <td align="center" valign="top"><img src="docs/screenshots/seditf.png" width="240"><br>Simple editor (fukubukuro) (seditf)</td>
 </tr>
 </table>
+
+## Choosing a build route
+
+This repository has three build routes: two using elf2x68k, and
+the original environment. Pick by purpose.
+
+- **Route 2: elf2x68k + XC libraries (default)** — use this route
+  for deliverables. It links against the original XC C library, so
+  behavior stays close to the original and the output is the
+  smallest. Entry points: `./build.sh` and
+  `samples/build_sample_xc.sh`.
+- **Route 3: original XC** — building with the original
+  development environment (XC 2.1) on an X68000 or an emulator.
+  Use this route to check ground truth (no scripts for it are
+  included in this repository).
+- **Route 1: elf2x68k + Newlib / libx68k** — use this route for
+  work inside the C library. It is the only route where libx68k
+  or Newlib bugs can be fixed or their behavior changed. Entry
+  points: `make` (`./build.sh newlib`) and
+  `samples/build_sample.sh`.
+
+For all 34 kit samples and all five book samples, the route 1 and
+route 2 outputs were verified to display identical screens.
+
+## Build details and reproducibility
+
+### What is included, and how it is made
+
+- **SX startup code** (`sxstart.s` + `sxinit.c`) that replaces the official
+  `__MAINR.O`: Xcmdhead module header, task adoption via the (undocumented)
+  $A41E call, heap/stack allocated through the SX Memory Manager, and
+  argc/argv/environ construction, atexit and exit-time stdio flush.
+  Binaries can also be launched directly from Human68k; when the
+  kernel is not found they print an error and exit, like the original.
+- **651 SX call wrappers**: 23 hand-written (`sxglue.s`) plus 628 generated
+  from a measured extraction of the original SXLIB.L wrapper code and
+  **byte-verified** against it. The generated archive (`libsxglue.a`)
+  is not stored in this repository; it is generated from SXLIB.L at
+  build time.
+- **Resource creation** without the official resource linker: an SX
+  application writes its own `.LB` file through the Resource Manager
+  (`tools/resmake.c`, consumer example `tools/respic.c`).
+- **All 34 samples from the official Workroom SX-68K development kit**
+  build with this environment; every one was run-verified on an
+  emulator (pix68k, SX-WINDOW ver3.1). The sample sources themselves
+  are not shipped; the kit is downloaded automatically when you
+  import them.
+
+### How fetching and generation work
+
+The skeleton, the headers and `SXLIB.L` are fetched from the kit
+archives (`SXWORK1.LZH` / `SXWORK2.LZH`) publicly distributed by
+X68000 LIBRARY and verified by SHA-256; they are not stored in
+this repository. Fetching needs curl, patch, and python3 with the
+lhafile module for the LZH extraction.
+
+Generating the SX call wrappers (needed to build samples and
+applications on the Newlib route; not needed on the XC-library
+route):
+
+```sh
+samples/build_glue.sh   # fetches SXLIB.L and generates libsxglue.a
+```
+
+`samples/build_sample.sh` runs this step automatically when the
+archive is missing.
+
+The wrappers can also be generated in a readable single-file form
+(`sxglue2.s`), where each wrapper's argument passing and call
+number can be read with annotations, for study and auditing.
+The generated file is not stored in this repository either. See
+[docs/SXGLUE2.md](docs/SXGLUE2.md) for the background and scope.
+
+```sh
+samples/build_sxglue2.sh   # generates sxglue2.s and verifies it byte for byte
+```
+
+When importing the kit samples, if you already have an extracted
+kit tree you can pass it as an argument instead. This project's
+porting patches ship as diffs in `samples/patches/` and are
+applied at import time (they fix latent bugs in the original
+samples).
+
+```sh
+samples/build_sample.sh eventwr   # the Newlib route; produces samples/eventwr/eventwr.x
+```
+
+The Newlib-route skeleton is built with `./build.sh newlib` (the
+top-level Makefile) and produces `skeleton.x` (16,200 bytes).
+
+### Reproducibility
+
+Both builds are reproducible: a clean checkout produces a
+`skeleton-xc.x` with md5 `8fbd710c06bf14f1ce6e22c14c3eb7d6`
+(verified identical in the Ubuntu, WSL, and macOS CI) and a
+`skeleton.x` with md5 `2d8f0a74cd1d150361a24611f7ff662b`.
+Those values were verified with elf2x68k's GCC 13.5.0; a different GCC
+version generates different code and the md5 will not match (measured
+with GCC 13.4.0 under WSL). The Homebrew build on macOS, although the
+same GCC version, also produced a different md5 for `skeleton.x` due
+to toolchain composition differences (the size matches).
+
+Host-side builds are verified on Ubuntu 24.04 LTS, on
+Ubuntu 24.04 under WSL2, and on macOS Sonoma (Intel Mac mini)
+(the skeleton, all kit samples, and all five book samples from
+the floppy disk bundled with the book *SX-WINDOW ver.3.1
+Development Kit* build there). On macOS the upstream Homebrew tap
+(`brew install yunkya2/tap/elf2x68k`) toolchain can also build
+this repository, but `ci/setup_toolchain.sh` is the reliable way
+to get the XC environment and a pinned version.
 
 ## Known limitations (measured, see docs/)
 
