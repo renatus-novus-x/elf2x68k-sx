@@ -306,7 +306,7 @@ macOS Sonoma (Intel Mac mini) で動作確認しています (スケルトン、
 - [RESOURCE-NOTES.md](docs/RESOURCE-NOTES.md) — `.LB` リソースファイルの形式と作成手順
 - [CLIB-NOTES.md](docs/CLIB-NOTES.md) — SX タスク文脈での C ライブラリの挙動
 - [DEBUG-NOTES.md](docs/DEBUG-NOTES.md) — デバッガの検討 (純正 SDB.X と ix68k MCP)
-- [BOOK-NOTES.md](docs/BOOK-NOTES.md) — 参照した SX-WINDOW 書籍 2 冊の調査
+- [BOOK-NOTES.md](docs/BOOK-NOTES.md) — 参照した SX-WINDOW 書籍の調査
 - [MUSIC-NOTES.md](docs/MUSIC-NOTES.md) — music3 ライブラリと OPMDRV3.X のインターフェース仕様
 
 ## ライセンスと由来

@@ -318,7 +318,7 @@ Detailed research notes (in Japanese) live in `docs/`:
 - [RESOURCE-NOTES.md](docs/RESOURCE-NOTES.md) — the `.LB` resource file format and creation procedure
 - [CLIB-NOTES.md](docs/CLIB-NOTES.md) — C library behaviour in the SX task context
 - [DEBUG-NOTES.md](docs/DEBUG-NOTES.md) — debugger options (official SDB.X vs. ix68k MCP)
-- [BOOK-NOTES.md](docs/BOOK-NOTES.md) — the two published SX-WINDOW books used as references
+- [BOOK-NOTES.md](docs/BOOK-NOTES.md) — the published SX-WINDOW books used as references
 - [MUSIC-NOTES.md](docs/MUSIC-NOTES.md) — the music3 library / OPMDRV3.X interface specification
 
 ## License and provenance
