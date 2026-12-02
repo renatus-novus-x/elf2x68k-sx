@@ -350,6 +350,7 @@ The lhafile module fetched for the scripts can be removed with
 
 Detailed research notes (in Japanese) live in `docs/`:
 
+- [SCRIPTS.md](docs/SCRIPTS.md) — every command the build scripts run, and the checks they add (in Japanese)
 - [SXSTART-NOTES.md](docs/SXSTART-NOTES.md) — startup code design and the measured task-adoption model
 - [SXCALL-NOTES.md](docs/SXCALL-NOTES.md) — SX calling conventions and the SXLIB.L extraction
 - [RESOURCE-NOTES.md](docs/RESOURCE-NOTES.md) — the `.LB` resource file format and creation procedure

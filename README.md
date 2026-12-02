@@ -336,6 +336,7 @@ lhafile は `python3 -m pip uninstall lhafile` で戻せます。
 
 詳細な調査ノートは `docs/` にあります。
 
+- [SCRIPTS.md](docs/SCRIPTS.md) — ビルドスクリプトが実行するコマンドと安全確認の全容
 - [SXSTART-NOTES.md](docs/SXSTART-NOTES.md) — 起動コードの設計とタスク化モデルの実測
 - [SXCALL-NOTES.md](docs/SXCALL-NOTES.md) — SX 呼び出し規約と SXLIB.L の抽出
 - [RESOURCE-NOTES.md](docs/RESOURCE-NOTES.md) — `.LB` リソースファイルの形式と作成手順
