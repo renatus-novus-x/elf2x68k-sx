@@ -4,7 +4,7 @@ CFLAGS = -Wall -O2 -g -finput-charset=cp932 -fexec-charset=cp932 -D_VARLEN=0 -Ii
 LDFLAGS = -nostartfiles -Wl,-T,x68k-sx.ld
 TARGET = skeleton.x
 .DEFAULT_GOAL := all
-OBJS = sxstart.o sxinit.o skeleton.o sxglue.o sxabort.o
+OBJS = sxstart.o sxinit.o skeleton.o sxglue.o sxabort.o sxtimes.o
 # The kit's skeleton sources and headers (skeleton.c, skeleton.h,
 # include/) are fetched from the kit archive, not shipped in this
 # repository. Fail early with a clear message when they are missing.
