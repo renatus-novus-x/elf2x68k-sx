@@ -186,23 +186,24 @@ resolution, see the [gallery](docs/GALLERY.md).
 This repository has three build routes: two using elf2x68k, and
 the original environment. Pick by purpose.
 
-- **Route 2: elf2x68k + XC libraries (default)** — use this route
-  for deliverables. It links against the original XC C library, so
-  behavior stays close to the original and the output is the
-  smallest. Entry points: `./build.sh` and
+- **XC library route (elf2x68k + XC libraries, default)** — use
+  this route for deliverables. It links against the original XC
+  C library, so behavior stays close to the original and the
+  output is the smallest. Entry points: `./build.sh` and
   `samples/build_sample_xc.sh`.
-- **Route 3: original XC** — building with the original
-  development environment (XC 2.1) on an X68000 or an emulator.
-  Use this route to check ground truth (no scripts for it are
-  included in this repository).
-- **Route 1: elf2x68k + Newlib / libx68k** — use this route for
-  work inside the C library. It is the only route where libx68k
-  or Newlib bugs can be fixed or their behavior changed. Entry
-  points: `make` (`./build.sh newlib`) and
+- **Newlib route (elf2x68k + Newlib / libx68k)** — use this route
+  for work inside the C library. It is the only route where
+  libx68k or Newlib bugs can be fixed or their behavior changed.
+  Entry points: `make` (`./build.sh newlib`) and
   `samples/build_sample.sh`.
+- **Original XC route** — building with the original development
+  environment (XC 2.1) on an X68000 or an emulator. Use this
+  route to check ground truth (no scripts for it are included in
+  this repository).
 
-For all 34 kit samples and all five book samples, the route 1 and
-route 2 outputs were verified to display identical screens.
+For all 34 kit samples and all five book samples, the Newlib
+route and XC library route outputs were verified to display
+identical screens.
 
 ## Build details and reproducibility
 
@@ -291,22 +292,41 @@ Development Kit* build there). On macOS the upstream Homebrew tap
 this repository, but `ci/setup_toolchain.sh` is the reliable way
 to get the XC environment and a pinned version.
 
+### Coexisting with an existing elf2x68k installation, and uninstalling
+
+`ci/setup_toolchain.sh` unpacks the toolchains only inside the
+folder you pass to it; it never touches an elf2x68k you already
+have installed (for example the Homebrew one). The XC library
+environment is created by applying `install-xclib.sh` to a
+**copy** of the toolchain (the generated specs files embed the
+copy's absolute paths), so your existing installation is never
+modified. Which toolchain a build uses is decided by which
+`bin` directory comes first on your `PATH`. An existing elf2x68k
+alone can build the Newlib route; the dedicated copy is needed
+only for the XC library route.
+
+To uninstall, delete the toolchain folder and the cloned
+repository. Nothing is installed system-wide (if you added a
+`PATH` line to your shell startup file, remove that line too).
+The lhafile module fetched for the scripts can be removed with
+`python3 -m pip uninstall lhafile`.
+
 ## Known limitations (measured, see docs/)
 
 - `system()` (with a command string) and the spawn family always fail
   in SX because the child process is never executed (the same is true
   in the original XC environment; they do not crash).
-- On route 1, `clock()` works because the SX startup code provides
-  its own `times()` (elapsed time via IOCS _ONTIME; per-process CPU
-  time cannot be measured, so this is an approximation. Stock
-  libx68k leaves `times()` unimplemented, in which case `clock()`
-  always returns -1). Route 2 uses the original XC implementation
-  of `clock()`.
+- On the Newlib route, `clock()` works because the SX startup
+  code provides its own `times()` (elapsed time via IOCS _ONTIME;
+  per-process CPU time cannot be measured, so this is an
+  approximation. Stock libx68k leaves `times()` unimplemented, in
+  which case `clock()` always returns -1). The XC library route
+  uses the original XC implementation of `clock()`.
 - Environment variables are the SX task environment (essentially `path`).
 - The alarm-clock sample's music3 linkage is fully implemented (all
   13 functions drive the resident OPMDRV3.X through IOCS $F0). Sound
-  output is recording-verified at DOS level, and the actual alarm
-  sounding inside the SX context is also verified
+  output is recording-verified from the Human68k command line, and
+  the actual alarm sounding inside the SX context is also verified
   (see `docs/MUSIC-NOTES.md`).
 
 ## Documentation
