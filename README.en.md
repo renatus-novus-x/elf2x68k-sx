@@ -29,23 +29,37 @@ on a real X68000 or an emulator.
 
 ## Quick start
 
-### 1. Set up the toolchain
+### 1. Prerequisite, and preparing the XC library environment
 
-A setup script in this repository downloads a version-pinned
-elf2x68k toolchain (two environments: Newlib and XC), verifies it
-by SHA-256, and unpacks it (Ubuntu, WSL2 and macOS):
+This repository is a toolkit that adds SX-WINDOW support to
+elf2x68k; it does not include elf2x68k itself. Install elf2x68k
+first (see the
+[elf2x68k releases page](https://github.com/yunkya2/elf2x68k/releases);
+binaries are provided for Linux and Windows, and on macOS the
+Homebrew tap `brew install yunkya2/tap/elf2x68k` works).
+
+The default build route (XC libraries) needs a copy of the
+toolchain with the XC library environment installed. The bundled
+script prepares that copy from your existing elf2x68k and never
+modifies your installation:
 
 ```sh
 git clone https://github.com/renatus-novus-x/elf2x68k-sx.git
 cd elf2x68k-sx
-ci/setup_toolchain.sh ~/elf2x68k-sx-toolchain
+./prepare_toolchain.sh ~/m68k-xelf ~/elf2x68k-sx-toolchain
+    # 1st argument: your installed elf2x68k (the folder containing bin/)
+    # 2nd argument: where to put the XC-environment copy
 export PATH=~/elf2x68k-sx-toolchain/m68k-xelf-xc/bin:$PATH
 python3 -m pip install lhafile   # for the fetch scripts; only if missing
 ```
 
-The XC environment's `bin` goes first on `PATH` because the
-default build route uses the XC libraries; see *Choosing a build
-route* for the reasoning.
+If you only use the Newlib route, no preparation is needed: your
+elf2x68k is used as it is. See *Choosing a build route* for the
+reasoning.
+
+On macOS, where installing elf2x68k itself can be heavy, a
+procedure using this repository's own release assets (a prebuilt
+toolchain) is also kept; see *Build details and reproducibility*.
 
 ### 2. Build the skeleton
 
@@ -289,27 +303,28 @@ Host-side builds are verified on Ubuntu 24.04 LTS, on
 Ubuntu 24.04 under WSL2, and on macOS Sonoma (Intel Mac mini)
 (the skeleton, all kit samples, and all five book samples from
 the floppy disk bundled with the book *SX-WINDOW ver.3.1
-Development Kit* build there). On macOS the upstream Homebrew tap
-(`brew install yunkya2/tap/elf2x68k`) toolchain can also build
-this repository, but `ci/setup_toolchain.sh` is the reliable way
-to get the XC environment and a pinned version.
+Development Kit* build there), against upstream elf2x68k release
+20261024. In CI, `ci/setup_toolchain.sh` prepares a
+version-pinned toolchain (SHA-256 verified) and builds
+everything. For macOS, where upstream provides no binary, that
+script also keeps a procedure using this repository's own
+release assets (a prebuilt toolchain, `toolchain-macos-20261024`).
 
 ### Coexisting with an existing elf2x68k installation, and uninstalling
 
-`ci/setup_toolchain.sh` unpacks the toolchains only inside the
-folder you pass to it; it never touches an elf2x68k you already
-have installed (for example the Homebrew one). The XC library
-environment is created by applying `install-xclib.sh` to a
-**copy** of the toolchain (the generated specs files embed the
-copy's absolute paths), so your existing installation is never
-modified. Which toolchain a build uses is decided by which
-`bin` directory comes first on your `PATH`. An existing elf2x68k
-alone can build the Newlib route; the dedicated copy is needed
-only for the XC library route.
+This toolkit only adds parts to your elf2x68k. The only thing
+`prepare_toolchain.sh` creates is a **copy** carrying the XC
+library environment; your existing installation is never touched
+(the copy exists because the generated specs files embed the
+copy's absolute paths). Which toolchain a build uses is decided
+by which `bin` directory comes first on your `PATH`. Unless the
+XC specs are passed explicitly, even the copy's compiler links
+against Newlib — verified to produce output byte-identical to
+the unmodified toolchain.
 
-To uninstall, delete the toolchain folder and the cloned
-repository. Nothing is installed system-wide (if you added a
-`PATH` line to your shell startup file, remove that line too).
+To uninstall, delete the XC copy folder and the cloned
+repository; nothing was written into your elf2x68k (if you added
+a `PATH` line to your shell startup file, remove that line too).
 The lhafile module fetched for the scripts can be removed with
 `python3 -m pip uninstall lhafile`.
 
