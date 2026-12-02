@@ -69,7 +69,7 @@ samples/fetch_sources.sh   # fetch the kit skeleton and headers (first time only
 `./build.sh` is a thin wrapper for the default route; the actual
 build is `samples/build_skeleton_xc.sh`. The Newlib route is
 `./build.sh newlib` (the top-level Makefile), which produces
-`skeleton.x` (15,772 bytes). See *Choosing a build route* for
+`skeleton.x` (16,200 bytes). See *Choosing a build route* for
 which route to use when.
 
 Like `SXLIB.L`, the skeleton and headers are fetched from the kit
@@ -234,13 +234,13 @@ resolution, see the [gallery](docs/GALLERY.md).
 
 - `system()` (with a command string) and the spawn family always fail
   in SX because the child process is never executed (the same is true
-  in the original XC environment; they do not crash). `system(NULL)`
-  returns -1 on both routes (on route 1, thanks to the libx68k fix).
-- On route 1, `clock()` works inside an SX task when libx68k
-  carries the `times()` implementation (an approximation:
-  per-process CPU time cannot be measured, so elapsed time is
-  used). Stock elf2x68k's libx68k returns -1. Route 2 uses the
-  original XC implementation of `clock()`.
+  in the original XC environment; they do not crash).
+- On route 1, `clock()` works because the SX startup code provides
+  its own `times()` (elapsed time via IOCS _ONTIME; per-process CPU
+  time cannot be measured, so this is an approximation. Stock
+  libx68k leaves `times()` unimplemented, in which case `clock()`
+  always returns -1). Route 2 uses the original XC implementation
+  of `clock()`.
 - Environment variables are the SX task environment (essentially `path`).
 - The alarm-clock sample's music3 linkage is fully implemented (all
   13 functions drive the resident OPMDRV3.X through IOCS $F0). Sound
