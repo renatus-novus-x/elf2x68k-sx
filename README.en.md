@@ -98,6 +98,8 @@ at import time):
 ```sh
 samples/import_samples.sh              # fetch the kit and import the samples
 samples/build_sample_xc.sh eventwr     # produces samples/eventwr/eventwr-xc.x
+samples/build_all.sh                   # builds every imported sample at once
+                                       # (XC library route; pass newlib for the Newlib route)
 ```
 
 ## Samples

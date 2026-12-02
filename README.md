@@ -100,6 +100,8 @@ SX カーネルが自動で起動してウィンドウが開きます
 ```sh
 samples/import_samples.sh              # キットを取得して取り込む
 samples/build_sample_xc.sh eventwr     # samples/eventwr/eventwr-xc.x が生成される
+samples/build_all.sh                   # 取り込んだ全サンプルをまとめてビルド
+                                       # (XC ライブラリ経路。Newlib 経路は引数 newlib)
 ```
 
 ## サンプル
