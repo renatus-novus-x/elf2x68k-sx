@@ -369,3 +369,9 @@ The licence text (in Japanese, Shift_JIS) is in `docs/SX-LICENSE.txt`.
 See `NOTICE.md` for which files come from the kit and which are original
 to this project. The original software's copyright holders are Sharp,
 Hudson, Keisoku Giken, Access and INC, as stated in the licence document.
+
+## Acknowledgements
+
+This project was developed with Muse, Meta's personal AI agent (builds, emulator verification, and documentation).
+
+If you are interested in a personal agent, you can try Muse here: https://muse.ai/join (enter the code **RARMB6** in Settings within 48 hours of joining, and both you and I receive bonus tokens)
