@@ -340,6 +340,13 @@ The lhafile module fetched for the scripts can be removed with
   which case `clock()` always returns -1). The XC library route
   uses the original XC implementation of `clock()`.
 - Environment variables are the SX task environment (essentially `path`).
+- The official debugger SDB.X starts if SXWIN.X is copied to
+  SXWDB.X on the PATH, and works on elf2x68k-built binaries for
+  function-name breakpoints, symbol-annotated disassembly, and
+  instruction stepping. Source-line stepping and local-variable
+  display are unavailable because elf2x68k output carries no C
+  symbols or line-number information (see `docs/DEBUG-NOTES.md`,
+  in Japanese).
 - The alarm-clock sample's music3 linkage is fully implemented (all
   13 functions drive the resident OPMDRV3.X through IOCS $F0). Sound
   output is recording-verified from the Human68k command line, and
