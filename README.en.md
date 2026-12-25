@@ -366,6 +366,7 @@ Detailed research notes (in Japanese) live in `docs/`:
 - [DEBUG-NOTES.md](docs/DEBUG-NOTES.md) — debugger options (official SDB.X, ix68k MCP, gdbserver-x68k)
 - [SCD-NOTES.md](docs/SCD-NOTES.md) — the SCD debug-info format and a DWARF conversion prototype (in Japanese)
 - [BOOK-NOTES.md](docs/BOOK-NOTES.md) — the published SX-WINDOW books used as references
+- [CMAG-SAMPLES.md](docs/CMAG-SAMPLES.md) — building and running the C MAGAZINE serial samples, with screenshots (in Japanese)
 - [MUSIC-NOTES.md](docs/MUSIC-NOTES.md) — the music3 library / OPMDRV3.X interface specification
 
 ## License and provenance

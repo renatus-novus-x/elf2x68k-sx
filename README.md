@@ -351,6 +351,7 @@ XC 環境の追加前とバイト単位で一致します。
 - [DEBUG-NOTES.md](docs/DEBUG-NOTES.md) — デバッガの検討 (純正 SDB.X、ix68k MCP、gdbserver-x68k)
 - [SCD-NOTES.md](docs/SCD-NOTES.md) — SCD デバッグ情報の形式と DWARF 変換の試作
 - [BOOK-NOTES.md](docs/BOOK-NOTES.md) — 参照した SX-WINDOW 書籍の調査
+- [CMAG-SAMPLES.md](docs/CMAG-SAMPLES.md) — C MAGAZINE 連載サンプルのビルドと起動 (スクリーンショット付き)
 - [MUSIC-NOTES.md](docs/MUSIC-NOTES.md) — music3 ライブラリと OPMDRV3.X のインターフェース仕様
 
 ## ライセンスと由来
