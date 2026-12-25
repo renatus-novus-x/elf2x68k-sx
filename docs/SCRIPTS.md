@@ -19,9 +19,9 @@ Newlib と XC の切り替えは、elf2x68k 自身の specs の仕組みを
 - XC ライブラリ経路: `-specs=xc.sjis.floateml.specs` を渡します。
   ライブラリの選択はすべて、この specs ファイルが行います。
 
-ツールチェーンが2つ (素のものと XC 環境入りのコピー) あるのは、
-XC 環境の specs にコピー先の絶対パスが入るためで、切り替えの
-事情ではありません。
+XC ライブラリ環境は既存の elf2x68k へ追加される
+(`prepare_toolchain.sh`、追加分は記録され
+`uninstall_toolchain.sh` で除去できる)。
 
 ## スケルトンのビルドと等価な素のコマンド
 
@@ -120,8 +120,12 @@ XC 経路で純正の起動部品を使うのは、純正と同じ起動が
   サンプルを取り込む。取り込み時に
   `samples/patches/` のパッチ (5件、キットサンプルの
   潜在バグ修正) を当てる。
-- `prepare_toolchain.sh`: 導入済みの elf2x68k から XC 環境の
-  コピーを作る。既存の導入には書き込まない。
+- `prepare_toolchain.sh`: 導入済みの elf2x68k へ
+  `install-xclib.sh` で XC ライブラリ環境を追加し、追加した
+  ファイルを `.elf2x68k-sx-xclib-manifest` に記録する。
+  既に XC 環境がある場合は何もしない。
+- `uninstall_toolchain.sh`: 記録された追加ファイルだけを
+  除去し、導入前の状態に戻す。
 - `ci/setup_toolchain.sh`: CI 用。版数を固定した
   ツールチェーン一式をダウンロード (SHA-256 照合つき) して
   用意する。macOS 向けには本リポジトリのリリース資産

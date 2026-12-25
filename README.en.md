@@ -38,18 +38,17 @@ first (see the
 binaries are provided for Linux and Windows, and on macOS the
 Homebrew tap `brew install yunkya2/tap/elf2x68k` works).
 
-The default build route (XC libraries) needs a copy of the
-toolchain with the XC library environment installed. The bundled
-script prepares that copy from your existing elf2x68k and never
-modifies your installation:
+The default build route (XC libraries) needs the XC library
+environment. The bundled script adds it to your existing
+elf2x68k; the files it adds are recorded, and the uninstall
+script removes exactly those:
 
 ```sh
 git clone https://github.com/renatus-novus-x/elf2x68k-sx.git
 cd elf2x68k-sx
-./prepare_toolchain.sh ~/m68k-xelf ~/elf2x68k-sx-toolchain
-    # 1st argument: your installed elf2x68k (the folder containing bin/)
-    # 2nd argument: where to put the XC-environment copy
-export PATH=~/elf2x68k-sx-toolchain/m68k-xelf-xc/bin:$PATH
+./prepare_toolchain.sh ~/m68k-xelf
+    # argument: your installed elf2x68k (the folder containing bin/)
+export PATH=~/m68k-xelf/bin:$PATH
 python3 -m pip install lhafile   # for the fetch scripts; only if missing
 ```
 
@@ -312,20 +311,22 @@ release assets (a prebuilt toolchain, `toolchain-macos-20261024`).
 
 ### Coexisting with an existing elf2x68k installation, and uninstalling
 
-This toolkit only adds parts to your elf2x68k. The only thing
-`prepare_toolchain.sh` creates is a **copy** carrying the XC
-library environment; your existing installation is never touched
-(the copy exists because the generated specs files embed the
-copy's absolute paths). Which toolchain a build uses is decided
-by which `bin` directory comes first on your `PATH`. Unless the
-XC specs are passed explicitly, even the copy's compiler links
-against Newlib — verified to produce output byte-identical to
-the unmodified toolchain.
+This toolkit only adds parts to your elf2x68k.
+`prepare_toolchain.sh` runs elf2x68k's own `install-xclib.sh`
+in your existing installation to add the XC library
+environment. That installer only adds files and overwrites
+nothing from the stock distribution; the added files are
+recorded in `.elf2x68k-sx-xclib-manifest` in the installation
+folder. If the XC environment is already present, nothing is
+changed. Unless the XC specs are passed explicitly, builds
+still link against Newlib, byte-identical to before the
+addition.
 
-To uninstall, delete the XC copy folder and the cloned
-repository; nothing was written into your elf2x68k (if you added
-a `PATH` line to your shell startup file, remove that line too).
-The lhafile module fetched for the scripts can be removed with
+To uninstall, run `./uninstall_toolchain.sh ~/m68k-xelf`: only
+the recorded files are removed, restoring the prior state.
+Then delete the cloned repository (and any `PATH` line you
+added to your shell startup file). The lhafile module fetched
+for the scripts can be removed with
 `python3 -m pip uninstall lhafile`.
 
 ## Known limitations (measured, see docs/)

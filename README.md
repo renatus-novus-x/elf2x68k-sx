@@ -40,17 +40,16 @@ elf2x68k を導入してください (導入方法は
 Homebrew tap `brew install yunkya2/tap/elf2x68k` が使えます)。
 
 既定のビルド経路 (XC ライブラリ) には、XC ライブラリ環境が
-入ったツールチェーンのコピーが要ります。同梱のスクリプトが、
-お手持ちの elf2x68k からコピーを作って用意します
-(既存の導入には触れません)。
+要ります。同梱のスクリプトが、お手持ちの elf2x68k へ
+XC ライブラリ環境を追加します (追加したファイルは記録され、
+アンインストールスクリプトでその分だけを除去できます)。
 
 ```sh
 git clone https://github.com/renatus-novus-x/elf2x68k-sx.git
 cd elf2x68k-sx
-./prepare_toolchain.sh ~/m68k-xelf ~/elf2x68k-sx-toolchain
-    # 第1引数: 導入済み elf2x68k の場所 (bin のあるフォルダ)
-    # 第2引数: XC 環境のコピーを置くフォルダ
-export PATH=~/elf2x68k-sx-toolchain/m68k-xelf-xc/bin:$PATH
+./prepare_toolchain.sh ~/m68k-xelf
+    # 引数: 導入済み elf2x68k の場所 (bin のあるフォルダ)
+export PATH=~/m68k-xelf/bin:$PATH
 python3 -m pip install lhafile   # 取得スクリプト用。入っていない場合のみ
 ```
 
@@ -303,19 +302,21 @@ macOS Sonoma (Intel Mac mini) で動作確認しています (スケルトン、
 ### 既存の elf2x68k 環境との共存と、アンインストール
 
 このツールキットは、お手持ちの elf2x68k へ部品を足すだけです。
-`prepare_toolchain.sh` が作るのは XC ライブラリ環境の
-**コピー**だけで、既存の導入には触れません (XC 環境をコピーに
-作るのは、生成される設定ファイルにコピー先の絶対パスが入る
-ためです)。どちらのツールチェーンでビルドするかは、`PATH` の
-先頭にどちらの `bin` を置くかで切り替わります。XC 用の specs を
-指定しなければ、XC コピー側のコンパイラでも Newlib でリンクされ、
-生成物が Newlib 側とバイト単位で一致することまで確認しています。
+`prepare_toolchain.sh` は、elf2x68k 付属の `install-xclib.sh` を
+既存の導入先で実行して XC ライブラリ環境を追加します。
+`install-xclib.sh` が行うのはファイルの追加のみで、標準配布の
+ファイルを上書きしません。追加されたファイルは導入先の
+`.elf2x68k-sx-xclib-manifest` に記録されます。既に
+XC ライブラリ環境が入っている場合は何も変更しません。
+XC 用の specs を指定しなければ Newlib でリンクされ、生成物は
+XC 環境の追加前とバイト単位で一致します。
 
-アンインストールは、XC コピーのフォルダとクローンした
-リポジトリを消すだけです。お手持ちの elf2x68k には何も
-書き込んでいません (シェルの設定ファイルに `PATH` の行を
-書いた場合は、その行も消してください)。取得用に入れた
-lhafile は `python3 -m pip uninstall lhafile` で戻せます。
+アンインストールは `./uninstall_toolchain.sh ~/m68k-xelf` で、
+記録された追加ファイルだけが除去され、導入前の状態に戻ります。
+あとはクローンしたリポジトリを消すだけです (シェルの設定
+ファイルに `PATH` の行を書いた場合は、その行も消してください)。
+取得用に入れた lhafile は `python3 -m pip uninstall lhafile` で
+戻せます。
 
 ## 既知の制限 (実測、詳細は docs/)
 
