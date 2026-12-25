@@ -7,7 +7,14 @@
 | ADOPTION MODEL (measured in B3, see SXSTART-NOTES.md / B-LOG.md):
 | $A41E does not "return" in the console process.  The SX kernel
 | creates the task from a FRESH copy of the program image and
-| resumes it at the instruction after the $A41E word.  Consequences:
+| starts it at Xcmdhead + the header's start-address offset
+| (+8 field).  In this startup that offset is the linker-computed
+| __sx_task_entry - Xcmdhead, i.e. the instruction after the
+| $A41E word.  (The B2 lineage copied __MAINR's layout constant
+| 0xa2 there; it survived only because 0xa2 happened to land
+| mid-dance, and removing one 6-byte instruction shifted a zero
+| word onto it -- the old "A1 reload is required" rule.  Solved
+| 2026-12-25, SXSTART-NOTES.md section 7.7.)  Consequences:
 |   - .data/.bss writes made before $A41E are NOT visible after it
 |     (the save_a0..a3 slots read back as 0 in the task instance;
 |     B2's crt fill was therefore effectively filling zeros).
@@ -35,11 +42,6 @@
 |   _start: "#NEWLIB" prologue marker (as crt0), then a replica of
 |   __MAINR's __main flow (decoded from the plan-A binary):
 |     1. save entry regs (A0=MCB, A1=BSS end, A2=cmdline, A3=env).
-|        The reload of A1 from its save slot right after is a
-|        value-wise no-op kept for layout stability: B3 showed the
-|        reload has no semantic role (same-length replacements
-|        work), but REMOVING its 6 bytes shifts the layout and
-|        adoption dies with system error 3 at a fixed PC.
 |     2. SP := BSS end + 64, exactly as __main.  REQUIRED: with SP
 |        pointing into .data, the $A41E adoption crashes the
 |        kernel (B2 probe19 vs probe21).
@@ -108,7 +110,6 @@ _start_1:
 	move.l	%a1, save_a1
 	move.l	%a2, save_a2
 	move.l	%a3, save_a3
-	move.l	save_a1, %a1	| value no-op; layout stability (header 1)
 	| ---- SP := BSS end + 64, exactly as __main (REQUIRED, header 2)
 	lea	64(%a1), %a1
 	movea.l	%a1, %sp
