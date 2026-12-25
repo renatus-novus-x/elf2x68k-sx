@@ -4,7 +4,7 @@
 (skeleton.x 系) をデバッグする手段について、純正デバッガ
 SDB.X、書籍の作法 (DB.X + SXWDB.X)、ix68k の MCP デバッガ、
 elf2x68k 公式の gdbserver-x68k リモートデバッグの4経路を
-実地確認した。
+実証した。
 
 ## 結論の要約
 
@@ -116,7 +116,7 @@ ix68k は MCP (Model Context Protocol) 経由のデバッガ機能を
 持つ (breakpoint: アドレス+条件式+パスカウント、
 exception_break、get_registers、read/write_memory、
 disassemble、step、watchpoint 等)。これで elf2x68k 製
-SX アプリを実地デバッグできることを、以下の手順で実証した。
+SX アプリを実際にデバッグできることを、以下の手順で実証した。
 
 ### 手順と結果
 
