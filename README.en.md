@@ -381,6 +381,6 @@ Hudson, Keisoku Giken, Access and INC, as stated in the licence document.
 
 ## Acknowledgements
 
-This project was developed with Muse, Meta's personal AI agent (builds, emulator verification, and documentation).
+In developing this project, I used Muse, Meta's personal AI agent, within its free plan for support with builds, emulator verification, and documentation. My thanks to it here.
 
 If you are interested in a personal agent, you can try Muse here: https://muse.ai/join (enter the code **RARMB6** in Settings within 48 hours of joining, and both you and I receive bonus tokens)
