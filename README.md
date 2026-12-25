@@ -347,7 +347,8 @@ lhafile は `python3 -m pip uninstall lhafile` で戻せます。
 - [SXCALL-NOTES.md](docs/SXCALL-NOTES.md) — SX 呼び出し規約と SXLIB.L の抽出
 - [RESOURCE-NOTES.md](docs/RESOURCE-NOTES.md) — `.LB` リソースファイルの形式と作成手順
 - [CLIB-NOTES.md](docs/CLIB-NOTES.md) — SX タスク文脈での C ライブラリの挙動
-- [DEBUG-NOTES.md](docs/DEBUG-NOTES.md) — デバッガの検討 (純正 SDB.X と ix68k MCP)
+- [DEBUG-NOTES.md](docs/DEBUG-NOTES.md) — デバッガの検討 (純正 SDB.X、ix68k MCP、gdbserver-x68k)
+- [SCD-NOTES.md](docs/SCD-NOTES.md) — SCD デバッグ情報の形式と DWARF 変換の試作
 - [BOOK-NOTES.md](docs/BOOK-NOTES.md) — 参照した SX-WINDOW 書籍の調査
 - [MUSIC-NOTES.md](docs/MUSIC-NOTES.md) — music3 ライブラリと OPMDRV3.X のインターフェース仕様
 

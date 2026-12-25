@@ -362,7 +362,8 @@ Detailed research notes (in Japanese) live in `docs/`:
 - [SXCALL-NOTES.md](docs/SXCALL-NOTES.md) — SX calling conventions and the SXLIB.L extraction
 - [RESOURCE-NOTES.md](docs/RESOURCE-NOTES.md) — the `.LB` resource file format and creation procedure
 - [CLIB-NOTES.md](docs/CLIB-NOTES.md) — C library behaviour in the SX task context
-- [DEBUG-NOTES.md](docs/DEBUG-NOTES.md) — debugger options (official SDB.X vs. ix68k MCP)
+- [DEBUG-NOTES.md](docs/DEBUG-NOTES.md) — debugger options (official SDB.X, ix68k MCP, gdbserver-x68k)
+- [SCD-NOTES.md](docs/SCD-NOTES.md) — the SCD debug-info format and a DWARF conversion prototype (in Japanese)
 - [BOOK-NOTES.md](docs/BOOK-NOTES.md) — the published SX-WINDOW books used as references
 - [MUSIC-NOTES.md](docs/MUSIC-NOTES.md) — the music3 library / OPMDRV3.X interface specification
 
